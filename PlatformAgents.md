@@ -1,4 +1,4 @@
-= Basic requirements =
+# Basic requirements
 
 * Eggsecutable file launchable by platform
 * Subscribe and publish to ZMQ topics
