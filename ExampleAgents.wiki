@@ -1,5 +1,0 @@
--   ListenerAgent
--   WeatherAgent
--   PriceControlAgent
--   ExampleControllerAgent
-
