@@ -1,4 +1,4 @@
-Welcome to RTU Network Platform Trac Site
+Welcome to VOLTTRON Platform GitHub Site
 -----------------------------------------
 
 **`The` `VOLTTRON` `repository` `has` `been` `moved` `from` `bitbucket` `to` `github.`**
