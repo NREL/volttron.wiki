@@ -1,7 +1,8 @@
-= Development Guide =
+Development Guide
+-----------------
 
-[wiki:DevelopmentPrerequisites Install required software]
+[ Install required software](DevelopmentPrerequisites "wikilink")
 
-[wiki:EclipseDevEnvironment RTU Development in Eclipse]
+[ RTU Development in Eclipse](EclipseDevEnvironment "wikilink")
 
-[wiki:BuildingTheProject Building the RTU Network project]
+[ Building the RTU Network project](BuildingTheProject "wikilink")
