@@ -1,6 +1,6 @@
 [ RTU Network Platform Overview](RTUNetworkOverview "wikilink")
 
-[ Getting started with RTU Network Development](QuickStart "wikilink")
+[ Getting started with RTU Network Development](wiki/QuickStart "wikilink")
 
 [ExampleAgents](ExampleAgents "wikilink")
 
