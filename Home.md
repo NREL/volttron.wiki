@@ -6,6 +6,8 @@ The project is in transition from another repository and wiki. We apologize for 
 
 Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNetwork if you have trouble finding what you're looking for.
 
+Please see the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started.
+
 ### Transactional Network Documentation
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
