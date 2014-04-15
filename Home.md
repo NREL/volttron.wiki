@@ -1,4 +1,4 @@
-# Welcome to the VOLTTRON wiki. 
+# Welcome to the VOLTTRON(tm) wiki. 
 
 The project is in transition from another repository and wiki. We apologize for any inconvenience during this phase.
 
