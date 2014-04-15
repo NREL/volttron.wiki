@@ -1,15 +1,15 @@
-RTU Network Development in Eclipse
+VOLTTRON Development in Eclipse
 ----------------------------------
 
-The Eclipse IDE has a Python plugin which is already installed in the RTU VM. In order to setup Eclipse outside the VM, download the IDE from: <http://www.eclipse.org/> or through the Software Manager in Linux.
+The Eclipse IDE has a Python plugin which is already installed in the VOLTTRON VM. In order to setup Eclipse outside the VM, download the IDE from: <http://www.eclipse.org/> or through the Software Manager in Linux.
 
-The RTU Network code is stored in a Mercurial repository. There is a plugin available for Eclipse that makes development more convenient (note: you must have Mercurial [ already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](BuildingTheProject "wikilink")):
+The VOLTTRON code is stored in a git repository. There is a plugin available for Eclipse that makes development more convenient (note: you must have Mercurial [ already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](BuildingTheProject "wikilink")):
 
 -   Help -\> Install New Software
 -   Click on the "Add" button
--   For name use: Mercurial
--   For location: <http://mercurialeclipse.eclipselabs.org.codespot.com/hg.wiki/update_site/stable>
--   After hitting OK, check the box for: MercurialEclipse Stable Releases
+-   For name use: Git
+-   For location: <http://download.eclipse.org/egit/updates>
+-   After hitting OK, check the box for: Check Select All
 -   Click through Next, Agree to Terms, then Finish
 -   Allow Eclipse to restart
 

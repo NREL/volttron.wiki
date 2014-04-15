@@ -1,6 +1,6 @@
-[ RTU Network Platform Overview](RTUNetworkOverview "wikilink")
+[ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
 
-[ Getting started with RTU Network Development](wiki/QuickStart "wikilink")
+[ Getting started with Transactional Network Development](wiki/QuickStart "wikilink")
 
 [ExampleAgents](ExampleAgents "wikilink")
 

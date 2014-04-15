@@ -9,11 +9,11 @@ New repository location: <https://github.com/VOLTTRON/volttron>
 
 **Also note: the project directory has changed from rtunetwork to volttron.**
 
-### RTU Network Documentation
+### Transactional Network Documentation
 
-[ RTU Network Platform Overview](RTUNetworkOverview "wikilink")
+[ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
 
-[ Getting started with RTU Network Development](QuickStart "wikilink")
+[ Getting started with Transactional Network Development](QuickStart "wikilink")
 
 [ExampleAgents](ExampleAgents "wikilink")
 

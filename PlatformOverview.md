@@ -1,4 +1,4 @@
-[RTUComponents](RTUComponents "wikilink")
+[PlatformComponents](PlatformComponents "wikilink")
 
 [ Definition of Terms](DefinitionOfTerms "wikilink")
 
