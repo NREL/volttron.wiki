@@ -8,6 +8,18 @@ Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNet
 
 Please see the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started.
 
+## Reference Material:
+
+[ATES 2012 Paper](http://www.ates2012.org/papers/paper6.pdf)
+[Initial paper. Presented at ASME 2011](http://itme000.louisiana.edu/assign/Solar%20Thermal%20Project/Literature/ASME%20ES%202011/ES2011-54619.pdf)
+
+
+[AAMAS 2013 Demo](http://www.aamas-conference.org/Proceedings/aamas2013/docs/p1367.pdf)
+
+[Grid and Vehicles paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6799774)
+
+[VOLTTRON Overview Video](https://www.youtube.com/watch?v=IBwtCjiBvR0)
+
 ### Transactional Network Documentation
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
