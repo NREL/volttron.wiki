@@ -1,4 +1,4 @@
-[ Transactional Network Platform Overview](wiki/TransactionalNetworkOverview "wikilink")
+[ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
 
 [ Getting started with Transactional Network Development](wiki/QuickStart "wikilink")
 
