@@ -12,8 +12,8 @@ Then restart volttron-lite and the agent should start automatically. Autostart c
 
 By convention, agents should have either a .service or .agent suffix. .service agents are considered essential to the platform and are started before other agents. Below is an example.
 
-    [rtunetwork]$ . bin/activate
-    (volttron)[rtunetwork]$ cd Agents/ListenerAgent
+    [volttron]$ . bin/activate
+    (volttron)[volttron]$ cd Agents/ListenerAgent
     (volttron)[ListenerAgent]$ python setup.py bdist_egg
     ...
     creating 'dist/listeneragent-0.1-py2.7.egg' and adding 'build/bdist.linux-x86_64/egg' to it
