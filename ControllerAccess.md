@@ -52,10 +52,8 @@ When configuring a BACnet device be sure to setup the following:
 
     [/campus1/building1/bacnet1]
     type = volttron.drivers.bacnet.BACnet
-    target_ip_address = <PUT YOUR BACNET DEVICE IP HERE>
-    target_port = <PUT YOUR BACNET DEVICE PORT HERE: DEFAULT 47808>
-    self_ip_address = <PUT IP OF INTERFACE USED TO COMMUNICATE WITH DEVICE (THIS COMPUTER IP)>
-    self_port = <PUT PORT TO USE TO COMMUNICATE WITH DEVICE: DEFAULT 47808>
+    target_address = <PUT YOUR BACNET DEVICE ADDRESS HERE>
+    self_address = <PUT IP OF INTERFACE USED TO COMMUNICATE WITH DEVICE (THIS COMPUTER IP)>
     Metadata/Instrument/Manufacturer = <PUT INSTRUMENT MANUFACTURER HERE>
     Metadata/Instrument/ModelName = <PUT INSTRUMENT MODEL HERE>
     #see volttron/drivers/bacnet_example_config.csv
