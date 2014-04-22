@@ -3,10 +3,10 @@ Platform Startup
 
 With volttron-lite running, you need to perform the following commands:
 
--   Install the agent executable: volttron-ctrl install-executable <path to .egg file>
--   Install agent launch file: volttron-ctrl load-agent <path to .json launch file> [<new agent name>]
--   Enable automatic starting of agent: volttron-ctrl enable-agent <agent name>
--   Test start the agent: volttron-ctrl start <agent name>
+-   Install the agent executable: volttron-ctrl install-executable \<path to .egg file\>
+-   Install agent launch file: volttron-ctrl load-agent \<path to .json launch file> [\<new agent name\>]
+-   Enable automatic starting of agent: volttron-ctrl enable-agent \<agent name\>
+-   Test start the agent: volttron-ctrl start \<agent name\>
 
 Then restart volttron-lite and the agent should start automatically. Autostart can be skipped using the --skip-autstart command-line option.
 
