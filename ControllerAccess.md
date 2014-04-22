@@ -16,8 +16,8 @@ When configuring a Modbus device be sure to setup the following:
 
 When configuring a BACnet device be sure to setup the following:
 
--   target\_ip\_address: IP address of the BACnet device.
--   self\_ip\_address: IP address of the network interface used to communicate with the device. This is required as the BACnet driver creates a virtual device to do it's communication and it communicates via UDP.
+-   target\_address: Address of the BACnet device.
+-   self\_address: IP address of the network interface used to communicate with the device. This is required as the BACnet driver creates a virtual device to do it's communication and it communicates via UDP.
 -   register\_config: the csv file use to configure the Modbus device. You should specify the absolute path name of the configuration file. See [BacnetDriver Configure BACnet sMAP driver]
 
 <!-- -->
