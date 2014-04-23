@@ -6,7 +6,10 @@ The project is in transition from another repository and wiki. We apologize for 
 
 Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNetwork if you have trouble finding what you're looking for.
 
-Please see the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started.
+
+## New to VOLTTRON?
+
+If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
 ## Reference Material:
 
