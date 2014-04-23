@@ -6,7 +6,7 @@ The project is in transition from another repository and wiki. We apologize for 
 
 **Note: As part of this change, the project directory has changed from rtunetwork to volttron.**
 
-Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNetwork if you have trouble finding what you're looking for.
+As the wiki is being updated, you may run into problems with missing or confusing pages. Please file an Issue in github if you come across these pages and we will prioritize them.
 
 
 ***
