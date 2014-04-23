@@ -11,7 +11,9 @@ Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNet
 
 If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
-## Reference Material:
+
+
+## Reference Material
 
 [ATES 2012 Paper](http://www.ates2012.org/papers/paper6.pdf)
 [Initial paper. Presented at ASME 2011](http://itme000.louisiana.edu/assign/Solar%20Thermal%20Project/Literature/ASME%20ES%202011/ES2011-54619.pdf)
