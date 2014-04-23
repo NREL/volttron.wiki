@@ -1,10 +1,33 @@
 # Welcome to the VOLTTRON(tm) wiki. 
 
+***
+
 The project is in transition from another repository and wiki. We apologize for any inconvenience during this phase.
 
 **Note: As part of this change, the project directory has changed from rtunetwork to volttron.**
 
 Until the wiki has been transferred, please refer to: https://svn.pnl.gov/RTUNetwork if you have trouble finding what you're looking for.
+
+
+***
+
+VOLTTRON is an open source agent platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves
+
+The main features of the VOLTTRON platform are:
+
+* Open, flexible and modular software platform
+ * Ease of application development
+ * Interoperable across vendors and applications
+ * Isolates power and control system complexities from developers
+ * Object oriented, modern software development environment
+ * Language agnostic. Does not tie the applications to a specific language such as Java
+* Broad device and control systems protocols support built-in
+ * ModBUS, BACNet, and others
+ * Multiple types of controllers and sensors
+ * Low CPU, memory and storage footprint requirements
+ * Supports non-Intel CPUs
+
+
 
 
 ## New to VOLTTRON?
