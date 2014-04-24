@@ -34,7 +34,9 @@ A string representing what kind of BACnet standard object the point belongs to. 
 A string representing the name of the property belonging to the object. Usually this will be "presentValue".
 
 == Writable ==
-Either TRUE or FALSE. Determines if the point can be written to. If TRUE an actuation point will be created in addition to the normal point representing periodically scraped data. Only points labeled TRUE can be accessed through the [[ActuatorAgent]]. Incorrectly labeled points will cause an error to be returned if the user attempts to write to the point.
+Either TRUE or FALSE. Determines if the point can be written to. If TRUE an actuation point will be created in addition to the normal point representing periodically scraped data. Only points labeled TRUE can be accessed through the [[ActuatorAgent]]. Incorrectly labeled points will cause an error to be returned if the user attempts to write to the point. 
+
+Currently there the BACnet Driver will write at priority 16 (the lowest possible) when write requests are made.
 
 == Index ==
 Object ID of the BACnet object.
