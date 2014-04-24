@@ -31,7 +31,7 @@ The main features of the VOLTTRON platform are:
 
 ## New to VOLTTRON?
 
-If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
+If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](http://buildingsystems.pnnl.gov/documents/buildinggrid/PNNL-23182.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
 
 
