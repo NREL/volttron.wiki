@@ -10,7 +10,6 @@
 
 [ Working with the Actuator Agent](https://github.com/VOLTTRON/volttron/wiki/ActuatorAgent "wikilink")
 
-[DataOrganization](https://github.com/VOLTTRON/volttron/wiki/DataOrganization "wikilink")
 
 [PlatformCommands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands "wikilink")
 
