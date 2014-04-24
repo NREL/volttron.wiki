@@ -1,4 +1,4 @@
-A detailed guide to starting development can be found here:  [VOLTTRON User's Guide](files/VOLTTRON_User_Guide.pdf)
+A detailed guide to starting development can be found here:  [VOLTTRON User's Guide](http://buildingsystems.pnnl.gov/documents/buildinggrid/PNNL-23182.pdf)
 
 [ Install required software](DevelopmentPrerequisites "wikilink")
 
