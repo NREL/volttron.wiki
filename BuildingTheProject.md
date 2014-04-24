@@ -1,6 +1,3 @@
-Building the Project
---------------------
-
 The Volttron Lite project includes scripts which automatically pull down dependencies and build the libraries: bootstrap is a one-time use script. Use it after the initial checkout, then use "bin/buildout -N" after that.
 
 Ensure you have installed the [ required packages](DevelopmentPrerequisites "wikilink") before proceeding. Especially if you intend to develop in Eclipse, we recommend creating a directory: \~/workspace In this directory:
