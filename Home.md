@@ -47,34 +47,3 @@ If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](fi
 
 [VOLTTRON Overview Video](https://www.youtube.com/watch?v=IBwtCjiBvR0)
 
-### Transactional Network Documentation
-
-[ Transactional Network Platform Overview](TransactionalNetworkOverview "wikilink")
-
-[ Getting started with Transactional Network Development](QuickStart "wikilink")
-
-[ExampleAgents](ExampleAgents "wikilink")
-
-[ Agent Development](AgentDevelopment "wikilink")
-
-[ Established Topics](topics "wikilink")
-
-[ Working with the Actuator Agent](ActuatorAgent "wikilink")
-
-[DataOrganization](DataOrganization "wikilink")
-
-[PlatformCommands](PlatformCommands "wikilink")
-
-[PlatformStartup](PlatformStartup "wikilink")
-
-[PlatformServiceAgents](PlatformServiceAgents "wikilink")
-
-[ Working with the RTU Controller](ControllerAccess "wikilink")
-
-[Logging](Logging "wikilink")
-
-[ChangeLogs](ChangeLogs "wikilink")
-
-[ Multi-building Messaging](MultiBuildingMessaging "wikilink")
-
-[BacnetDriver](BacnetDriver "wikilink")
