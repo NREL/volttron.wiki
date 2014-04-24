@@ -1,5 +1,3 @@
-Mult-building Messaging
------------------------
 
 Multi-building messaging is implemented as a service-style agent. Its use is optional and can be enabled/disabled by simply enabling/disabling the multibuilding service agent. It is easily configured using the service launch file and provides several new topics for use in the local agent exchange bus.
 
