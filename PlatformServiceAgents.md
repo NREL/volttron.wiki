@@ -1,10 +1,8 @@
 Platform Service Agents
 -----------------------
 
-[ActuatorAgent](ActuatorAgent "wikilink")
+[Actuator and Scheduling Agent](ActuatorAgent "wikilink")
 
 [ArchiverAgent](ArchiverAgent "wikilink")
-
-[Scheduling](Scheduling "wikilink")
 
 [LoggerAgent](LoggerAgent "wikilink")
