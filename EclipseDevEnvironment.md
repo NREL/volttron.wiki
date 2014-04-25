@@ -5,7 +5,7 @@ The VOLTTRON code is stored in a git repository. There is a plugin available for
 -   Help -\> Install New Software
 -   Click on the "Add" button
 -   For name use: EGit
--   For location: \<http://download.eclipse.org/egit/updates\>
+-   For location: \<http://download.eclipse.org/egit/updates \>
 -   After hitting OK, check the box for: Check Select All
 -   Click through Next, Agree to Terms, then Finish
 -   Allow Eclipse to restart
