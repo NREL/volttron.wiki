@@ -26,23 +26,14 @@ After installing Eclipse, you must add the PyDev plugin to the environment. In E
 -   Allow Eclipse to restart
 
 The project can now be checked out from the repository into Eclipse.
-
--   Window -\> Show View -\> Other -\> Mercurial -\> Mercurial Repositories
--   In the Mercurial Repositories View, click on the New Repositories button
--   For Repository location, enter hg clone <https://bitbucket.org/berkeleylab/rtunetwork>
--   Enter your username and password, hit ok
--   Right-click on the repository, select Clone
--   Enter username/password if not filled in
--   Change clone directory name if desired (wiki assumes use of the default)
--   Next, Finish
--   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the hg clone portion.
+-   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the git clone portion.
 -   After changing the filesystem outside Eclipse, right-click on the project name and select Refresh
 -   PyDev must now be pointed at the correct version of Python.
     -   Window-\> Preferences
     -   Expand PyDev
     -   Select Interpreter-Python
     -   Hit New
-    -   Hit Browse and browse to the Python in the bin directory of the rtunetwork project. Then hit Ok
+    -   Hit Browse and browse to the Python in the bin directory of the volttron project. Then hit Ok
     -   Select All, then Hit Ok
     -   You may need to redo this after a platform update and buildout
 -   In the Project/PackageExplorer view on the left, right-click on the project, PyDev-\> Set as PyDev Project
@@ -54,9 +45,9 @@ To test the installation:
 
 -   Setup a run configuration for the platform
     -   In the Package Explorer view, open the bin folder
-    -   Righ-click on volttron-lite and select Run As -\> Python Run (this will create a run configuration but fail)
+    -   Right-click on volttron-lite and select Run As -\> Python Run (this will create a run configuration but fail)
     -   On the menu bar, pick Run -\> Run Configurations...
-    -   Under Python Run pick "rtunetwork volttron-lite"
+    -   Under Python Run pick "volttron volttron-lite"
     -   Click on the Argument tab
     -   Change Working Directory to Default
     -   In the Program arguments box, add: "-c dev-config.ini" This sets up running the platform in a development mode
