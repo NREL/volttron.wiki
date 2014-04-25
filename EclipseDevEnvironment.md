@@ -9,8 +9,8 @@ The VOLTTRON code is stored in a git repository. There is a plugin available for
 
 -   Help -\> Install New Software
 -   Click on the "Add" button
--   For name use: Git
--   For location: <http://download.eclipse.org/egit/updates>
+-   For name use: EGit
+-   For location: \<http://download.eclipse.org/egit/updates\>
 -   After hitting OK, check the box for: Check Select All
 -   Click through Next, Agree to Terms, then Finish
 -   Allow Eclipse to restart
@@ -20,7 +20,7 @@ After installing Eclipse, you must add the PyDev plugin to the environment. In E
 -   Help -\> Install New Software
 -   Click on the "Add" button
 -   For name use: PyDev
--   For location: [<http://pydev.org/updates>](http://pydev.org/updates)
+-   For location: [\<http://pydev.org/updates\>](http://pydev.org/updates)
 -   Check the box for PyDev
 -   Click through Next, Agree to Terms, Finish
 -   Allow Eclipse to restart
