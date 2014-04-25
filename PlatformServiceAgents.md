@@ -1,5 +1,4 @@
-Platform Service Agents
------------------------
+These are agents provided with the platform to provide services to other agents.
 
 [Actuator and Scheduling Agent](ActuatorAgent "wikilink")
 
