@@ -10,7 +10,7 @@ As the wiki is being updated, you may run into problems with missing or confusin
 
 ***
 
-VOLTTRON is an open source agent platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves
+VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves
 
 The main features of the VOLTTRON platform are:
 
