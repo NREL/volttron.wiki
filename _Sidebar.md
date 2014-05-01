@@ -2,7 +2,7 @@
 
 [ Transactional Network Platform Overview](https://github.com/VOLTTRON/volttron/wiki/TransactionalNetworkOverview "wikilink")
 
-[ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/QuickStart "wikilink")
+[ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/VOLTTRON-Development-Quick-Start "wikilink")
 
 [ExampleAgents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents "wikilink")
 
