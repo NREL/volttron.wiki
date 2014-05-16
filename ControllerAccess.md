@@ -18,7 +18,7 @@ When configuring a BACnet device be sure to setup the following:
 
 -   target\_address: Address of the BACnet device.
 -   self\_address: IP address of the network interface used to communicate with the device. This is required as the BACnet driver creates a virtual device to do it's communication and it communicates via UDP.
--   register\_config: the csv file use to configure the Modbus device. You should specify the absolute path name of the configuration file. See [BacnetDriver Configure BACnet sMAP driver]
+-   register\_config: the csv file use to configure the Modbus device. You should specify the absolute path name of the configuration file. See [ Configure BACnet sMAP driver](BacnetDriver "wikilink")
 
 <!-- -->
 
@@ -81,4 +81,4 @@ In order to set points, you must start the ActuatorAgent. Launch this as you wou
 </pre>
 .
 
-Please see the ExampleControllerAgent for making use of the ActuatorAgent.
+Please see the [ExampleControllerAgent](ExampleControllerAgent "wikilink") for making use of the [ActuatorAgent](ActuatorAgent "wikilink).
