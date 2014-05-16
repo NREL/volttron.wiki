@@ -81,4 +81,4 @@ In order to set points, you must start the ActuatorAgent. Launch this as you wou
 </pre>
 .
 
-Please see the [ExampleControllerAgent](ExampleControllerAgent "wikilink") for making use of the [ActuatorAgent](ActuatorAgent "wikilink).
+Please see the [ExampleControllerAgent](ExampleControllerAgent "wikilink") for making use of the [ActuatorAgent](ActuatorAgent "wikilink") .
