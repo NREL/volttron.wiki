@@ -12,7 +12,7 @@ The example smap driver ini file is "driver.ini" at the base of the project dire
 When configuring a Modbus device be sure to setup the following:
 
 -   ip\_address: IP address of the Modbus device.
--   register\_config: the csv file use to configure the Modbus device. You should specify the absolute path name of the configuration file. See [ModbusDriver Configure Modbus sMAP driver]
+-   register\_config: the csv file use to configure the Modbus device. You should specify the absolute path name of the configuration file. See [Configure Modbus sMAP driver] (ModbusDriver "wikilink")
 
 When configuring a BACnet device be sure to setup the following:
 
