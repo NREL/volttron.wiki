@@ -1,5 +1,7 @@
 Exampler Controller Agent
 -------------------------
+**Note**, this agent is out of date and will not work with the current actuator/scheduler. Please see [ActuatorAgent documentation] (ActuatorAgent "wikilink").
+
 
 This agent listens for outdoor temperature readings then changes the cool fan speed. It demonstrates pub/sub interaction with the RTU Controller.
 
