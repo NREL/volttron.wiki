@@ -22,4 +22,4 @@ Topics
 
 ### RTU Controller Agent Topics
 
-See the documentation for the ActuatorAgent.
+See the documentation for the [[ActuatorAgent]].
