@@ -20,7 +20,7 @@ To test agent deployment and messaging, build and deploy ListenerAgent: From the
 
 -   volttron/scripts/build-agent.sh ListenerAgent
 -   chmod +x Agents/listeneragent-0.1-py2.7.egg
--   bin/volttron-ctrl install-executable Agents/listeneragent-0.1-py2.7.egg bin/
+-   bin/volttron-ctrl install-executable Agents/listeneragent-0.1-py2.7.egg
 -   bin/volttron-ctrl load-agent Agents/ListenerAgent/listeneragent.launch.json
 -   bin/volttron-ctrl start-agent listeneragent.launch.json
 -   To see that it's running: bin/volttron-ctrl list-agents
