@@ -2,7 +2,6 @@ This agent is used to access the control points of a controller. Agents may requ
 
 This is handled via pub/sub. The available points for a Catalyst 472 are detailed [ here](ControllerDataPoints "wikilink").
 
-See the [ExampleControllerAgent](ExampleControllerAgent "wikilink") for an example of using the ActuatorAgent.
 
 ### Actuator Agent Communication
 
