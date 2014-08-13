@@ -37,9 +37,9 @@ If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](ht
 
 ## Reference Material
 
-[ATES 2012 Paper](http://www.ates2012.org/papers/paper6.pdf)
 [Initial paper. Presented at ASME 2011](http://itme000.louisiana.edu/assign/Solar%20Thermal%20Project/Literature/ASME%20ES%202011/ES2011-54619.pdf)
 
+[ATES 2012 Paper](http://www.ates2012.org/papers/paper6.pdf)
 
 [AAMAS 2013 Demo](http://www.aamas-conference.org/Proceedings/aamas2013/docs/p1367.pdf)
 
