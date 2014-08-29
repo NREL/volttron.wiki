@@ -24,7 +24,7 @@ When configuring a BACnet device be sure to setup the following:
 
     [report 0]
     #Insert your SMAP key after add
-    ReportDeliveryLocation = http://smap.lbl.gov/backend/add/<INSERT YOUR KEY HERE>
+    ReportDeliveryLocation = http://<SMAP URL>/backend/add/<INSERT YOUR KEY HERE>
 
     [/]
     type = Collection
