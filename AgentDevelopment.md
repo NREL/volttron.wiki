@@ -37,7 +37,7 @@ It is recommended that developers look at the ListenerAgent before developing th
 We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ matching](SubscriptionMatching "wikilink") package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
 
 
-        @match_start('heartbeat/listeneragent')
+        @matching.match_start('heartbeat/listeneragent')
         def on_heartbeat_topic(self, topic, headers, message, match):
                print "TestAgent got\nTopic: {topic}, {headers}, Message: {message}".format(topic=topic, headers=headers, message=message)
 
