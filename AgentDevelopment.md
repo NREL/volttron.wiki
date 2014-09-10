@@ -10,7 +10,7 @@ It is recommended that developers look at the ListenerAgent before developing th
 
 ### Create Agent Code
 
--   In tester, create a file called "`<u>init</u>.py`" which tells Python to treat this folder as a package
+-   In tester, create a file called "`__init__.py`" which tells Python to treat this folder as a package
 -   In the tester package folder, create the file testagent.py
 -   Create a class called TestAgent
     -   Import the packages and classes we will need:
