@@ -11,7 +11,7 @@ It is recommended that developers look at the ListenerAgent before developing th
 ### Create Agent Code
 
 -   In tester, create a file called "`__init__.py`" which tells Python to treat this folder as a package
--   In the tester package folder, create the file testagent.py
+-   In the tester package folder, create the file agent.py
 -   Create a class called TestAgent
     -   Import the packages and classes we will need:
 
@@ -43,7 +43,7 @@ We will set our agent up to listen to heartbeat messages (published by ListenerA
 
 #### Argument Parsing and Main
 
-Our agent will need to be able to parse arguments being passed on the command line by the agent launcher. Use the utils.default\_main method to handle argument parsing and other default behavior. Create a main method which can be called by the launcher.
+Our agent will need to be able to parse arguments being passed on the command line by the agent launcher. Use the utils.default-main method to handle argument parsing and other default behavior. Create a main method which can be called by the launcher.
 
     def main(argv=sys.argv):
         '''Main method called by the eggsecutable.'''
@@ -115,7 +115,7 @@ With the platform running, execute the following steps:
 -   Install the executable into the platform: "bin/volttron-ctrl install-executable Agents/testeragent-.1-py2.7.egg"
 -   Load the agent configuration file: "bin/volttron-ctrl load-agent Agents/TestAgent/testagent.launch.json"
 -   Start the platform by running "bin/volttron-lite -c dev-config.ini -l volttron.log -v -v"
--   Launch the agent by running "bin/volttron-ctrl start\_agent testagent.launch.json"
+-   Launch the agent by running "bin/volttron-ctrl start-agent testagent.launch.json"
 -   Check that it is running: "bin/volttron-ctrl list-agents"
 -   Check the log file for messages: "tail volttron.log"
 
