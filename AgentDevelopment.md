@@ -102,7 +102,7 @@ For TestAgent,
 
 The agent code must now be packaged up for use by the platform. The build-agent.sh script will build the eggsecutable package using the setup.py file we defined earlier.
 
-From the volttron directory: "scripts/build-agent.sh TestAgent".
+From the project directory: "volttron/scripts/build-agent.sh TestAgent".
 
 This creates an egg file in the Agents directory which, along with the launch configuration file, would be sent to a deployed platform for installation. For local testing, you may need to change permissions on the file: "chmod +x Agents/testeragent-.1-py2.7.egg"
 
