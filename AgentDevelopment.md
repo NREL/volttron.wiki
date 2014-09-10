@@ -52,7 +52,7 @@ Our agent will need to be able to parse arguments being passed on the command li
                            argv=argv)
 
 
-    if <u>name</u> == '<u>main</u>':
+    if __name__ == '__main__':
         # Entry point for script
         try:
             sys.exit(main())
