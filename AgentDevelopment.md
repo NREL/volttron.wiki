@@ -112,7 +112,7 @@ This creates an egg file in the Agents directory which, along with the launch co
 
 With the platform running, execute the following steps:
 
--   Install the executable into the platform: "bin/volttron-ctrl install-executable Agents/testeragent-.1-py2.7.egg"
+-   Install the executable into the platform: "bin/volttron-ctrl install-executable Agents/testeragent-0.1-py2.7.egg"
 -   Load the agent configuration file: "bin/volttron-ctrl load-agent Agents/TestAgent/testagent.launch.json"
 -   Start the platform by running "bin/volttron-lite -c dev-config.ini -l volttron.log -v -v"
 -   Launch the agent by running "bin/volttron-ctrl start-agent testagent.launch.json"
