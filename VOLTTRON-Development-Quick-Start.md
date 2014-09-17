@@ -2,6 +2,8 @@ A detailed guide to starting development can be found here:  [VOLTTRON User's Gu
 
 [ Install required software](DevelopmentPrerequisites "wikilink")
 
+[ Building the VOLTTRON project](BuildingTheProject "wikilink")
+
 [ VOLTTRON Development in Eclipse](EclipseDevEnvironment "wikilink")
 
-[ Building the VOLTTRON project](BuildingTheProject "wikilink")
+
