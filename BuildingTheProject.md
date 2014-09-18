@@ -16,7 +16,7 @@ To test that installation worked, start up the platform:
 -   If it starts with no errors then your setup is correct
 -   If you are developing in Eclipse, then you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
 
-To test agent deployment and messaging, build and deploy ListenerAgent: From the rtunetwork directory
+To test agent deployment and messaging, build and deploy ListenerAgent: From the volttron directory
 
 -   volttron/scripts/build-agent.sh ListenerAgent
 -   chmod +x Agents/listeneragent-0.1-py2.7.egg
