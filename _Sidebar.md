@@ -24,4 +24,4 @@ Platform Administration
 
 Drivers
 * [Bacnet Driver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver "wikilink")
-* [Modbus Drivers](https://github.com/VOLTTRON/volttron/wiki/ModbusDrivers "wikilink") 
+* [Modbus Drivers](https://github.com/VOLTTRON/volttron/wiki/ModbusDriver "wikilink") 
