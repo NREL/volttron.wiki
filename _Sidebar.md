@@ -6,12 +6,12 @@
 
 [ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/VOLTTRON-Development-Quick-Start "wikilink")
 * [Building VOLTTRON] (https://github.com/VOLTTRON/volttron/wiki/BuildingTheProject "wikilink")
-* [ExampleAgents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents "wikilink")
+* [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents "wikilink")
 * [Agent Development](https://github.com/VOLTTRON/volttron/wiki/AgentDevelopment "wikilink")
 
 Platform Administration
-* [PlatformCommands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands "wikilink")
-* [PlatformConfiguration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration "wikilink")
+* [Platform Commands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands "wikilink")
+* [Platform Configuration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration "wikilink")
 
 
 [Platform Services](https://github.com/VOLTTRON/volttron/wiki/PlatformServiceAgents "wikilink")
@@ -23,5 +23,5 @@ Platform Administration
 * [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging "wikilink")
 
 Drivers
-* [BacnetDriver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver "wikilink")
-* [ModbusDrivers](https://github.com/VOLTTRON/volttron/wiki/ModbusDrivers "wikilink") 
+* [Bacnet Driver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver "wikilink")
+* [Modbus Drivers](https://github.com/VOLTTRON/volttron/wiki/ModbusDrivers "wikilink") 
