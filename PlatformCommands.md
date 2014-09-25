@@ -1,53 +1,62 @@
 Platform Commands
 -----------------
 
-To startup the platform, specify the config file with -c <config file>. To specify a log file, use: -l <filename>
+With the exception of packaged agent wheel files, all VOLTTRON files for a platform instance are stored under a single directory known as the VOLTTRON home. This home directory is set via the VOLTTRON_HOME environment variable and defaults to ~/.volttron. Multiple instances of the platform may exist under the same account on a system by setting the VOLTTRON_HOME environment variable appropriately before executing VOLTTRON commands.
 
-`bin/volttron-lite -c config.ini -l volttron.log`
+Configuration files use a modified INI format where section names are command names for which the settings in the section apply. Settings before the first section are considered global and will be used by all commands for which the settings are valid. Settings keys are long options (with or without the opening --) and are followed by a colon (:) or equal (=) and then the value. Boolean options need not include the separator or value, but may specify a value of 1, yes, or true for true or 0, no, or false for false.
+
+A default configuration file, $VOLTTRON_HOME/config, may be created to override default options. If it exists, it will be automatically parsed before all other command-line options. To skip parsing the default configuration file, either move the file out of the way or set the SKIP_VOLTTRON_CONFIG environment variable.
+
+All commands and sub-commands have help available with "-h" or "--help". Additional configuration files may be specified with "-c" or "--config". To specify a log file, use "-l" or "--log".
+
+```
+bin/volttron -c config.ini -l volttron.log
+```
 
 Full options:
 
-    Volttron Lite agent platform daemon
-
     optional arguments:
-      -b, --background      background (daemonize) the process
       -c FILE, --config FILE
-                            read configuration from FILE
-      --gid GID             change group to given GID; only used with -b
+                        read configuration from FILE
       -l FILE, --log FILE   send log output to FILE instead of stderr
       -L FILE, --log-config FILE
-                            read logging configuration from FILE
-      -p FILE, --pid-file FILE
-                            write process ID to FILE; only used with -b
+                        read logging configuration from FILE
       -q, --quiet           decrease logger verboseness; may be used multiple
-                            times
-      -s SECTION.NAME=VALUE, --set SECTION.NAME=VALUE
-                            specify additional configuration
-      --uid UID             change user to given UID; only used with -b
+                        times
       -v, --verbose         increase logger verboseness; may be used multiple
-                            times
+                        times
+      --verboseness LEVEL   set logger verboseness
       --help                show this help message and exit
-      --version             show version information and exit
+      --version             show program's version number and exit
 
-The platform can accept commands during operation using bin/volttron-ctrl <command>
+volttron-ctl commands:
+  
+    install             install agent from wheel
+    tag                 set, show, or remove agent tag
+    remove              remove agent
+    list                list installed agent
+    status              show status of agents
+    clear               clear status of defunct agents
+    enable              enable agent to start automatically
+    disable             prevent agent from start automatically
+    start               start installed agent
+    stop                stop agent
+    run                 start any agent by path
+    shutdown            stop all agents
 
-    usage: volttron-ctrl command [options]
+volttron-pkg commands:
+    usage: volttron-pkg [-h] {package,repackage,configure} ...
 
-    Control volttron and perform other related tasks
+    optional arguments:
+      -h, --help            show this help message and exit
 
-    list of commands:
-      disable-agent       prevent agent from starting automatically
-      enable-agent        enable agent to start automatically
-      help                display help about commands
-      install-executable  install agent executable
-      list-agents         list agents
-      list-executables    list agent executables
-      load-agent          install agent launch file
-      remove-executable   remove agent executable
-      run-agent           run agent(s) defined in config file(s)
-      shutdown            stop all agents
-      start-agent         start installed agent
-      stop-agent          stop running agent
-      unload-agent        remove agent launch file
+    subcommands:
+      valid subcommands
 
-    Use <tt>volttron-ctrl -v</tt> to show aliases and global options.
+      {package,repackage,configure}
+                        additional help
+        package             Create agent package (whl) from a directory or
+                        installed agent name.
+        repackage           Creates agent package from a currently installed
+                        agent.
+        configure           add a configuration file to an agent package

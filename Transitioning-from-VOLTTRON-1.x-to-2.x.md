@@ -1,0 +1,3 @@
+VOLTTRON(tm) 2.0 introduces new features such as agent packaging/verification, agent mobility, and agent resource monitoring. In addition, some existing features from 1.2 have been refactored. These changes are mostly confined to platform administration and should require minimal changes to existing agents aside from fixing imports and any hardcoded paths/topics in the code.
+
+The most visible changes have been to the platform commands for building and managing agents. Please see [PlatformCommands] (PlatformCommands "wikilink") for these changes.

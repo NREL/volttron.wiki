@@ -1,16 +1,13 @@
-# Welcome to the VOLTTRON(tm) wiki. 
+# Welcome to the VOLTTRON™ wiki. 
 
 ***
 
-The project is in transition from another repository and wiki. We apologize for any inconvenience during this phase.
+This wiki documents the latest release of VOLTTRON™ 2.0. For VOLTTRON 1.2 documentation, please see the [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
 
-As the wiki is being updated, you may run into problems with missing or confusing pages. Please file an Issue in github if you come across these pages and we will prioritize them.
-
-**Note: As part of this change, the project directory has changed from rtunetwork to volttron.**
-
+For differences between the two versions, please see [VOLTTRON 1.2 to 2.0 migration](1.2-2.0_Migration "wikilink")
 ***
 
-VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves
+VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves.
 
 The main features of the VOLTTRON platform are:
 
@@ -31,6 +28,8 @@ The main features of the VOLTTRON platform are:
 
 ## New to VOLTTRON?
 
+**Please note**, the User Guide is being updated to reflect the changes for VOLTTRON 2.0. Until this is finished, please see the [QuickStart](VOLTTRON-Development-Quick-Start "wikilink") page.
+
 If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](http://buildingsystems.pnnl.gov/documents/buildinggrid/PNNL-23182.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
 
@@ -46,4 +45,3 @@ If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](ht
 [Grid and Vehicles paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=6799774)
 
 [VOLTTRON Overview Video](https://www.youtube.com/watch?v=IBwtCjiBvR0)
-

@@ -1,26 +1,30 @@
-The Volttron Lite project includes scripts which automatically pull down dependencies and build the libraries: bootstrap is a one-time use script. Use it after the initial checkout, then use "bin/buildout -N" after that.
+The VOLTTRON project includes a bootstrap script which automatically downloads dependencies and builds VOLTTRON. The script also creates a Python virtual environment for use by the project which can be activated after bootsraping with ". env/bin/activate". This activated Python virtual environment should be used for subsequent bootstraps whenever there are significant changes. The system's Python need only be used on the initial bootstrap.
 
-Ensure you have installed the [ required packages](DevelopmentPrerequisites "wikilink") before proceeding. Especially if you intend to develop in Eclipse, we recommend creating a directory: \~/workspace In this directory:
+Before bootstrapping, ensure the [required packages](DevelopmentPrerequisites "wikilink") are installed. If you intend to develop in Eclipse, we recommend creating the work directory: \~/workspace. Then run the following commands in the work directory:
 
--   git clone <https://github.com/VOLTTRON/volttron>
--   cd volttron
--   ./bootstrap
-    -   If bootstrap fails before finishing (for instance from a timeout), run: bin/buildout -N
+- git clone <https://github.com/VOLTTRON/volttron>
+- cd volttron
+- python2.7 bootstrap.py
 
-Note: If bootstrap or buildout fails, try "bin/buildout -N" again. Also, some packages (especially numpy) can be very verbose when they install. Please wait for the wall of text to finish.
+Note: Some packages (especially numpy) can be very verbose when they install. Please wait for the wall of text to finish.
 
-To test that installation worked, start up the platform:
+To test that installation worked, start up the platform in verbose mode and set a log file:
 
--   Edit the dev-config.ini file to ensure the paths match up to your installation
--   bin/volttron-lite -c dev-config.ini
--   If it starts with no errors then your setup is correct
--   If you are developing in Eclipse, then you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
+- Activate the paltform: `. env/bin/activate`
+- Start the platform `volttron -vv -l volttron.log&`
+- If it starts with no errors, then your setup is correct
+- If you are developing in Eclipse, you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
 
-To test agent deployment and messaging, build and deploy ListenerAgent: From the volttron directory
+Note: The default working directory is ~/.volttron. The default directory for creation of agent packages is /tmp/volttron_wheels
 
--   volttron/scripts/build-agent.sh ListenerAgent
--   chmod +x Agents/listeneragent-0.1-py2.7.egg
--   bin/volttron-ctrl install-executable Agents/listeneragent-0.1-py2.7.egg
--   bin/volttron-ctrl load-agent Agents/ListenerAgent/listeneragent.launch.json
--   bin/volttron-ctrl start-agent listeneragent.launch.json
--   To see that it's running: bin/volttron-ctrl list-agents
+To test agent deployment and messaging, build and deploy ListenerAgent. From the volttron directory:
+
+- Activate the paltform (if not already activated): `. env/bin/activate`
+- Package the agent: `volttron-pkg package Agents/ListenerAgent`
+- Set the config file: `volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent/config`
+- Install agent into platform (with platform running): `volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl`
+- Start the agent: `volttron-ctl start --name listeneragent-0.1`
+- Check status: `volttron-ctl status`
+- Note the uuid
+- Check that Listener is publishing heartbeat message: `cat volttron.log`
+- Stop the agent with: `volttron-ctl stop --name listeneragent-0.1` or with `volttron-ctl stop <uuid>`
