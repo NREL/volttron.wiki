@@ -35,21 +35,24 @@ Eclipse should now be configured to use the project's environment.
 To test the installation:
 
 -   Setup a run configuration for the platform
-    -   In the Package Explorer view, open the bin folder
-    -   Right-click on volttron-lite and select Run As -\> Python Run (this will create a run configuration but fail)
+    -   In the Package Explorer view, open the env/bin folder
+    -   Right-click on volttron and select Run As -\> Python Run (this will create a run configuration but fail)
     -   On the menu bar, pick Run -\> Run Configurations...
-    -   Under Python Run pick "volttron volttron-lite"
+    -   Under Python Run pick "volttron volttron"
     -   Click on the Argument tab
     -   Change Working Directory to Default
-    -   In the Program arguments box, add: "-c dev-config.ini" This sets up running the platform in a development mode
     -   Click Run, this launches the platform. If the run does not succeed, click the all stop icon (two red boxes overlaid) on the console and then retry.
 -   Setup a run configuration for the ListenerAgent
     -   In the Package Explorer view, open Agents -\> ListenerAgent --\> listener
-    -   Righ-click on listeneragent.py and select Run As -\> Python Run (this will create a run configuration but fail)
+    -   Righ-click on agent.py and select Run As -\> Python Run (this will create a run configuration but fail)
     -   On the menu bar, pick Run -\> Run Configurations...
-    -   Under Python Run pick "rtunetwork listeneragent.py"
-    -   Click on the Argument tab
+    -   Under Python Run pick "volttron agent.py"
+    -   Click on the Arguments tab
     -   Change Working Directory to Default
-    -   In the Program arguments box, add: "--config Agents/ListenerAgent/listeneragent.launch.json --pub ipc:///tmp/volttron-lite-agent-publish --sub ipc:///tmp/volttron-lite-agent-subscribe" This launches the agent with the dev settings the platform is using
+    -   In the Environment tab, add
+       - AGENT_CONFIG = /home/<USER>/git/Agents/ListenerAgent/config
+       - AGENT_PUB_ADDR = ipc:///home/<USER>/.volttron/run/publish
+       - AGENT_SUB_ADDR = ipc:///home/<USER>/.volttron/run/subscribe
+
     -   Click Run, this launches the agent
     -   You should see the agent start to publish and receive its own heartbeat message
