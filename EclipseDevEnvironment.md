@@ -4,23 +4,7 @@ The Eclipse IDE has a Python plugin which is already installed in the VOLTTRON V
 
 The VOLTTRON code is stored in a git repository. There is a plugin available for Eclipse that makes development more convenient (note: you must have Git [already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](BuildingTheProject "wikilink")):
 
--   Help -\> Install New Software
--   Click on the "Add" button
--   For name use: EGit
--   For location: \<http://download.eclipse.org/egit/updates \>
--   After hitting OK, check the box for: Check Select All
--   Click through Next, Agree to Terms, then Finish
--   Allow Eclipse to restart
-
-After installing Eclipse, you must add the PyDev plugin to the environment. In Eclipse:
-
--   Help -\> Install New Software
--   Click on the "Add" button
--   For name use: PyDev
--   For location: [\<http://pydev.org/updates\>](http://pydev.org/updates)
--   Check the box for PyDev
--   Click through Next, Agree to Terms, Finish
--   Allow Eclipse to restart
+If your version of Eclipse has the Eclipse Marketplace, find and install EGit and PyDev. If your version of Eclipse does not have the marketplace follow these [[instructions|Manual-Plugin-Install]].
 
 The project can now be checked out from the repository into Eclipse.
 -   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the git clone portion.
