@@ -23,13 +23,14 @@ The project can now be checked out from the repository into Eclipse.
 * Switch to the PyDev perspective
 
 -   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the git clone portion.
--   After changing the filesystem outside Eclipse, right-click on the project name and select Refresh
+-   Right-click on the project name and select Refresh so that Eclipse will pickup the filesystem changes
 -   PyDev must now be pointed at the correct version of Python.
     -   Window-\> Preferences
     -   Expand PyDev
     -   Select Interpreter-Python
+![Finish import](files/setup-python.png)
     -   Hit New
-    -   Hit Browse and browse to the Python in the bin directory of the volttron project. Then hit Ok
+    -   Hit Browse and browse to the Python in the env/bin directory of the volttron project. Then hit Ok
     -   Select All, then Hit Ok
     -   You may need to redo this after a platform update and buildout
 -   In the Project/PackageExplorer view on the left, right-click on the project, PyDev-\> Set as PyDev Project
