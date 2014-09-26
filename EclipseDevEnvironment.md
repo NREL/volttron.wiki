@@ -7,6 +7,16 @@ The VOLTTRON code is stored in a git repository. There is a plugin available for
 If your version of Eclipse has the Eclipse Marketplace, find and install EGit and PyDev. If your version of Eclipse does not have the marketplace follow these [[instructions|Manual-Plugin-Install]].
 
 The project can now be checked out from the repository into Eclipse.
+
+* Open the Git view
+![Select Git view](files/git-view.png)
+* Clone a Git Repository
+![Clone existing repo](files/clone-existing.png)
+* Fill out the URI: https://github.com/VOLTTRON/volttron
+![Clone existing repo](files/select-repo.png)
+* **Select the 2.x branch**
+![Clone existing repo](files/select-branch.png)
+
 -   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the git clone portion.
 -   After changing the filesystem outside Eclipse, right-click on the project name and select Refresh
 -   PyDev must now be pointed at the correct version of Python.
@@ -43,4 +53,3 @@ To test the installation:
     -   In the Program arguments box, add: "--config Agents/ListenerAgent/listeneragent.launch.json --pub ipc:///tmp/volttron-lite-agent-publish --sub ipc:///tmp/volttron-lite-agent-subscribe" This launches the agent with the dev settings the platform is using
     -   Click Run, this launches the agent
     -   You should see the agent start to publish and receive its own heartbeat message
-
