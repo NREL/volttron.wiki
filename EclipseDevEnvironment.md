@@ -1,4 +1,4 @@
-# This page is out of date
+# This page is in the process of being updated
 
 The Eclipse IDE has a Python plugin which is already installed in the VOLTTRON VM. In order to setup Eclipse outside the VM, download the IDE from: <http://www.eclipse.org/> or through the Software Manager in Linux.
 
