@@ -28,7 +28,9 @@ The project can now be checked out from the repository into Eclipse.
     -   Window-\> Preferences
     -   Expand PyDev
     -   Select Interpreter-Python
+
 ![Finish import](files/setup-python.png)
+
     -   Hit New
     -   Hit Browse and browse to the Python in the env/bin directory of the volttron project. Then hit Ok
     -   Select All, then Hit Ok
