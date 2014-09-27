@@ -33,20 +33,25 @@ The project can now be checked out from the repository into Eclipse.
 
     -   Hit New
     -   Hit Browse and browse to the Python in the env/bin directory of the volttron project. Then hit Ok
+
+![Pick Python](files/pick-python.png)
+
     -   Select All, then Hit Ok
+![Pick Python](files/confirm-python.png)
     -   You may need to redo this after a platform update and buildout
 -   In the Project/PackageExplorer view on the left, right-click on the project, PyDev-\> Set as PyDev Project
 -   Switch to the PyDev perspective (if it has not already switched), Window -\> Open Perspective -\> PyDev
-
+![Pick Python](files/set-as-pydev.png)
 Eclipse should now be configured to use the project's environment.
 
 To test the installation:
 
 -   Setup a run configuration for the platform
     -   In the Package Explorer view, open the env/bin folder
-    -   Right-click on volttron and select Run As -\> Python Run (this will create a run configuration but fail)
+    -   Create a new Run Configuration
     -   On the menu bar, pick Run -\> Run Configurations...
-    -   Under Python Run pick "volttron volttron"
+    -   Create a new configuration and choose env/bin/volttron for the Main Module
+![Pick Python](files/volttron-pick-main.png)
     -   Click on the Argument tab
     -   Change Working Directory to Default
     -   Click Run, this launches the platform. If the run does not succeed, click the all stop icon (two red boxes overlaid) on the console and then retry.
@@ -58,9 +63,10 @@ To test the installation:
     -   Click on the Arguments tab
     -   Change Working Directory to Default
     -   In the Environment tab, add
-       - AGENT_CONFIG = /home/<USER>/git/Agents/ListenerAgent/config
+       - AGENT_CONFIG = /home/<USER>/git/volttron/Agents/ListenerAgent/config
        - AGENT_PUB_ADDR = ipc:///home/<USER>/.volttron/run/publish
        - AGENT_SUB_ADDR = ipc:///home/<USER>/.volttron/run/subscribe
-
+![Pick Python](files/listener-set-vars.png)
+![Pick Python](files/listener-all-vars.png)
     -   Click Run, this launches the agent
     -   You should see the agent start to publish and receive its own heartbeat message
