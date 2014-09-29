@@ -61,9 +61,9 @@ To test the installation:
     -   Click on the Arguments tab
     -   Change Working Directory to Default
     -   In the Environment tab, add
-       - AGENT_CONFIG = /home/<USER>/git/volttron/Agents/ListenerAgent/config
-       - AGENT_PUB_ADDR = ipc:///home/<USER>/.volttron/run/publish
-       - AGENT_SUB_ADDR = ipc:///home/<USER>/.volttron/run/subscribe
+       - AGENT_CONFIG = /home/\<USER\>/git/volttron/Agents/ListenerAgent/config
+       - AGENT_PUB_ADDR = ipc:///home/\<USER\>/.volttron/run/publish
+       - AGENT_SUB_ADDR = ipc:///home/\<USER\>/.volttron/run/subscribe
 ![Pick Python](files/listener-set-vars.png)
 ![Pick Python](files/listener-all-vars.png)
     -   Click Run, this launches the agent
