@@ -89,4 +89,5 @@ In order to run this example:
         grep Greeter2 platform1.log -a
 `2014-09-30 17:13:41,840 (greeteragent-0.1 13878) greeter.agent DEBUG: Topic: greetings/hello, Headers: Headers({u'Date': u'2014-10-01 00:13:41.831539Z', u'Cookie': u'Greeter2', u'AgentID': u'Greeter2', u'Content-Type': [u'application/json']}), Message: ['{"message":"HELLO from Greeter2!"}']`
 
-    grep Greeter1 platform2.log -a
+        grep Greeter1 platform2.log -a
+
