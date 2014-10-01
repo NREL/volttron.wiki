@@ -25,6 +25,7 @@ GreeterAgent config:
     }
 
 
+[[PlatformConfiguration]]
 
     . env/bin/activate
 
