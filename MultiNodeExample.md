@@ -19,6 +19,7 @@ MultiBuilding config:
     }
 
 GreeterAgent config:
+
     {
          "agentid": "Greeter1",
          "receiving_platforms": ["platform2"]
