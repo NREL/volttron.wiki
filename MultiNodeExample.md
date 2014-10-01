@@ -38,55 +38,55 @@ In order to run this example:
 
 * First activate the platform:
 
-    . env/bin/activate
+        . env/bin/activate
 
 * Then, create the directories which will be used by each platform as its VOLTTRON_HOME:
 
-    mkdir ~/.platform1
-    mkdir ~/.platform2
+        mkdir ~/.platform1
+        mkdir ~/.platform2
 
 * Start the first platform:
 
-    VOLTTRON_HOME=~/.platform1 volttron -vv -l platform1.log&
+        VOLTTRON_HOME=~/.platform1 volttron -vv -l platform1.log&
 
 * Build, configure, and install the multibuilding platform agent. The Agent is installed with "multinode=" to tag the agent at the same time it is installed. This is a convenient way to refer to the agent later.
 
-    VOLTTRON_HOME=~/.platform1 volttron-pkg package Agents/MultiBuilding
-    VOLTTRON_HOME=~/.platform1 volttron-pkg configure /tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl Agents/MultiNodeExample/multicomm.service
-    VOLTTRON_HOME=~/.platform1 volttron-ctl install multinode=/tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl
+        VOLTTRON_HOME=~/.platform1 volttron-pkg package Agents/MultiBuilding
+        VOLTTRON_HOME=~/.platform1 volttron-pkg configure /tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl Agents/MultiNodeExample/multicomm.service
+        VOLTTRON_HOME=~/.platform1 volttron-ctl install multinode=/tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl
 
 * Build, configure, and install the GreeterAgent
 
-    VOLTTRON_HOME=~/.platform1 volttron-pkg package Agents/MultiNodeExample
-    VOLTTRON_HOME=~/.platform1 volttron-pkg configure /tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl Agents/MultiNodeExample/agent1.config
-    VOLTTRON_HOME=~/.platform1 volttron-ctl install greeter=/tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl
+        VOLTTRON_HOME=~/.platform1 volttron-pkg package Agents/MultiNodeExample
+        VOLTTRON_HOME=~/.platform1 volttron-pkg configure /tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl Agents/MultiNodeExample/agent1.config
+        VOLTTRON_HOME=~/.platform1 volttron-ctl install greeter=/tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl
 
 * Start the second platform:
 
-    VOLTTRON_HOME=~/.platform2 volttron -vv -l platform2.log&
+        VOLTTRON_HOME=~/.platform2 volttron -vv -l platform2.log&
 
 * Build, configure, and install the MultiBuilding service for the second platform
 
-    VOLTTRON_HOME=~/.platform2 volttron-pkg package Agents/MultiBuilding
-    VOLTTRON_HOME=~/.platform2 volttron-pkg configure /tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl Agents/MultiNodeExample/multicomm2.service
-    VOLTTRON_HOME=~/.platform2 volttron-ctl install multinode=/tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl
+        VOLTTRON_HOME=~/.platform2 volttron-pkg package Agents/MultiBuilding
+        VOLTTRON_HOME=~/.platform2 volttron-pkg configure /tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl Agents/MultiNodeExample/multicomm2.service
+        VOLTTRON_HOME=~/.platform2 volttron-ctl install multinode=/tmp/volttron_wheels/multibuildingagent-0.1-py2-none-any.whl
 
 * Build, configure, and install the GreeterAgent for the second platform
     
-    VOLTTRON_HOME=~/.platform2 volttron-pkg package Agents/MultiNodeExample
-    VOLTTRON_HOME=~/.platform2 volttron-pkg configure /tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl Agents/MultiNodeExample/agent2.config
-    VOLTTRON_HOME=~/.platform2 volttron-ctl install greeter=/tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl
+        VOLTTRON_HOME=~/.platform2 volttron-pkg package Agents/MultiNodeExample
+        VOLTTRON_HOME=~/.platform2 volttron-pkg configure /tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl Agents/MultiNodeExample/agent2.config
+        VOLTTRON_HOME=~/.platform2 volttron-ctl install greeter=/tmp/volttron_wheels/greeteragent-0.1-py2-none-any.whl
     
 * Start up the agents on both platforms by referring to them by the tag they were installed with
 
-    VOLTTRON_HOME=~/.platform1 volttron-ctl start --tag multinode
-    VOLTTRON_HOME=~/.platform1 volttron-ctl start --tag greeter
-    VOLTTRON_HOME=~/.platform2 volttron-ctl start --tag multinode
-    VOLTTRON_HOME=~/.platform2 volttron-ctl start --tag greeter
+        VOLTTRON_HOME=~/.platform1 volttron-ctl start --tag multinode
+        VOLTTRON_HOME=~/.platform1 volttron-ctl start --tag greeter
+        VOLTTRON_HOME=~/.platform2 volttron-ctl start --tag multinode
+        VOLTTRON_HOME=~/.platform2 volttron-ctl start --tag greeter
     
 * Check the logs for each platform for the presence of messages from the other platform's GreeterAgent
 
-    grep Greeter2 platform1.log -a
+        grep Greeter2 platform1.log -a
 `2014-09-30 17:13:41,840 (greeteragent-0.1 13878) greeter.agent DEBUG: Topic: greetings/hello, Headers: Headers({u'Date': u'2014-10-01 00:13:41.831539Z', u'Cookie': u'Greeter2', u'AgentID': u'Greeter2', u'Content-Type': [u'application/json']}), Message: ['{"message":"HELLO from Greeter2!"}']`
 
     grep Greeter1 platform2.log -a
