@@ -8,7 +8,7 @@
 * [Building VOLTTRON] (https://github.com/VOLTTRON/volttron/wiki/BuildingTheProject "wikilink")
 * [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents "wikilink")
 * [Agent Development](https://github.com/VOLTTRON/volttron/wiki/AgentDevelopment "wikilink")
-
+* [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance "wikilink")
 Platform Administration
 * [Platform Commands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands "wikilink")
 * [Platform Configuration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration "wikilink")
