@@ -3,7 +3,7 @@ Controller Access
 
 There are configuration files you must edit to use keys generated for your lab. Do not check these files into the repository. You should keep them private.
 
-The example smap driver ini file is "driver.ini" at the base of the project directory. Please edit this file to reflect your setup:
+The example smap driver ini file is "driver.ini" in the drivers directory. Please edit this file to reflect your setup. Note, for testing purposes, ReportDeliveryLocation and uuid can be found at [[sMAP-Test-Instance]].
 
 -   ReportDeliveryLocation: requires an admin key from sMAP
 -   Metadata/SourceName: The name of the source for your catalyst
