@@ -1,3 +1,4 @@
+* [Obtaining and Enabling Auth](Enabling Auth)
 * [Signing and Verification of Agent Packages](Sign and Verify Agent)
 * [Resource Monitor](Resource Monitor)
 * [Execution Contract](Execution Contract)
