@@ -26,9 +26,9 @@ Platform Administration
 
 [Volttron Auth](Enhanced Volttron "wikilink")
 * [Obtaining and Enabling Auth](Enabling Auth)
-* [Agent Signing](https://github.com/VOLTTRON/volttron/wiki/Signing "wikilink")
-* [Agent Mobility](https://github.com/VOLTTRON/volttron/wiki/Mobility "wikilink")
-* [Example Agent "Ping-Pong"](https://github.com/VOLTTRON/volttron/wiki/PingPong "wikilink")
+* [Agent Signing](Agent Signing)
+* [Agent Mobility](Agent Mobility)
+* [Example Agent "Ping-Pong"](Ping Pong Agent)
 
 Drivers
 * [Bacnet Driver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver "wikilink")
