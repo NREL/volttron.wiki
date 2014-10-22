@@ -2,4 +2,4 @@
 * [Signing and Verification of Agent Packages](Sign and Verify Agent)
 * [Resource Monitor](Resource Monitor)
 * [Execution Contract](Execution Contract)
-* [Example "Ping Pong" Agent](Example Agent)
+* [Example "Ping Pong" Agent](Ping-Pong-Agent)
