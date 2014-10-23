@@ -1,4 +1,10 @@
-The Vol
+Volttron Restricted is an extra package on top of the volttron platform.  If you are interested in these features, please contact Jereme Ha  It contains the following security enhancements:
+* The creation and usage of platform specific Certificate Authority (CA) certificates.
+* Multi-level signing of agent packages.
+* Multi-level verification of signed packages during agent execution.
+* Command line and agent based mobility.
+* Allows developer to customize an execution contract for required resources on the platform.
+ 
 * [Obtaining and Enabling Auth](Enabling Auth)
 * [Signing and Verification of Agent Packages](Agent-Signing)
 * [Resource Monitor](Resource Monitor)
