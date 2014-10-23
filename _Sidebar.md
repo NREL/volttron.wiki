@@ -24,8 +24,8 @@ Platform Administration
 * [Logging](https://github.com/VOLTTRON/volttron/wiki/Logging "wikilink")
 * [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging "wikilink")
 
-[Volttron Auth](Volttron-Auth "wikilink")
-* [Obtaining and Enabling Auth](Enabling-Auth)
+[Volttron Restricted](Volttron-Restricted)
+* [Obtaining Volttron Restricted](Enabling-Auth)
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
 * [Example Agent "Ping-Pong"](Ping-Pong-Agent)
