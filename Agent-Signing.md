@@ -11,4 +11,8 @@ The additional (sub)commands:
 
 * create_ca - Creates a platform specific root CA.  When this command is executed the user will be required to respond to prompts in order to fill out the certificate's data.
 * create_cert - Allows the creation of a ca signed certificate.  A type of certificate must be specified as (--creator | --soi | --initiator | --platform) and the name(--name) of the certificate may be specified.  The name will be used as the filename for the certificate on the platform.
+* sign - Signs the agent package at the specified level.  
+** (REQUIRED) Agent package to be signed.
+** (REQUIRED) Signing level must be specified as one of (--creator | --soi | --initiator | --platform) and must be presented in the correct order.  In other words an soi cannot sign the package until the creator has signed it.  
+** A --contract (resource contract) file may be specified during the creator signing.  A --config-file can be specified during the 
 
