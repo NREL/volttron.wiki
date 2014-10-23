@@ -17,3 +17,5 @@ The additional (sub)commands:
   * --contract (resource contract) a file containing the definition of the necessary agent resources needed to execute properly.  This option is only available to the creator.
   * --config-file a file used to define custom configuration for the starting of agent on the platform.  This option is available to the initiator.
   * --certs_dir Allows the specification of where the certificate store is located.  If this is not specified the default certificate store will be used.
+* verify Allows the user to verify a package is valid.
+  * package - The agent package to validate against.
