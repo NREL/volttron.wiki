@@ -10,10 +10,5 @@ When the Volttron Restricted package is installed on a platform the volttron-pkg
 The additional (sub)commands:
 
 * create_ca - Creates a platform specific root CA.  When this command is executed the user will be required to respond to prompts in order to fill out the certificate's data.
-* create_cert - Allows the creation of a ca signed certificate.  A type of certificate must be specified and the name(filename) of the certificate may be specified.
-
-> usage: volttron-pkg create_cert [-h]
->                                 (--creator | --soi | --initiator | --platform)
->                                 [--name NAME]
-
+* create_cert - Allows the creation of a ca signed certificate.  A type of certificate must be specified as (--creator | --soi | --initiator | --platform) and the name(--name) of the certificate may be specified.  The name will be used as the filename for the certificate on the platform.
 
