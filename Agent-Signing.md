@@ -15,6 +15,4 @@ The additional (sub)commands:
 >                                 (--creator | --soi | --initiator | --platform)
 >                                 [--name NAME]
 
-* 
-volttron-pkg 
 
