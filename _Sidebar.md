@@ -25,7 +25,6 @@ Platform Administration
 * [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging "wikilink")
 
 [Volttron Restricted](Volttron-Restricted)
-* [Obtaining Volttron Restricted](Enabling-Auth)
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
 * [Example Agent "Ping-Pong"](Ping-Pong-Agent)
