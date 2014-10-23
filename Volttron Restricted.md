@@ -1,4 +1,5 @@
-Volttron Restricted is an extra package on top of the volttron platform.  If you are interested in these features, please contact the volttron team at volttron@pnnl.gov?subject=Volttron Restricted It contains the following security enhancements:
+Volttron Restricted is an extra package on top of the volttron platform.  If you are interested in these features, please contact the volttron team at volttron@pnnl.gov.  The Volttron Restricted package contains the following security enhancements:
+
 * The creation and usage of platform specific Certificate Authority (CA) certificates.
 * Multi-level signing of agent packages.
 * Multi-level verification of signed packages during agent execution.
