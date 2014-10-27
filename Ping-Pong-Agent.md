@@ -1,1 +1,4 @@
-To show the use case for mobility we have developed a ping pong agent that will demonstrate all of the elements for moving a package between different platforms.  This agent uses ip addresses to 
+To show the use case for mobility the Ping Pong Agent has been developed.  This is a simple agent that shows the moving of an agent from one platform to another.  The agent will update a "count" file each time it moves to demonstrate the carrying of data along the agents journey.  This agent code is available in the [Agents](https://github.com/VOLTTRON/volttron/tree/2.x/Agents) directory of the volttron platform.  
+
+**NOTE In order for this agent to be successfully used the platform must have enabled the [Volttron Restricted](Volttron-Restricted) package.**
+
