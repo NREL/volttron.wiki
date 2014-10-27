@@ -1,6 +1,6 @@
 Volttron Restricted adds a broader security layer on top of the volttron platform.  If you are interested in this package please contact the volttron team at volttron@pnnl.gov.  
 
-* NOTE: Once the package is installed all aspects of the package will be enforced.  To override the behavior add no-verify, no-mobility, or no-resource-monitor to the [configuration file](PlatformConfiguration).
+* NOTE: Once the package is installed all aspects of the package will be enforced.  To override the behavior add no-verify, no-mobility, or no-resource-monitor to the [configuration file](Platform-Configuration).
 
 The Volttron Restricted package contains the following security enhancements:
 
