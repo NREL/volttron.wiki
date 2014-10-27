@@ -62,6 +62,7 @@ volttron-pkg commands:
         configure           add a configuration file to an agent package
 
 volttron-pkg commands (with restricted package installed and enabled):
+    
     usage: volttron-pkg [-h] [-l FILE] [-L FILE] [-q] [-v] [--verboseness LEVEL]
                         {package,repackage,configure,create_ca,create_cert,sign,verify}
                         ...
