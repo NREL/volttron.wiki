@@ -60,3 +60,5 @@ volttron-pkg commands:
         repackage           Creates agent package from a currently installed
                         agent.
         configure           add a configuration file to an agent package
+
+volttron-pkg commands (with restricted package installed and enabled):
