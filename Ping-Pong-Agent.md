@@ -2,6 +2,15 @@ To show the use case for mobility the Ping Pong Agent has been developed.  This 
 
 **NOTE In order for this agent to be successfully used the platform must have enabled the [Volttron Restricted](Volttron-Restricted) package.**
 
+##Configuration
+The ping pong agent requires hosts and how often a request to move should be sent.  This configuration file is added to whl file before being installed.
+
+    config.json
+    {
+        "hosts": ["127.0.0.1", "127.0.1.1"],
+        "period": 5
+    }
+
 For completeness I include the full file below in chunks for clarity of describing the whole agent.
 
     import errno
