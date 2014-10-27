@@ -6,7 +6,7 @@ When a request is made to move an agent to a new platform, part of the validatio
 Once an agent has been assigned resources, it is the responsibility of that agent to manage its resources. While an agent may exceed its resource guarantees when system utilization is low, when resources given to other agents are required, an agent exceeding the use in its contract may be terminated.
 
 ## Execution Requirements
-The execution requirements is specified as a JSON formatted document embedded in the agent during initial provisioning and takes the following form:
+The execution requirements are specified as a JSON formatted document embedded in the agent during initial provisioning and takes the following form:
 ```JSON
 {
   "requirements": {
@@ -15,7 +15,21 @@ The execution requirements is specified as a JSON formatted document embedded in
   }
 }
 ```
-The contract contains a root JSON object with at least the `requirements` key specifying the soft requirements of the agent. These requirements are considered _soft_ on the platform because they change depending on the number of agents and other services are running on the system. They may also be negotiated on the fly in a future release. A list of the current resources which may be reserved follows:
+The contract _must_ contain the `requirements` object, specifying the soft requirements, and my optionally specify a `hard_requirements` object.
+
+### Soft requirements
+Soft requirements are considered _soft_ on the platform because they change depending on the number of agents and other services are running on the system. They may also be negotiated on the fly in a future release. A list of the current resources which may be reserved follows:
   * **cpu.bogomips** - The CPU requirements of an agent indicated as either an exact integer (N >= 1) in MIPS (millions of instructions per second) or a floating-point percentage (0.0 < N < 1.0) of the total available bogo-MIPS on a system. Bogomips is a rough calculation performed at system boot indicating the likely number of calculations a system may perform each second.
   * **memory.soft_limit_in_bytes** - The maximum amount of random access memory (RAM) an agent requires to perform its tasks measured in bytes and given as an integer.
 Additional resources may be added in a future release.
+
+### Hard requirements
+Hard requirements are based on system attributes that are very unlikely to change except after a system reboot. It is rare that an agent would need to set hard requirements and is usually only necessary for architecture-specific code. Each hard requirement is tested for a match.
+  * **kernel.name** - Kernel name as given by `uname`.
+  * **kernel.release** - Kernel release as given by `uname`.
+  * **kernel.version** - Kernel version as given by `uname`.
+  * **architecture** - Kernel architecture as given by `uname`.
+  * **os** - Always 'GNU/Linux'
+  * **platform.version** - Version of VOLTTRON in use.
+  * **memory.total** - Total amount of memory on the system in bytes.
+  * **bogomips.total** - Total of all bogomips reported for all processors on the system.
