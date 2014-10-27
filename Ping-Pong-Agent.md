@@ -56,7 +56,7 @@ Uses a handy periodic decorator to specify that this method should be called ove
                 with open('count', 'w') as file:
                     file.write(str(count + 1))
 
-This is where the agent requests the platform to move if this move is successful the agent on the current platform will be shutdown.
+This is where the agent requests the platform to move if this move is successful the agent.
 
                 self.publish('platform/move/request/' + uuid, {}, host)
         Agent.__name__ = 'PingPongAgent'
