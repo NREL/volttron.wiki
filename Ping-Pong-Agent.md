@@ -28,11 +28,15 @@ For completeness I include the full file below in chunks for clarity of describi
         uuid = os.environ['AGENT_UUID']
         
         class Agent(PublishMixin, BaseAgent):
+
+Handle failed move requests from the service bus
+
             @matching.match_glob('platform/move/reply/' + uuid)
             def on_move_fail(self, topic, headers, message, match):
                 error, = message
                 _log.error('attempt to move %s failed: %s', uuid, error)
-        
+
+Uses a handy periodic decorator to specify that this method should be called over and over again.        
             @periodic(period)
             def move(self):
                 count = 0
@@ -51,12 +55,14 @@ For completeness I include the full file below in chunks for clarity of describi
                 with open('count', 'w') as file:
                     file.write(str(count + 1))
 
-This is where the agent requests the platform to move
+This is where the agent requests the platform to move if this move is successful the agent on the current platform will be shutdown.
 
                 self.publish('platform/move/request/' + uuid, {}, host)
         Agent.__name__ = 'PingPongAgent'
         return Agent(**kwargs)
  
+Describe the agent to the platform.
+
     def main(argv=sys.argv):
         '''Main method called by the eggsecutable.'''
         try:
