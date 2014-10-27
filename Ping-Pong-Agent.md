@@ -50,6 +50,9 @@ For completeness I include the full file below in chunks for clarity of describi
                 host = hosts[count % len(hosts)]
                 with open('count', 'w') as file:
                     file.write(str(count + 1))
+
+This is where the agent requests the platform to move
+
                 self.publish('platform/move/request/' + uuid, {}, host)
         Agent.__name__ = 'PingPongAgent'
         return Agent(**kwargs)
