@@ -63,16 +63,31 @@ volttron-pkg commands:
 
 volttron-pkg commands (with restricted package installed and enabled):
     usage: volttron-pkg [-h] [-l FILE] [-L FILE] [-q] [-v] [--verboseness LEVEL]
-                    {package,repackage,configure,create_ca,create_cert,sign,verify}
+                        {package,repackage,configure,create_ca,create_cert,sign,verify}
+                        ...
 
-    valid subcommands
-        {package,repackage,configure,create_ca,create_cert,sign,verify}
-                        additional help
-            package             Create agent package (whl) from a directory or
-                                installed agent name.
-            repackage           Creates agent package from a currently installed
-                                agent.
-            configure           add a configuration file to an agent package
-            sign                sign a package
-            verify              verify an agent package
+    VOLTTRON packaging and signing utility
 
+    optional arguments:
+      -h, --help            show this help message and exit
+      -l FILE, --log FILE   send log output to FILE instead of stderr
+      -L FILE, --log-config FILE
+                            read logging configuration from FILE
+      -q, --quiet           decrease logger verboseness; may be used multiple
+                            times
+      -v, --verbose         increase logger verboseness; may be used multiple
+                            times
+      --verboseness LEVEL   set logger verboseness
+
+    subcommands:
+      valid subcommands
+
+      {package,repackage,configure,create_ca,create_cert,sign,verify}
+                            additional help
+        package             Create agent package (whl) from a directory or
+                            installed agent name.
+        repackage           Creates agent package from a currently installed
+                            agent.
+        configure           add a configuration file to an agent package
+        sign                sign a package
+        verify              verify an agent package
