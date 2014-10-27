@@ -7,15 +7,14 @@ To show the use case for mobility the Ping Pong Agent has been developed.  This 
   import logging
   import os
   import sys
-
+  
   from volttron.platform.agent import BaseAgent, PublishMixin, periodic
   from volttron.platform.agent import utils, matching
-
-
+  
   utils.setup_logging()
   _log = logging.getLogger(__name__)
-
-
+  
+  
   def PingPongAgent(config_path, **kwargs):
       '''Agent to demonstrate agent-initiated mobility.
 
