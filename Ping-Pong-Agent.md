@@ -2,6 +2,8 @@ To show the use case for mobility the Ping Pong Agent has been developed.  This 
 
 **NOTE In order for this agent to be successfully used the platform must have enabled the [Volttron Restricted](Volttron-Restricted) package.**
 
+For completeness I include the full file below in chunks for clarity of describing the whole agent.
+
     import errno
     import logging
     import os
@@ -12,7 +14,6 @@ To show the use case for mobility the Ping Pong Agent has been developed.  This 
   
     utils.setup_logging()
     _log = logging.getLogger(__name__)
-  
   
     def PingPongAgent(config_path, **kwargs):
         '''Agent to demonstrate agent-initiated mobility.
