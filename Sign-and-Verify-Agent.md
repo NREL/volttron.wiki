@@ -1,1 +1,0 @@
-TODO Discuss command line option that are exposed when auth is enabled.  
