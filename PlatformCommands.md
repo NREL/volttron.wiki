@@ -43,6 +43,9 @@ volttron-ctl commands:
     stop                stop agent
     run                 start any agent by path
     shutdown            stop all agents
+    
+  NOTE: with [Volttron Restricted](Volttron-Restricted) package installed and enabled
+    send                send mobile agent to and start on a remote platform
 
 volttron-pkg commands:
     usage: volttron-pkg [-h] {package,repackage,configure} ...
