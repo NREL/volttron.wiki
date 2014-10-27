@@ -1,4 +1,4 @@
-Volttron Restricted adds a broader security layer on top of the volttron platform.  If you are interested in this package please contact the volttron team at volttron@pnnl.gov.  
+Volttron Restricted adds a broader security layer on top of the volttron platform.  If you are interested in this package please contact the volttron team at volttron@pnnl.gov.  Once the package is installed all aspects of the package will be enforced.
 
 The Volttron Restricted package contains the following security enhancements:
 
