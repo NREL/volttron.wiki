@@ -14,7 +14,7 @@ The execution requirements are specified as a JSON formatted document embedded i
   }
 }
 ```
-The contract _must_ contain the `requirements` object, specifying the soft requirements, and my optionally specify a `hard_requirements` object.
+The contract _must_ contain the `requirements` object, specifying the soft requirements, and might optionally specify a `hard_requirements` object.
 
 ### Soft requirements
 Soft requirements are considered _soft_ on the platform because they change depending on the number of agents and other services are running on the system. They may also be negotiated on the fly in a future release. A list of the current resources which may be reserved follows:
