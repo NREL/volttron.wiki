@@ -36,7 +36,8 @@ Handle failed move requests from the service bus
                 error, = message
                 _log.error('attempt to move %s failed: %s', uuid, error)
 
-Uses a handy periodic decorator to specify that this method should be called over and over again.        
+Uses a handy periodic decorator to specify that this method should be called over and over again.  Each time the 'move' function is called a request to go to a different host is sent.   
+     
             @periodic(period)
             def move(self):
                 count = 0
