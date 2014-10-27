@@ -25,6 +25,7 @@ Platform Administration
 * [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging)
 
 [Volttron Restricted](Volttron-Restricted)
+* [Resource Monitor](Resource-Monitor)
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
 * [Example Agent "Ping-Pong"](Ping-Pong-Agent)
