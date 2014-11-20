@@ -12,7 +12,7 @@ ListenerAgent publishes a heartbeat message so it will use the PublishMixin. It 
         heartbeat period specified in the settings module.
         '''
 
-ListenerAgent subscribes to all topics by using [ volttron.platform.matching](SubMatching). This package contains [decorators](http://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) for simplifying subscriptions. ListenerAgent uses match\_all to receive all messages:
+ListenerAgent subscribes to all topics by using [ volttron.platform.matching](SubscriptionMatching). This package contains [decorators](http://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators) for simplifying subscriptions. ListenerAgent uses match\_all to receive all messages:
 
         @matching.match_all
         def on_match(self, topic, headers, message, match):
