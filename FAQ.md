@@ -2,6 +2,12 @@
 
 The purpose of this page is to share issues other developers have run into either with the platform or the specifics of their deployment. It is meant to supplement the issue tracking in github.
 
+## Table of Contents
+[1. Problem installing VOLTTRON on BeagleBone Black](#beagleboneblack)
+
+***
+
+<a name="beagleboneblack"></a>
 1. **Problem installing VOLTTRON on BeagleBone Black**
 
 The following error message (or similar) is generated when I run the “python2.7 bootstrap.py” command to install VOLTTRON on a BeagleBone Black
