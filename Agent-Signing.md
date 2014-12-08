@@ -22,4 +22,34 @@ The additional (sub)commands:
 * verify Allows the user to verify a package is valid.
   * package - The agent package to validate against.
 
-## Agent Signing Example Using the Listener Agent
+### Agent Signing Example Using the Listener Agent
+If VOLTTRON Restricted is installed and the security features are enabled, all agents must be signed prior to launching them. The following steps will describe how to sign an agent and will use the Listener agent as an example. From a terminal, in the volttron directory(~/volttron, enter the following commands:
+
+1. Package the agent:
+
+    ```volttron-pkg package Agents/ListenerAgent```
+
+1. Sign the agent as creator:
+
+    ```volttron-pkg sign --creator --contract resource_contract /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+
+1. Sign the agent as soi:
+
+    ```volttron-pkg sign --soi /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+
+1. Sign the agent as initiator:
+
+    ```volttron-pkg sign --initiator --config-file Agents/ListenerAgent/config /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+
+1. Set the configuration file:
+
+    ```volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent /config```
+
+1. Install agent into platform (with the platform running):
+
+    ```volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+
+Upon successful completion of this command the terminal output will inform one on the install directory, the agent UUID (unique identifier for an agent; the UUID shown in red is  only an example and each instance of an agent will have a different UUID) and the agent name (blue text):
+
+```Installed /tmp/volttron_wheels/weatheragent-0.1-py2-none-any.whl as 
+a9d67c55-7f58-4591-80af-3c1ff8a81740listeneragent-0.1```
