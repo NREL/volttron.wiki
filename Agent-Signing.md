@@ -21,4 +21,4 @@ The additional (sub)commands:
   * --certs_dir Allows the specification of where the certificate store is located.  If this is not specified the default certificate store will be used.
 * verify Allows the user to verify a package is valid.
   * package - The agent package to validate against.
-#Example of Agent Signing
+*#Example of Agent Signing
