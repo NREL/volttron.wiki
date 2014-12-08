@@ -23,7 +23,7 @@ The additional (sub)commands:
   * package - The agent package to validate against.
 
 ### Agent Signing Example Using the Listener Agent
-If VOLTTRON Restricted is installed and the security features are enabled, all agents must be signed prior to launching them. The following steps will describe how to sign an agent and will use the Listener agent as an example. From a terminal, in the volttron directory(~/volttron, enter the following commands:
+If VOLTTRON Restricted is installed and the security features are enabled, all agents must be signed prior to launching them. The following steps will describe how to sign an agent and will use the Listener agent as an example. From a terminal, in the volttron directory (~/volttron), enter the following commands:
 
 1. Package the agent:
 
@@ -49,7 +49,23 @@ If VOLTTRON Restricted is installed and the security features are enabled, all a
 
     ```volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
 
-Upon successful completion of this command the terminal output will inform one on the install directory, the agent UUID (unique identifier for an agent; the UUID shown in red is  only an example and each instance of an agent will have a different UUID) and the agent name (blue text):
+Upon successful completion of this command the terminal output will inform one of the install directory, the agent UUID (unique identifier for an agent, each instance of an agent will have a different UUID) and the agent name:
 
 ```Installed /tmp/volttron_wheels/weatheragent-0.1-py2-none-any.whl as 
-a9d67c55-7f58-4591-80af-3c1ff8a81740listeneragent-0.1```
+a9d67c55-7f58-4591-80af-3c1ff8a81740 listeneragent-0.1```
+
+Now the agent can be started, enter the following command to start the agent:
+
+```volttron-ctl start --name listeneragent-0.1```
+
+> or
+
+```volttron-ctl start --uuid <UUID>```
+
+The previous steps document the signing of an agent using the Listener agent as an example.  When deploying other agents the following parameters, used in the example, will need to be modified according to which agent you are signing and starting. The following is a brief description of the components of the commands in the signing example above:
+
+   - Agents/ListenerAgent - Path to agents top-level directory.
+
+   - /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl - Path to the agent wheel (check the /tmp/volttron_wheels directory after step 1 in this example to view the name of the wheel).
+
+   - Agents/ListenerAgent/config - Path to the agents json style configuration file (note this configuration file is named config).
