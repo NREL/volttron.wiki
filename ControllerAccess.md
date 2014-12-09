@@ -66,19 +66,62 @@ When configuring a BACnet device be sure to setup the following:
     type = volttron.drivers.smap_logging.Logger
     file = 'test.log'
 
-Once the ini file is configured:
+After configuring the Modbus/BACnet registry file(s) and the sMAP configuration file, the driver can now be launched. The driver can be run as a VOLTTRON agent or by directly calling Twisted. Running the device driver as an agent is the same process as the building and launching the Listener agent or the  Weather agent.  The following steps describe how to launch the sMAP driver via the TwistdLauncher agent:
 
--   In a terminal from the rtunetwork directory
--   Activate the project python
-    -   . bin/activate (note the space)
--   The sMAP driver relies on Twistd. Start this now:
-    -   twistd -n smap <your config file's name>
+1. Edit the TwistdLauncher configuration file (~/volttron/Agents/TwistdLauncher/twisd.launcher).  The file should contain the following entry where <smap.ini> is the name of the sMAP configuration file: 
 
-Data should now be getting scraped from the Catalyst controller, published to the platform, and stored in the sMap historian. If you launch the ListenerAgent, you should see RTU data being published once a minute.
+        {
 
-In order to set points, you must start the ActuatorAgent. Launch this as you would launch any other agent. In Eclipse, setup a run configuration with the following Program Arguments: {{--config Agents/ActuatorAgent/actuatoragent.launch.json --pub ipc:///tmp/volttron-lite-agent-publish --sub ipc:///tmp/volttron-lite-agent-subscribe
+        "exec": "~/volttron/env/bin/twistd -n smap  ~/volttron/<smap.ini>"
+
+        }
+
+2. From the volttron directory enter the following commands in a terminal window:
+    * Activate the project (if it is not currently activated):
+
+        ```. env/bin/activate```
+
+3. Package the agent:
+
+    ```volttron-pkg package Agents/TwistdLauncher```
+
+4. Set the configuration file:
+
+    ```volttron-pkg configure /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl Agents/TwistdLauncher/twistd.launcher```
+
+5. Install agent into platform (with the platform running):
+
+    ```volttron-ctl install /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl```
+
+Upon successful completion of this command, the terminal output will inform one on the install directory, the agent uuid (unique identifier for an agent) and the agent name:
+
+ > Installed /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl as <UUID> launcheragent-0.1
+
+To launch the the sMAP driver as a service from a terminal enter the following:
+
+1. Permanently add AGENT_PUB_ADDR and AGENT_SUB_ADDR (environment variable describing the path to the VOLTTRON message bus where “home/volttron/.volttron” is the path to the project directory). From a terminal in the volttron directory, complete the following steps (step 1 and step 2 are only required the first time the driver is launched):
+
+    * Open the file containing the paths to set environment variables and edit as follows:
+
+         ```sudo nano /etc/environment```
+
+2. Append the following lines to the file and save:  
+    ```
+    AGENT_PUB_ADDR="ipc:///home/volttron/.volttron/run/publish"
+    AGENT_SUB_ADDR="ipc:///home/volttron/.volttron/run/subscribe"
+    ```
+3. Activate the project (if it is not currently activated):
+
+    ```. env/bin/activate```
+
+3. The sMAP driver relies on Twistd, start this now:
+
+    ```twistd -n smap <path to your smap configuration file>```
+
+Data should now be getting scraped from the Catalyst controller, published to the platform, and stored in the sMap historian. If you launch the ListenerAgent, you should see device data being published once a minute.
+
+In order to set points, you must start the ActuatorAgent.
 
 </pre>
-.
 
 Please see the [ExampleControllerAgent](ExampleControllerAgent "wikilink") for making use of the [ActuatorAgent](ActuatorAgent "wikilink") .
