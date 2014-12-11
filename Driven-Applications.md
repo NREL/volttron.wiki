@@ -6,4 +6,12 @@ The configuration of an agent within volttron requires a small modification to t
     ...
     class OpeneisApp(AbstractDrivenAgent):
 
-
+###Configuration
+The two parameters that are necessary in the json configuration file are "application" and "device".  An optional but recommended argument should also be added "agentid".
+    {
+        "agentid": "drivenlogger1",
+        "application": "drivenlogger.logdevice.LogDevice",
+        "device": "pnnl/isb1/oat",
+        ...
+    }
+Any other keys will be passed on to the openeis application when it is run.
