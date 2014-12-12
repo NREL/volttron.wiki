@@ -1,8 +1,8 @@
-The PingPongAgent demonstrates how to use the mobility feature within VOLTTRON. This simple agent moves back and forth between two VOLTTRON platforms. The agent will update a "count" file each time it moves to demonstrate the carrying of data along the agents journey. This agent code is available in the 
+The PingPongAgent demonstrates how to use the mobility feature within VOLTTRON. This simple agent moves back and forth between two VOLTTRON platforms. The agent will update a "count" file each time it moves to demonstrate the carrying of data along the agents journey. This agent code is available in:
 
-Agents/PingPongAgent directory of the Volttron platform.
+Agents/PingPongAgent directory of the VOLTTRON platform.
 
-NOTE In order for this agent to be successfully used the platform must have enabled the Volttron Restricted package.
+NOTE In order for this agent to be successfully used the platform must have enabled the VOLTTRON-Restricted package.
 
 ## Configuration for the PingPong Agent
 The PingPong requires that the VOLTTRON-Restricted module be installed and that the mobility feature has been enabled (creation of keys to verify authorization for communication between platforms). For instructions on enabling the mobility feature, creating security keys, and adding these keys for communication with other authorized platforms please see [Agent Mobility](Agent Mobility) section.  
