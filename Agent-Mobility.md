@@ -1,10 +1,10 @@
-The mobility module can enable the deployment of agents within a site or to other sites (possibly in different building, cities, etc.) remotely.  The mobility feature allows authorized VOLTTRON platforms to send and deploy agents, allowing for greater management and deployment ease and flexibility.
+The mobility module can enable the deployment of agents within a site or to other sites (possibly in different building, cities, etc.) remotely. The mobility feature allows authorized VOLTTRON platforms to send and deploy agents, allowing for greater management and deployment ease and flexibility.
 
-This feature requires that you have installed the [Volttron Restricted package](Volttron-Restricted).
+This feature requires that you have installed the [VOLTTRON Restricted package](VOLTTRON-Restricted).
 
 To create the required keys (minimum requirement to run VOLTTRON with Restricted module installed) enter the following commands in a command terminal:
 
-1. Create ssh directory in VOLTTRON_HOME (see Section 2.7 for platform configuration details):
+1. Create ssh directory in VOLTTRON_HOME (see [PlatformConfiguration](PlatformConfiguration)):
 
     ```mkdir -p ~/.volttron/ssh```
 
