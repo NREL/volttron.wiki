@@ -4,7 +4,7 @@ Agents/PingPongAgent directory of the VOLTTRON platform.
 
 NOTE In order for this agent to be successfully used the platform must have enabled the VOLTTRON-Restricted package.
 
-## Configuration for the PingPong Agent
+## Configuration for the PingPongAgent
 The PingPong requires that the VOLTTRON-Restricted module be installed and that the mobility feature has been enabled (creation of keys to verify authorization for communication between platforms). For instructions on enabling the mobility feature, creating security keys, and adding these keys for communication with other authorized platforms please see [Agent Mobility](Agent Mobility) section.  
 
 The ping pong agent requires hosts and how often a request to move should be sent.  Within the host list add the IP for the two VOLTTRON platforms and how often to move the agent from one platform to the other. The configuration file should appear similar to this example:
@@ -61,7 +61,10 @@ The following steps will show how to sign (VOLTTRON-Restricted agent verificatio
     ```volttron-ctl start 1f```
 
 10. Verify that agent is running:
-    ```volttron-ctl status
-       tail volttron.log```
+
+    ```volttron-ctl status```
+
+        AGENT                       TAG STATUS
+        1f  pingpongagent-0.1           running [pid]
 
 In the run directory (VOLTTRON_HOME/run) one will see the incremented file appear and disappear as the PingPongAgent jumps back and forth between the two platforms.
