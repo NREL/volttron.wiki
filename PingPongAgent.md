@@ -68,3 +68,81 @@ The following steps will show how to sign (VOLTTRON-Restricted agent verificatio
         1f  pingpongagent-0.1           running [pid]
 
 In the run directory (VOLTTRON_HOME/run) one will see the incremented file appear and disappear as the PingPongAgent jumps back and forth between the two platforms.
+
+For completeness the PingPongAgent code is detailed and explained below:
+
+    import errno
+    import logging
+    import os
+    import sys
+    
+    from volttron.platform.agent import BaseAgent, PublishMixin, periodic
+    from volttron.platform.agent import utils, matching
+  
+    utils.setup_logging()
+    _log = logging.getLogger(__name__)
+  
+    def PingPongAgent(config_path, **kwargs):
+        '''Agent to demonstrate agent-initiated mobility.
+  
+        The agent periodically calculates the next host to visit from the
+        hosts list specified in the config file and requests a move.
+        '''
+            
+        config = utils.load_config(config_path)
+        period = config.get('period', 30)
+        hosts = config['hosts']
+        uuid = os.environ['AGENT_UUID']
+        
+        class Agent(PublishMixin, BaseAgent):
+
+Handle failed move requests from the service bus
+
+            @matching.match_glob('platform/move/reply/' + uuid)
+            def on_move_fail(self, topic, headers, message, match):
+                error, = message
+                _log.error('attempt to move %s failed: %s', uuid, error)
+
+Uses a handy periodic decorator to specify that this method should be called over and over again.  Each time the 'move' function is called the 'count' file is updated and a request to go to a different host is sent.  If the request is accepted and the agent is moved then the agent will be shutdown and removed from the current platform.
+     
+            @periodic(period)
+            def move(self):
+                count = 0
+                try:
+                    file = open('count', 'r')
+                except IOError as exc:
+                    if exc.errno != errno.ENOENT:
+                        _log.error('error opening count file: %s', exc)
+                        return
+                else:
+                    try:
+                        count = int(file.read().strip())
+                    except ValueError:
+                        count = 0
+                host = hosts[count % len(hosts)]
+                with open('count', 'w') as file:
+                    file.write(str(count + 1))
+
+This is where the agent requests the platform to move if this move is successful the agent.
+
+                self.publish('platform/move/request/' + uuid, {}, host)
+        Agent.__name__ = 'PingPongAgent'
+        return Agent(**kwargs)
+ 
+Describe the agent to the platform.
+
+    def main(argv=sys.argv):
+        '''Main method called by the eggsecutable.'''
+        try:
+            utils.default_main(PingPongAgent,
+                               description='Example VOLTTRON™ mobility agent',
+                               argv=argv)
+        except Exception as e:
+            _log.exception('unhandled exception')
+
+    if __name__ == '__main__':
+        # Entry point for script
+        try:
+            sys.exit(main())
+        except KeyboardInterrupt:
+            pass
