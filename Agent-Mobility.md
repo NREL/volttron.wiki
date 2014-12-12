@@ -4,7 +4,7 @@ This feature requires that you have installed the [VOLTTRON Restricted package](
 
 To create the required keys (minimum requirement to run VOLTTRON with Restricted module installed) enter the following commands in a command terminal:
 
-1. Create ssh directory in VOLTTRON_HOME (see [PlatformConfiguration](PlatformConfiguration)):
+1. Create ssh directory in VOLTTRON_HOME (see [PlatformConfiguration](PlatformConfiguration) for details on configuring the platform):
 
     ```mkdir -p ~/.volttron/ssh```
 
