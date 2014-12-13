@@ -28,7 +28,6 @@ Platform Administration
 * [Resource Monitor](Resource-Monitor)
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
-* [Example Agent "Ping-Pong"](Ping-Pong-Agent)
 
 Drivers
 * [Bacnet Driver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver)
