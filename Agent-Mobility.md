@@ -26,4 +26,4 @@ Then, for each host you wish to authorize, its public key must be added to the a
 
     ```cat otherhost.pub >> ~/.volttron/ssh/authorized_keys````
 
-See the [Ping Pong Agent example](Ping-Pong-Agent) for information on how to add this feature to your custom agents.  
+See the [PingPongAgent example](PingPongAgent) for information on how to add this feature to your custom agents.  
