@@ -1,6 +1,6 @@
 The mobility module can enable the deployment of agents within a site or to other sites (possibly in different building, cities, etc.) remotely. The mobility feature allows authorized VOLTTRON platforms to send and deploy agents, allowing for greater management and deployment ease and flexibility.
 
-This feature requires that you have installed the [VOLTTRON™ Restricted](Volttron-Restricted)].
+This feature requires that you have installed the [VOLTTRON™ Restricted](Volttron-Restricted).
 
 To create the required keys (minimum requirement to run VOLTTRON with Restricted module installed) enter the following commands in a command terminal:
 
