@@ -2,7 +2,7 @@ The PingPongAgent demonstrates how to use the mobility feature within VOLTTRON. 
 
 Agents/PingPongAgent directory of the VOLTTRON platform.
 
-NOTE In order for this agent to be successfully used the platform must have enabled the VOLTTRON-Restricted package.
+NOTE In order for this agent to be successfully used the platform must have enabled the VOLTTRON-Restricted package. If you are interested in this package please contact the VOLTTRON team at volttron@pnnl.gov. 
 
 ## Configuration for the PingPongAgent
 The PingPong requires that the VOLTTRON-Restricted module be installed and that the mobility feature has been enabled (creation of keys to verify authorization for communication between platforms). For instructions on enabling the mobility feature, creating security keys, and adding these keys for communication with other authorized platforms please see [Agent Mobility](Agent Mobility) section.  
