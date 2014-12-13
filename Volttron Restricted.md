@@ -14,4 +14,4 @@ The following pages describe the functionality exposed by the Volttron Restricte
 
 * [Signing and Verification of Agent Packages](Agent-Signing)
 * [Resource Monitor](Resource Monitor)
-* [Example "Ping Pong" Agent](Ping-Pong-Agent)
+* [PingPongAgent](PingPongAgent)
