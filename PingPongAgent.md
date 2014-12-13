@@ -27,7 +27,7 @@ The following steps will show how to sign (VOLTTRON-Restricted agent verificatio
 
     ```volttron-pkg package Agents/PingPongAgent```
 
-3. Sign the agent as creator (resource_contract is a text file containing the hardware and software requirements for the agent, see ):
+3. Sign the agent as creator (resource_contract is a text file containing the hardware and software requirements for the agent, see [Resource Monitor](Resource Monitor)):
 
     ```volttron-pkg sign --creator --contract resource_contract /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
 
