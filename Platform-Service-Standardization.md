@@ -7,6 +7,7 @@ Service will interact with the message bus through three topics.
 Agents which are using these services agents should publish to the above Request topic and listen on the Reponse and Error topics.  Response and Errors will retain the header that was sent into the request.
 
 Headers
+
 * Request Headers 
 ** Common Header Formats
 *** type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
