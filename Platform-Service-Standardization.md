@@ -9,8 +9,8 @@ Agents which are using these services agents should publish to the above Request
 Headers
 
 * Request Headers 
-** Common Header Formats
-*** type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
+ * Common Header Formats
+  * type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
 *** requesterID - Name of the requesting agent
 
 * Response Headers
