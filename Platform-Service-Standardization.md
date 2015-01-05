@@ -25,6 +25,8 @@ Headers
  * FROM - Same as requestor id (volttron.messaging.headers.FROM)
  * CONTENT_TYPE - volttron.messaging.headers.CONTENT_TYPE.JSON, volttron.messaging.headers.CONTENT_TYPE.PLAIN_TEXT
 Datalogger location is specified in the message itself.
+ * Multibuilding
+  * Cookie
 
 
 Formats
