@@ -23,6 +23,11 @@ Headers
 ** SourceName - used as name to publish to in smap for archiver agent.
 ** FROM - Same as requestor id (volttron.messaging.headers.FROM)
 ** CONTENT_TYPE - volttron.messaging.headers.CONTENT_TYPE.JSON, volttron.messaging.headers.CONTENT_TYPE.PLAIN_TEXT
+** Mobility Agent
+*** time
+*** host
+*** process
+Datalogger location is specified in the message itself.
 
 
 Formats
