@@ -7,7 +7,7 @@ For information on responses see [ AcutatorAgent responses to a schedule or canc
 
 ### Scheduling a Task
 
-An agent can request a task schedule by publishing to the "RTU/actuators/schedule/request" topic with the following header:
+An agent can request a task schedule by publishing to the "devices/actuators/schedule/request" topic with the following header:
 
     #python
     {
