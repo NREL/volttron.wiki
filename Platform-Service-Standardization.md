@@ -6,6 +6,10 @@ Service will interact with the message bus through three topics.
 
 Headers 
 * Common Header Formats
+** type - Unique type of request for the service agent to handle
+** requesterID - Name of the requesting agent
+* Optional
+** priority - HIGH, LOW, LOW_PREEMPT 
 
 Formats
 * Response Format
