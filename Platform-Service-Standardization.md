@@ -11,23 +11,19 @@ Headers
 * Request Headers 
  * Common Header Formats
   * type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
-*** requesterID - Name of the requesting agent
+  * requesterID - Name of the requesting agent
 
 * Response Headers
 
 
 * Header List
-** type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
-** priority - HIGH, LOW, LOW_PREEMPT (Found in Scheduler and Activator)
-** taskId - Unique task among scheduled tasks.
-** window - Seconds remaining in timeslot (actuator agent)
-** SourceName - used as name to publish to in smap for archiver agent.
-** FROM - Same as requestor id (volttron.messaging.headers.FROM)
-** CONTENT_TYPE - volttron.messaging.headers.CONTENT_TYPE.JSON, volttron.messaging.headers.CONTENT_TYPE.PLAIN_TEXT
-** Mobility Agent
-*** time
-*** host
-*** process
+ * type - Unique type of request for the service agent to handle (If an agent handles more than one request type on a specific topic)
+ * priority - HIGH, LOW, LOW_PREEMPT (Found in Scheduler and Activator)
+ * taskId - Unique task among scheduled tasks.
+ * window - Seconds remaining in timeslot (actuator agent)
+ * SourceName - used as name to publish to in smap for archiver agent.
+ * FROM - Same as requestor id (volttron.messaging.headers.FROM)
+ * CONTENT_TYPE - volttron.messaging.headers.CONTENT_TYPE.JSON, volttron.messaging.headers.CONTENT_TYPE.PLAIN_TEXT
 Datalogger location is specified in the message itself.
 
 
