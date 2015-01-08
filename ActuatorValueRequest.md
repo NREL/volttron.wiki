@@ -12,7 +12,7 @@ While the sMap driver for a device should always be setup to periodically broadc
 To request a value publish a message to the following topic:
 
     #python
-    'RTU/actuators/get/<full device path>/<actuation point>'
+    'devices/actuators/get/<full device path>/<actuation point>'
 
 With this header:
 
@@ -28,7 +28,7 @@ Value are set in a similar manner:
 To set a value publish a message to the following topic:
 
     #python
-    'RTU/actuators/set/<full device path>/<actuation point>'
+    'devices/actuators/set/<full device path>/<actuation point>'
 
 With this header:
 
@@ -46,7 +46,7 @@ And the message contents being the new value of the actuator.
 \#ActuatorReply The ActuatorAgent will reply to both **get** and *set*' on the **value** topic for an actuator:
 
     #python
-    'RTU/actuators/value/<full device path>/<actuation point>'
+    'devices/actuators/value/<full device path>/<actuation point>'
 
 With this header:
 
@@ -62,7 +62,7 @@ With the message containing the value encoded in JSON.
 If something goes wrong the ActuatorAgent will reply to both **get** and *set*' on the **error** topic for an actuator:
 
     #python
-    'RTU/actuators/error/<full device path>/<actuation point>'
+    'devices/actuators/error/<full device path>/<actuation point>'
 
 With this header:
 
