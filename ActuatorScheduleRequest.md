@@ -55,7 +55,7 @@ LOW_PREEMPT:: This Task may be preempted at any time. If the Task is
 
 ### Canceling a Task
 
-A task may be canceled by publishing to the "RTU/actuators/schedule/request" topic with the following header:
+A task may be canceled by publishing to the "devices/actuators/schedule/request" topic with the following header:
 
     #python
     {
