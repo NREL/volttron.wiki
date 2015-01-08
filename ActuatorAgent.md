@@ -7,7 +7,7 @@ The interactions with the ActuatorAgent are handled via pub/sub interface provid
 
 [ Scheduling and canceling a Task.](ActuatorScheduleRequest "wikilink")
 
-[ Interacting with an device via the ActuatorAgent.](ActuatorValueRequest "wikilink")
+[ Interacting with a device via the ActuatorAgent.](ActuatorValueRequest "wikilink")
 
 [ AcutatorAgent responses to a schedule or cancel request.](ActuatorScheduleResponse "wikilink")
 
