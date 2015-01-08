@@ -56,3 +56,7 @@ Datalogger location is specified in the message itself.
     * building/error/[campus]/[building]/[topic]
 * Weather Agent
     * [Weather agent topic list](https://github.com/VOLTTRON/volttron/wiki/WeatherAgentTopics)
+* Platform Topics
+    * platform/shutdown
+    * agent/[agent]/shutdown
+    
