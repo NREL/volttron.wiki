@@ -33,14 +33,14 @@ Datalogger location is specified in the message itself.
 ## Topic List
 * Actuator and Scheduling Agent
     * devices/actuators/schedule/request (NEW_SCHEDULE request)
-    * RTU/actuators/schedule/request (CANCEL_SCHEDULE request)
+    * devices/actuators/schedule/request (CANCEL_SCHEDULE request)
     * devices/actuators/schedule/response 
-    * RTU/actuators/schedule/announce/[full device path] 
-    * RTU/actuators/schedule/response (Response for preempted task)
-    * RTU/actuators/get/[full device path]/[ actuation point]
-    * RTU/actuators/set/[full device path]/[ actuation point]
-    * RTU/actuators/value/[full device path]/[ actuation point]
-    * RTU/actuators/error/[full device path]/[ actuation point]
+    * devices/actuators/schedule/announce/[full device path] 
+    * devices/actuators/schedule/response (Response for preempted task)
+    * devices/actuators/get/[full device path]/[ actuation point]
+    * devices/actuators/set/[full device path]/[ actuation point]
+    * devices/actuators/value/[full device path]/[ actuation point]
+    * devices/actuators/error/[full device path]/[ actuation point]
 * Archiver Agent
     * archiver/request/[path to the value desired/ full device path]
 * Logger Agent
