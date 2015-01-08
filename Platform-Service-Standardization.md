@@ -45,7 +45,7 @@ Datalogger location is specified in the message itself.
     * archiver/request/[path to the value desired/ full device path]
 * Logger Agent
     * datalogger/log/
-    * datalogger/log/<path in SMAP for the data point>
+    * datalogger/log/[path in SMAP for the data point]
     * datalogger/status (Status of the storage request)
 * Mobility Agent
     * platform/move/request/[agent id]
