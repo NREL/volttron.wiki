@@ -6,7 +6,7 @@ Periodically the ActuatorAgent will publish the state of all currently used devi
 For each device the ActuatorAgent will publish to an associated topic:
 
     #python
-    'RTU/actuators/schedule/announce/<full device path>'
+    'devices/actuators/schedule/announce/<full device path>'
 
 With the following header:
 
