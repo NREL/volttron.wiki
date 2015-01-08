@@ -3,7 +3,7 @@ Task Preemption
 
 Both LOW and LOW\_PREEMPT priority Tasks can be preempted. LOW priority Tasks may be preempted by a conflicting HIGH priority Task before it starts. LOW\_PREEMPT priority Tasks can be preempted by HIGH priority Tasks even after they start.
 
-When a Task is preempted the ActuatorAgent will publish to "RTU/actuators/schedule/response" with the following header:
+When a Task is preempted the ActuatorAgent will publish to "devices/actuators/schedule/response" with the following header:
 
     #python
     {
