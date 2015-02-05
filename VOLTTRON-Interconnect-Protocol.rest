@@ -3,10 +3,11 @@ This document specifies VIP, the VOLTTRON (TM) Interconnect Protocol. The use ca
 * Name: github.com/VOLTTRON/volttron/wiki/VOLTTRON-Interconnect-Protocol
 * Editor: Brandon Carpenter <brandon (dot) carpenter (at) pnnl (dot) gov>
 * State: draft
-* See also: ZMTP_, CURVEZMQ_, ZAP_
+* See also: ZeroMQ_, ZMTP_, CurveZMQ_, ZAP_
 
+.. _ZeroMQ: http://zeromq.org
 .. _ZMTP: http://rfc.zeromq.org/spec:23/ZMTP
-.. _CURVEZMQ: http://rfc.zeromq.org/spec:26/CURVEZMQ
+.. _CurveZMQ: http://rfc.zeromq.org/spec:26/CURVEZMQ
 .. _ZAP: http://rfc.zeromq.org/spec:27/ZAP.
 
 Preamble
@@ -67,7 +68,7 @@ ZeroMQ also provides reliable transports with built-in framing, automatic reconn
 VIP is a routing protocol
 -------------------------
 
-VIP uses the ZeroMQ router pattern. Specificially, the router binds a ROUTER socket and peers connect using a DEALER or ROUTER socket. Unless the peer is connecting a single socket to multiple routers, using the DEALER socket is easiest, but there are instances where using a ROUTER is more appropriate. One must just exercise care to include the proper address envelope to ensure proper routing.
+VIP uses the ZeroMQ router pattern. Specifically, the router binds a ROUTER socket and peers connect using a DEALER or ROUTER socket. Unless the peer is connecting a single socket to multiple routers, using the DEALER socket is easiest, but there are instances where using a ROUTER is more appropriate. One must just exercise care to include the proper address envelope to ensure proper routing.
 
 
 Extensible Security
