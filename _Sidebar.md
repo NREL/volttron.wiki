@@ -14,7 +14,7 @@ Platform Administration
 
 * [Platform Commands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands)
 * [Platform Configuration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration)
-* [Platform Hardening Security Recommendations] (https://github.com/VOLTTRON/volttron/wiki/Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users.)
+* [Platform Hardening Security Recommendations] (https://github.com/VOLTTRON/volttron/wiki/Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
 
 
 [Platform Services](https://github.com/VOLTTRON/volttron/wiki/PlatformServiceAgents)
