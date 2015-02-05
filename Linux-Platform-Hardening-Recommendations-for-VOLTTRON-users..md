@@ -143,11 +143,11 @@ hardening from the VOLTTRON team:
   restrict the number of connections used by a single IP address to
   your server using iptables. Only allow 4 ssh connections per client
   system:
-        iptables -A INPUT -p tcp --syn --dport 22 -m connlimit --connlimit-above 4 –j DROP
+        `iptables -A INPUT -p tcp --syn --dport 22 -m connlimit --connlimit-above 4 –j DROP`
   You can limit the number of connections per minute.  The following example will drop incoming connections if an IP address makes more than 10 connection attempts to port 22 within 60 seconds:
-       iptables -A INPUT -p tcp –dport 22 -i eth0 -m state --state NEW -m recent --set 
-       iptables -A INPUT -p tcp –dport 22 -i eth0 -m state --state NEW -m recent \
-        --update –-seconds 60 -–hitcount 10 –j DROP
+       `iptables -A INPUT -p tcp –dport 22 -i eth0 -m state --state NEW -m recent --set` 
+       `iptables -A INPUT -p tcp –dport 22 -i eth0 -m state --state NEW -m recent \
+        --update –-seconds 60 -–hitcount 10 –j DROP`
 
 
 * Use a file system integrity tool to monitor for unexpected file
