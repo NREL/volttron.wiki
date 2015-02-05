@@ -3,6 +3,7 @@ Platform Hardening for VOLTTRON
 Bora A.
 
 Rev. 0 | 1/29/2015 | Initial Document Development
+
 Rev. 1 | 2/5/2015  | Integrate comments from Brandon C., Andrew R and Gary S.
 
 # Introduction
