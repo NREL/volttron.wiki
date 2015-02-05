@@ -36,6 +36,6 @@ Drivers
 
 Information Exchange Standards
  * [[Data-Model-Standards]]
- * [VIP - VOLTTRON Interconnect Protocol](../VOLTTRON-Interconnect-Protocol)
+ * [VIP - VOLTTRON Interconnect Protocol](VOLTTRON-Interconnect-Protocol)
 
 [[FAQ]]
