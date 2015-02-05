@@ -3,8 +3,11 @@ This document specifies VIP, the VOLTTRON (TM) Interconnect Protocol. The use ca
 * Name: github.com/VOLTTRON/volttron/wiki/VOLTTRON-Interconnect-Protocol
 * Editor: Brandon Carpenter <brandon (dot) carpenter (at) pnnl (dot) gov>
 * State: draft
-* See also: http://rfc.zeromq.org/spec:23/ZMTP, http://rfc.zeromq.org/spec:24/ZMTP-NULL, http://rfc.zeromq.org/spec:24/ZMTP-PLAIN, http://rfc.zeromq.org/spec:25/ZMTP-CURVE, http://rfc.zeromq.org/spec:26/CURVEZMQ, http://rfc.zeromq.org/spec:27/ZAP.
+* See also: ZMTP_, CURVEZMQ_, ZAP_
 
+.. _ZMTP: http://rfc.zeromq.org/spec:23/ZMTP
+.. _CURVEZMQ: http://rfc.zeromq.org/spec:26/CURVEZMQ
+.. _ZAP: http://rfc.zeromq.org/spec:27/ZAP.
 
 Preamble
 ========
