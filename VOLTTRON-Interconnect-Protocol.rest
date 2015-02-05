@@ -70,7 +70,7 @@ VIP uses the ZeroMQ router pattern. Specificially, the router binds a ROUTER soc
 Extensible Security
 -------------------
 
-VIP makes no assumptions about the security mechanisms used. It works equally well over encrypted or unencrypted channels. Any connection-level authentication and encryption is handled by ZAP. Message-level authentication must be implemented in the protocols and services using VIP.
+VIP makes no assumptions about the security mechanisms used. It works equally well over encrypted or unencrypted channels. Any connection-level authentication and encryption is handled by ZAP. Message-level authentication can be implemented in the protocols and services using VIP or by utilizing message properties set in ZAP replies.
 
 
 ZeroMQ Compatibility
@@ -85,7 +85,7 @@ For enhanced security, VOLTTRON requires libzmq version 4.1 or greater, however,
 
 * Version 4.0:
 
-  * Adds authentication and encryption
+  * Adds authentication and encryption via ZAP
 
 * Version 4.1:
 
@@ -136,7 +136,7 @@ Messages received from the router by peers SHALL consist of the following messag
 
 * The *sender*, which SHALL contain the socket identity of the source peer.
 * The protocol signature, which SHALL contain the four octets "VIP1".
-* The *metadata*, which MAY contain a UTF-8 encoded string.
+* The *user id*, which MAY contain a UTF-8 encoded string.
 * The *request id*, which SHALL contain an opaque binary blob.
 * The *subsystem*, which SHALL contain a non-empty string.
 * The *data*, which SHALL be zero or more opaque frames.
@@ -146,7 +146,7 @@ The various fields have these meanings:
 * sender: the ZeroMQ DEALER or ROUTER identity of the sending (source) peer.
 * recipient: the ZeroMQ DEALER or ROUTER identity of the recipient (destination) peer.
 * intermediary: the ZeroMQ ROUTER identity of the intermediary router.
-* metadata: VIP authentication metadata set in the *VIP* message property by the authenticator. This value will be empty if the property was not set.
+* user id: VIP authentication metadata set in the *User-ID* message property by the authenticator. This value will be empty if the property was not set or if ZAP is not used.
 * request id: the meaning of this is defined by the sending peer. Replies SHALL echo the request id without modifying it.
 * subsystem: this specifies the peer subsystem the data is intended for. The length of a subsystem name SHALL NOT exceed 255 characters and MUST only contain ASCII characters.
 * data: provides the data for the given subsystem. The number of frames required is defined by each subsystem.
@@ -159,7 +159,7 @@ Peers communicating via the router will typically use DEALER sockets and should 
 
 * When using a DEALER socket, the peer SHALL not send in intermediary address.
 * When using a DEALER socket, the peer SHALL connect to a single endpoint.
-* When using a ROUTER socket, the peer SHALL include prepend the intermediary routing ID of to the message frames.
+* When using a ROUTER socket, the peer SHALL prepend the intermediary routing ID of to the message frames.
 * When using a ROUTER socket, the peer MAY connect to multiple endpoints.
 
 
@@ -443,3 +443,6 @@ Reference Implementation
 ========================
 
 TODO: Implement and reference example implementation
+
+
+.. vim: set fenc=utf-8 ft=rst wrap spell:
