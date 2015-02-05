@@ -91,13 +91,13 @@ hardening from the VOLTTRON team:
 
 * Utilize Pluggable Authentication Modules (PAM) to strengthen
   passwords and the login process. We recommend:
-  	    * pam_abl: Automated blacklisting on repeated failed
+     + pam_abl: Automated blacklisting on repeated failed
   	       authentication attempts
-	    * pam_captcha: A visual text-based CAPTCHA challenge module
+     + pam_captcha: A visual text-based CAPTCHA challenge module
   	       for PAM
-	    * pam_passwdqc: A password strength checking module for PAM-aware password changing programs
-	    * pam_cracklib: PAM module to check the password against dictionary words
-	    * pam_pwhistory: PAM module to remember last passwords
+     + pam_passwdqc: A password strength checking module for PAM-aware password changing programs
+     + pam_cracklib: PAM module to check the password against dictionary words
+     + pam_pwhistory: PAM module to remember last passwords
 
 * Disable unwanted services. Most desktop and server Linux
   distributions come with many unnecessary services enabled. Disable
