@@ -10,6 +10,7 @@ This document specifies VIP, the VOLTTRON (TM) Interconnect Protocol. The use ca
 .. _CurveZMQ: http://rfc.zeromq.org/spec:26/CURVEZMQ
 .. _ZAP: http://rfc.zeromq.org/spec:27/ZAP.
 
+
 Preamble
 ========
 
@@ -43,7 +44,7 @@ Overall Design
 What Problems does VIP Address?
 -------------------------------
 
-When VOLTTRON agents, controllers, or other entities need to exchange data, they could previously do it using the 1st generation pub/sub messaging mechanism and ad-hoc methods to set up direct connections. While the pub/sub messaging is easy to implement and use, it suffers from several limitations:
+When VOLTTRON agents, controllers, or other entities need to exchange data, they could previously do it using the first generation pub/sub messaging mechanism and ad-hoc methods to set up direct connections. While the pub/sub messaging is easy to implement and use, it suffers from several limitations:
 
 * It requires opening two listening sockets: one each for publishing and subscribing.
 * There is no trivial way to prevent message spoofing.
@@ -99,7 +100,7 @@ For enhanced security, VOLTTRON requires libzmq version 4.1 or greater, however,
 Message Format and Version Detection
 ------------------------------------
 
-VIP uses a simplistic multi-frame format for its messages, where the delivery addresses are in the first two frames. It is meant to be simple enough to implement in arbitrary languages.
+VIP uses a simple, multi-frame format for its messages. The first one (for peers) or two (for router) frames contain the delivery addresses and are follow immediately by the VIP signature ``VIP1``. The first characters of the signature are used to match the protocol and the last character digit indicates the protocol version, which will be incremented as the protocol is revised. This allows for fail-fast behavior and backward compatibility while being simple to implement in any language supported by ZeroMQ.
 
 
 Formal Specification
@@ -109,7 +110,7 @@ Formal Specification
 Architecture
 ------------
 
-VIP defines a message-based dialog between a *router* that transfers data between peers and connecting *peers*. The *router* and *peers* SHALL communicate using the following socket types and transports:
+VIP defines a message-based dialog between a *router* that transfers data between *peers*. The *router* and *peers* SHALL communicate using the following socket types and transports:
 
 * The router SHALL use a ROUTER socket.
 * Peers SHALL use a DEALER or ROUTER socket.
