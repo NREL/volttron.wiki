@@ -91,13 +91,13 @@ hardening from the VOLTTRON team:
 
 * Utilize Pluggable Authentication Modules (PAM) to strengthen
   passwords and the login process. We recommend:
-  	    ** pam_abl: Automated blacklisting on repeated failed
+  	    * pam_abl: Automated blacklisting on repeated failed
   	       authentication attempts
-	    ** pam_captcha: A visual text-based CAPTCHA challenge module
+	    * pam_captcha: A visual text-based CAPTCHA challenge module
   	       for PAM
-	    ** pam_passwdqc: A password strength checking module for PAM-aware password changing programs
-	    ** pam_cracklib: PAM module to check the password against dictionary words
-	    ** pam_pwhistory: PAM module to remember last passwords
+	    * pam_passwdqc: A password strength checking module for PAM-aware password changing programs
+	    * pam_cracklib: PAM module to check the password against dictionary words
+	    * pam_pwhistory: PAM module to remember last passwords
 
 * Disable unwanted services. Most desktop and server Linux
   distributions come with many unnecessary services enabled. Disable
@@ -130,7 +130,7 @@ hardening from the VOLTTRON team:
   ECHO responses, VOLTTRON team believes that this hampers
   usability. As an example, monitoring which incoming and outgoing
   firewall rules are triggering can be accomplished with this command:
-  watch --interval=5 'iptables -nvL | grep -v "0     0"' . 
+  `watch --interval=5 'iptables -nvL | grep -v "0     0"'` . 
   
 * Rate limit incoming connections to discourage brute force hacking
   attempts. Use a tool such as fail2ban
