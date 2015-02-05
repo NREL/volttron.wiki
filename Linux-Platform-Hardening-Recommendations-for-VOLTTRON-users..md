@@ -17,7 +17,7 @@ as secure as its weakest link. The rest of this note is dedicated to
 making recommendations for hardening of the underlying Linux platform
 that VOLTTRON uses. Note that no system can be 100% secure and the cyber security strategy that is recommended in this document is based on risk management.
 
-2. Linux System Hardening
+1. Linux System Hardening
 
 Here are the non-exhaustive recommendations for Linux
 hardening from the VOLTTRON team:
@@ -91,13 +91,13 @@ hardening from the VOLTTRON team:
 
 * Utilize Pluggable Authentication Modules (PAM) to strengthen
   passwords and the login process. We recommend:
-  	    # pam_abl: Automated blacklisting on repeated failed
+  	    ** pam_abl: Automated blacklisting on repeated failed
   	       authentication attempts
-	    # pam_captcha: A visual text-based CAPTCHA challenge module
+	    ** pam_captcha: A visual text-based CAPTCHA challenge module
   	       for PAM
-	    # pam_passwdqc: A password strength checking module for PAM-aware password changing programs
-	    # pam_cracklib: PAM module to check the password against dictionary words
-	    # pam_pwhistory: PAM module to remember last passwords
+	    ** pam_passwdqc: A password strength checking module for PAM-aware password changing programs
+	    ** pam_cracklib: PAM module to check the password against dictionary words
+	    ** pam_pwhistory: PAM module to remember last passwords
 
 * Disable unwanted services. Most desktop and server Linux
   distributions come with many unnecessary services enabled. Disable
@@ -166,7 +166,7 @@ hardening from the VOLTTRON team:
 * VOLTTRON does not use apache or require it. If Apache is being used,
 we recommend using mod_security and mod_evasive modules.
 
-3. System Monitoring
+1. System Monitoring
 
 * Monitor system state and resources. Use a monitoring tool such as
   Xymon (http://xymon.sourceforge.net) or big brother
@@ -194,7 +194,7 @@ we recommend using mod_security and mod_evasive modules.
 * An active intrusion sensor such as PSAD
   (http://cipherdyne.org/psad/) can be used to look for intrusions as well.
 
-4. Security Testing
+1. Security Testing
 
 Every security control discussed in the previous sections must be
 tested to determine correct operation and impact. 
@@ -208,6 +208,6 @@ tools such as Nessus (http://www.tenable.com/products/nessus) and nmap
 
 
 
-5. Conclusion
+1. Conclusion
 
 No system is 100% secure unless it is disconnected from the network and is in a physically secure location. VOLTTRON team recommends a risk-based cyber security approach that considers each risk, and the impact of an exploit. Mitigating technologies can then be used to mitigate the most impactful risks first. VOLTTRON is built with security in mind from the ground up. But it is only as secure as the operating system that it runs on top of. This document is intended to help VOLTTRON users to secure the underlying Linux operating system to further improve the robustness of the VOLTTRON platform. Any security questions should be directed to volttron@pnnl.gov.
