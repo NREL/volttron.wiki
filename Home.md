@@ -32,7 +32,10 @@ The main features of the VOLTTRON platform are:
 
 If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](http://transactionalnetwork.pnnl.gov/documents/PNNL-23879.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
+## Contributor Documentation
 
+VOLTTRON welcomes contributions back to the project. These can be committed to the contrib/ directory.
+Documentation for the contributed code can be found here: [Contributed Code Documentation](Contrib_Documentation)
 
 ## Reference Material
 
