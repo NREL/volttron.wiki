@@ -81,7 +81,7 @@ VIP makes no assumptions about the security mechanisms used. It works equally we
 ZeroMQ Compatibility
 --------------------
 
-For enhanced security, VOLTTRON requires libzmq version 4.1 or greater, however, most features of VIP are available with older versions. The following is an incomplete list of core features available with recent versions of libzmq.
+For enhanced security, VOLTTRON recommends libzmq version 4.1 or greater, however, most features of VIP are available with older versions. The following is an incomplete list of core features available with recent versions of libzmq.
 
 * Version 3.2:
 
@@ -131,6 +131,7 @@ Messages sent to the router by peers SHALL consist of the following message fram
 
 * The *recipient*, which SHALL contain the socket identity of the destination peer.
 * The protocol signature, which SHALL contain the four octets "VIP1".
+* The *user id*, which SHALL be an implementation-defined value.
 * The *request id*, which SHALL contain an opaque binary blob.
 * The *subsystem*, which SHALL contain a string.
 * The *data*, which SHALL be zero or more opaque frames.
@@ -151,10 +152,16 @@ The various fields have these meanings:
 * sender: the ZeroMQ DEALER or ROUTER identity of the sending (source) peer.
 * recipient: the ZeroMQ DEALER or ROUTER identity of the recipient (destination) peer.
 * intermediary: the ZeroMQ ROUTER identity of the intermediary router.
-* user id: VIP authentication metadata set in the *User-ID* message property by the authenticator. This value will be empty if the property was not set or if ZAP is not used.
+* user id: VIP authentication metadata set in the authenticator. See the discussion below for more information on this value.
 * request id: the meaning of this is defined by the sending peer. Replies SHALL echo the request id without modifying it.
 * subsystem: this specifies the peer subsystem the data is intended for. The length of a subsystem name SHALL NOT exceed 255 characters and MUST only contain ASCII characters.
 * data: provides the data for the given subsystem. The number of frames required is defined by each subsystem.
+
+
+User ID
+-------
+
+The value in the *user id* frame depends on the implementation and the version of ZeroMQ. If ZAP is used with libzmq 4.1.0 or newer, peers should send an empty string for the user id and the ZAP authenticator will replace it with an authentication token which receiving peers may use to authorize access. If ZAP is not used or a version of libzmq is used which lacks support for retrieving the user id metadata from messages, an authentication subsystem may be used to authenticate peers. The authentication subsystem SHALL provide peers with private tokens that must be sent with each message in the user id frame and which the router will substitute with a public token before forwarding. If the message cannot be authenticated, the user id received by peers SHALL be a zero-length string.
 
 
 Socket Types
@@ -278,6 +285,8 @@ This shows a hello request sent by a peer, with identity "alice", to a connected
     +-+----+
     | VIP1 |            Signature frame
     +-+----+
+    | |                 Empty user ID frame
+    +-+----+
     | 0001 |            Request ID, for example "0001"
     +------++
     | hello |           Subsystem, "hello" in this case
@@ -296,6 +305,8 @@ This shows the example request received by the router:
     +-+----+
     | VIP1 |            Signature frame
     +-+----+
+    | |                 Empty user ID frame
+    +-+----+
     | 0001 |            Request ID, for example "0001"
     +------++
     | hello |           Subsystem, "hello" in this case
@@ -312,7 +323,7 @@ This shows an example reply sent by the router:
     +-+----+
     | VIP1 |            Signature frame
     +-+----+
-    | |                 Empty authentication metadata frame
+    | |                 Empty authentication metadata in user ID frame
     +-+----+
     | 0001 |            Request ID, for example "0001"
     +------++
@@ -334,7 +345,7 @@ This shows an example reply received by the peer:
     +-+----+
     | VIP1 |            Signature frame
     +-+----+
-    | |                 Empty authentication metadata frame
+    | |                 Empty authentication metadata in user ID frame
     +-+----+
     | 0001 |            Request ID, for example "0001"
     +------+--+
@@ -359,7 +370,9 @@ This shows a ping request sent by the peer "alice" to the peer "bob" through the
     | bob |             Recipient frame, "bob" in this case
     +-----++
     | VIP1 |            Signature frame
-    +------+
+    +-+----+
+    | |                 Empty user ID frame
+    +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
@@ -377,7 +390,9 @@ This shows the example request received by the router:
     | bob |             Recipient frame, "bob" in this case
     +-----++
     | VIP1 |            Signature frame
-    +------+
+    +-+----+
+    | |                 Empty user ID frame
+    +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
@@ -396,7 +411,7 @@ This shows the example request forwarded by the router:
     +------++
     | VIP1 |            Signature frame
     +-+----+
-    | |                 Empty authentication metadata frame
+    | |                 Empty authentication metadata in user ID frame
     +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
@@ -414,7 +429,7 @@ This shows the example request received by "bob":
     +------++
     | VIP1 |            Signature frame
     +-+----+
-    | |                 Empty authentication metadata frame
+    | |                 Empty authentication metadata in user ID frame
     +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
@@ -433,7 +448,9 @@ This shows an example reply from "bob" to "alice"
     | alice |           Recipient frame, "alice" in this case
     +------++
     | VIP1 |            Signature frame
-    +------+
+    +-+----+
+    | |                 Empty user ID frame
+    +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
     | pong |            Subsystem, "pong" in this case
