@@ -28,3 +28,5 @@ To test agent deployment and messaging, build and deploy ListenerAgent. From the
 - Note the uuid
 - Check that Listener is publishing heartbeat message: `cat volttron.log`
 - Stop the agent with: `volttron-ctl stop --name listeneragent-0.1` or with `volttron-ctl stop <uuid>`
+
+See [Speeding Up VOLTTRON Builds](Speeding-Builds "wikilink") for information on improving VOLTTRON build times.
