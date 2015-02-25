@@ -5,6 +5,8 @@ The purpose of this page is to share issues other developers have run into eithe
 ## Table of Contents
 [1. Problem installing VOLTTRON on BeagleBone Black](#beagleboneblack)
 
+[2. Can VOLTTRON be made to build any faster?](#fastbuilds)
+
 ***
 
 <a name="beagleboneblack"></a>
@@ -32,3 +34,9 @@ If you are still having trouble, consult Derek Molloy’s instructions at the li
 or
 
 (2)	Follow Derek Molloy’s instructions [here](http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/), to make the BeagleBone Black update its clock automatically when it is powered on.  
+
+
+<a name="fastbuilds"></a>
+2. **Can VOLTTRON be made to build any faster?**
+
+Yes. See [Speeding Up VOLTTRON Builds](Speeding-Builds "wikilink").
