@@ -6,6 +6,7 @@ The purpose of this page is to share issues other developers have run into eithe
 .. contents::
    :depth: 2
    :local:
+   :backlinks: top
 
 ----------------------
 
