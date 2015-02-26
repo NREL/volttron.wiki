@@ -68,6 +68,8 @@ Enough about ``bootstrap.py``. Let's move on to the magic. As we do, please note
 
 Oh, yeah. That reminds me that two packages require special handling. BACpypes must be installed using easy_install because it is only offered as an egg and pip doesn't install from eggs. It will always be downloaded, if it isn't already installed, and will not benefit from any of the speedups below. And pyzmq is handled separately to pass options to its setup.py.
 
+  Note: As of 26 Feb 2015, BACpypes provides a wheel. Yay! Next step: Python 3.
+
 Okay. On with the show.
 
 
@@ -521,3 +523,5 @@ Not everyone cares about build times, but for those who do, pre-building Python 
 The techniques used in this document aren't just for VOLTTRON, either. They are generally useful for all moderately sized Python projects.
 
 If you haven't installed ccache yet, go do it. There is no excuse.
+
+.. vim: ft=rst spell wrap:
