@@ -3,7 +3,7 @@ Frequently Asked Questions
 
 The purpose of this page is to share issues other developers have run into either with the platform or the specifics of their deployment. It is meant to supplement the issue tracking in github.
 
-.. contents::
+.. contents:: \ 
    :depth: 2
    :local:
    :backlinks: top
