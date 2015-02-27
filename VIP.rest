@@ -1,4 +1,7 @@
-This document specifies VIP, the VOLTTRON (TM) Interconnect Protocol. The use case for VIP is to provide communications between *agents*, *controllers*, *services*, and the supervisory *platform* in an abstract fashion so that additional protocols can be built and used above VIP. VIP defines how *peers* connect to the *router* and the messages they exchange.
+VIP - VOLTTRON™ Interconnect Protocol
++++++++++++++++++++++++++++++++++++++
+
+This document specifies VIP, the VOLTTRON™ Interconnect Protocol. The use case for VIP is to provide communications between *agents*, *controllers*, *services*, and the supervisory *platform* in an abstract fashion so that additional protocols can be built and used above VIP. VIP defines how *peers* connect to the *router* and the messages they exchange.
 
 * Name: github.com/VOLTTRON/volttron/wiki/VOLTTRON-Interconnect-Protocol
 * Editor: Brandon Carpenter <brandon (dot) carpenter (at) pnnl (dot) gov>
