@@ -1,4 +1,4 @@
-A detailed guide to starting development can be found here:  [VOLTTRON User's Guide](http://buildingsystems.pnnl.gov/documents/buildinggrid/PNNL-23182.pdf)
+A detailed guide to starting development can be found here:  [VOLTTRON User's Guide](http://transactionalnetwork.pnnl.gov/documents/PNNL-23879.pdf)
 
 **Note:** The user guide is being updated and is currently written for VOLTTRON 1.2
 
