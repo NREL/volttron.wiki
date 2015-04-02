@@ -1,0 +1,11 @@
+A full list of agents that are included with the platform.
+
+
+=======================  ==============  ======
+      Agent Name         Installed Name  Status
+=======================  ==============  ======
+PlatformAgent
+PlatformManagementAgent
+HelloAgent
+=======================  ==============  ======
+
