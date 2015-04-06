@@ -11,6 +11,8 @@ Use Cases:
 
 Initial VOLTTRON configuration to connect to VOLTTRON Central:
 
+* VOLTTRON Central Domain Name (or IP address)
+* VOLTTRON Central Public Key. Requiring the public key of VOLTTRON Central allows the VOLTTRON instance to validate the server's identity. The reverse direction (i.e. client identity is not required) because a VOLTTRON central admin can see the new VOLTTRON platform and authorize the "join" operation.
 
 Next Steps:
 * Act as NTP Server
