@@ -7,7 +7,10 @@ Status:
 Use Cases:
 * VOLTTRON User: VOLTTRON user wants to see the status of the deployed VOLTTRON platforms. Observe CPU/memory/etc utilization; see the collected points, see the data coming the points and pivot to OpenEIS to run analytics on the data set. VOLTTRON user may want to push a new agent to platform, stop a running agent, or start an agent that is already deployed on the platform.
 * VOLTTRON Developer
-* VOLTTRON System Administrator
+* VOLTTRON System Administrator: Configure deployed VOLTTRON platforms from VOLTTRON Central. Get a Python shell to execute Python commands. Get a UNIX shell to execute UNIX commands. Synchronize system time. Collect logs from VOLTTRON platforms at VOLTTRON Central. Check system status with respect to success/failure of software updates etc.
+
+Initial VOLTTRON configuration to connect to VOLTTRON Central:
+
 
 Next Steps:
 * Act as NTP Server
