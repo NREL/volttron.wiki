@@ -58,7 +58,6 @@ The output will be the total memory available on the system. Save this number.
     }
 }
 ```
-
 4. Replace the number for "memory.total" with the number from step 1, so that the requirement matches the memory for your system.
 5. Save and close the file. Now, if the total memory on the system is changed, such as with a hardware update, the requirement will fail. Note that the hard requirements are separate, and follow the same format as the soft requirements.
 
