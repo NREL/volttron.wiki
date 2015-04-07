@@ -17,6 +17,7 @@ The execution requirements are specified as a JSON formatted document embedded i
 The contract _must_ contain the `requirements` object, specifying the soft requirements, and might optionally specify a `hard_requirements` object.
 
 The execution requirements for an agent are located at _volttron/Agents/<agent name>/exereqs.json_
+
 For example, the execution requirements for the Listener Agent are located at _volttron/Agents/ListenerAgent/exereqs.json_
 
 ### Soft requirements
