@@ -16,6 +16,9 @@ The execution requirements are specified as a JSON formatted document embedded i
 ```
 The contract _must_ contain the `requirements` object, specifying the soft requirements, and might optionally specify a `hard_requirements` object.
 
+The execution requirements for an agent are located at _volttron/Agents/<agent name>/exereqs.json_
+For example, the execution requirements for the Listener Agent are located at _volttron/Agents/ListenerAgent/exereqs.json_
+
 ### Soft requirements
 Soft requirements are considered _soft_ on the platform because they change depending on the number of agents and other services are running on the system. They may also be negotiated on the fly in a future release. A list of the current resources which may be reserved follows:
   * **cpu.bogomips** - The CPU requirements of an agent indicated as either an exact integer (N >= 1) in MIPS (millions of instructions per second) or a floating-point percentage (0.0 < N < 1.0) of the total available bogo-MIPS on a system. Bogomips is a rough calculation performed at system boot indicating the likely number of calculations a system may perform each second.
