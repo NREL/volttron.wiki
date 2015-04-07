@@ -50,11 +50,12 @@ In this example we modify the execution requirements for the Listener Agent.
         "memory.soft_limit_in_bytes": 2000000
     },
     "hard_requirements": {
-        "os": 'GNU/Linux',  (we can change this to something else to see it fail)
-        "memory.total": 2064328 (replace this number with the number from the command above)
+        "os": 'GNU/Linux',  /*(we can change this to something else to see it fail)*/
+        "memory.total": 2064328 /*(replace this number with the number from the command above)*/
     }
 }
 ```
 
-4. Save and close the file. Now, if the total memory on the system is changed, such as with a hardware update, the requirement will fail. Note that the hard requirements are separate, and follow the same format as the soft requirements.
+4. Replace the number for "memory.total" with the number from step 1, so that the requirement matches the memory for your system.
+5. Save and close the file. Now, if the total memory on the system is changed, such as with a hardware update, the requirement will fail. Note that the hard requirements are separate, and follow the same format as the soft requirements.
 
