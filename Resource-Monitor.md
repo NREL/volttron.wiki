@@ -40,7 +40,7 @@ Hard requirements are based on system attributes that are very unlikely to chang
 ### Example using requirements
 In this example we modify the execution requirements for the Listener Agent. 
 
-1. Open a terminal and type the following command:    cat /proc/meminfo | grep MemTotal    The output will be the total memory available on the system. Save this number.
+1. Open a terminal and type the following command: ```cat /proc/meminfo | grep MemTotal``` The output will be the total memory available on the system. Save this number.
 2. In a text editor, open _volttron/Agents/ListenerAgent/exereqs.json_
 3. Replace the requirements with the following text: 
 ```JSON
