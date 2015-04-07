@@ -16,7 +16,7 @@ The execution requirements are specified as a JSON formatted document embedded i
 ```
 The contract _must_ contain the `requirements` object, specifying the soft requirements, and might optionally specify a `hard_requirements` object.
 
-The execution requirements for an agent are located in a file in the individual agent directory, called _exereqs.json_.
+Each agent, including newly developed agents, must maintain their own requirements. The execution requirements for an agent are located in a file in the individual agent directory, called _exereqs.json_.
 
 For example, the execution requirements for the Listener Agent are located at _volttron/Agents/ListenerAgent/exereqs.json_
 
@@ -50,8 +50,8 @@ In this example we modify the execution requirements for the Listener Agent.
         "memory.soft_limit_in_bytes": 2000000
     },
     "hard_requirements": {
-        "os": 'GNU/Linux',  /*(we can change this to something else to see it fail)*/
-        "memory.total": 2064328 /*(replace this number with the number from the command above)*/
+        "os": "GNU/Linux",
+        "memory.total": 2064328
     }
 }
 ```
