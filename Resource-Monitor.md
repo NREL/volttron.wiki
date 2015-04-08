@@ -45,19 +45,21 @@ In this example we modify the execution requirements for the Listener Agent.
 The output will be the total memory available on the system. Save this number.
 
 2. In a text editor, open _volttron/Agents/ListenerAgent/exereqs.json_
-3.	Replace the requirements with the following text: 
-	```JSON
-	{
-	    "requirements": {
-	        "cpu.bogomips": 100,
-	        "memory.soft_limit_in_bytes": 2000000
-	    },
-	    "hard_requirements": {
-	        "os": "GNU/Linux",
-	        "memory.total": 2064328
-	    }
-	}
-	```
+3. Replace the requirements with the following text: 
+
+    ```JSON
+    {
+        "requirements": {
+            "cpu.bogomips": 100,
+            "memory.soft_limit_in_bytes": 2000000
+        },
+        "hard_requirements": {
+            "os": "GNU/Linux",
+            "memory.total": 2064328
+        }
+    }
+    ```
+
 4. Replace the number for "memory.total" with the number from step 1, so that the requirement matches the memory for your system.
 5. Save and close the file. Now, if the total memory on the system is changed, such as with a hardware update, the requirement will fail. Note that the hard requirements are separate, and follow the same format as the soft requirements.
 
