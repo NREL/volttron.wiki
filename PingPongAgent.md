@@ -35,9 +35,9 @@ The following steps will show how to sign (VOLTTRON-Restricted agent verificatio
 
     ```volttron-pkg sign --creator --contract resource_contract /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
 
-5. Sign the agent as soi:
+5. Sign the agent as admin:
 
-    ```volttron-pkg sign --soi /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --admin /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
 
 6. Sign the agent as initiator:
 
