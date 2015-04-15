@@ -38,6 +38,9 @@ Drivers
 
 Information Exchange Standards
  * [[Data-Model-Standards]]
- * [VIP - VOLTTRON Interconnect Protocol](VIP)
 
 [[FAQ]]
+
+VOLTTRON 3.x
+ * [VIP - VOLTTRON Interconnect Protocol](VIP)
+ * [[RPC by example]]
