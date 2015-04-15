@@ -3,7 +3,7 @@ Note: This only applies to VOLTTRON 3.x. RPC is not implemented in earlier versi
 VOLTTRON RPC calls by example
 =============================
 
-What easier way to demonstrate RPC but by an example which can be copied and pasted into a module or used adapted for use directly in an interpreter.
+What easier way to demonstrate RPC but by an example which can be copied and pasted into a module or adapted for use directly in an interpreter.
 
 .. code:: python
 
