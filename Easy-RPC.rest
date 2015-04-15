@@ -1,9 +1,9 @@
 Note: This only applies to VOLTTRON 3.x. RPC is not implemented in earlier versions
 
-How to do RPC calls from the interpreter by example
-===================================================
+VOLTTRON RPC calls by example
+=============================
 
-What easier way to demonstrate but by an example which can be copied and pasted into module.
+What easier way to demonstrate RPC but by an example which can be copied and pasted into a module or used adapted for use directly in an interpreter.
 
 .. code:: python
 
