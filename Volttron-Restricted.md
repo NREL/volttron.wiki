@@ -15,3 +15,22 @@ The following pages describe the functionality exposed by the Volttron Restricte
 * [Signing and Verification of Agent Packages](Agent-Signing)
 * [Resource Monitor](Resource Monitor)
 * [PingPongAgent](PingPongAgent)
+
+Note: VOLTTRON-Restricted supports VOLTTRON 2.x. It will be updated when VOLTTRON 3 is released. 
+
+## Installation
+VOLTTRON-Restricted requires a software development tool called SWIG. To install VOLTTRON-Restricted, follow the steps below. Enter all terminal commands from the VOLTTRON directory.
+
+* Extract the VOLTTRON-Restricted code to a new directory. These steps assume the location is `~/volttron-restricted`
+
+* Install VOLTTRON-Restricted dependency:
+
+    __sudo apt-get install swig__
+
+* Activate the VOLTTRON Platform (note the space after the period):
+
+    __. env/bin/activate__
+
+* Install VOLTTRON-Restricted:
+
+    __pip install -e ~/volttron-restricted__
