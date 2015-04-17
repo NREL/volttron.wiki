@@ -34,3 +34,5 @@ VOLTTRON-Restricted requires a software development tool called SWIG. To install
 * Install VOLTTRON-Restricted:
 
     __pip install -e ~/volttron-restricted__
+
+![Successful install of VOLTTRON-Restricted](files/install-volttron-restricted.png)
