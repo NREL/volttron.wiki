@@ -1,19 +1,19 @@
 # VOLTTRON Central
 
 VOLTTRON Central
-•	See a list of platforms being managed (will be there as soon as threading is resolved)
-•	Platform status	
-o	Overall status of host machine 
-	CPU, RAM, HD space
-o	VOLTTRON Platform status
-	# of agents installed, running, stopped (error, expected)
-	Restricted - # moved onto platform
-o	Status of service agents
-	Actuator, Weather, etc.
-	Historians
-•	Unable to write to remote destination
-o	Status of user agents
-	AFDD – Unable to take command action (could not get reservation)
+* See a list of platforms being managed (will be there as soon as threading is resolved)
+* Platform status	
+ *   Overall status of host machine 
+ *    CPU, RAM, HD space
+ *    VOLTTRON Platform status
+  * # Num of agents installed, running, stopped (error, expected)
+  * Restricted - # moved onto platform
+ * Status of service agents
+  *Actuator, Weather, etc.
+  * Historians
+  * Unable to write to remote destination
+  * Status of user agents
+  *AFDD – Unable to take command action (could not get reservation)
 Agent
 	Status: val
 	Message
