@@ -1,5 +1,30 @@
 # VOLTTRON Central
 
+VOLTTRON Central
+•	See a list of platforms being managed (will be there as soon as threading is resolved)
+•	Platform status	
+o	Overall status of host machine 
+	CPU, RAM, HD space
+o	VOLTTRON Platform status
+	# of agents installed, running, stopped (error, expected)
+	Restricted - # moved onto platform
+o	Status of service agents
+	Actuator, Weather, etc.
+	Historians
+•	Unable to write to remote destination
+o	Status of user agents
+	AFDD – Unable to take command action (could not get reservation)
+Agent
+	Status: val
+	Message
+Status Message: {“status”: “red/green/OK”, “message”:”Failed to write to remote host”}
+When agents start, they register with their expected longevity: forever, periodic.
+
+See points similar to how sMAP does. See values
+
+
+
+
 Status:
 * Initial Front End exists
 * Developer interface
