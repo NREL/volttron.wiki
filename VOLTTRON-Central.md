@@ -1,6 +1,3 @@
-# VOLTTRON Central
-
-VOLTTRON Central
 * See a list of platforms being managed (will be there as soon as threading is resolved)
 * Platform status	
  *   Overall status of host machine 
