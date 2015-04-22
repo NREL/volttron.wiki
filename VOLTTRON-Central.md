@@ -1,25 +1,25 @@
 * See a list of platforms being managed (will be there as soon as threading is resolved)
 * Platform status	
- *   Overall status of host machine 
- *    CPU, RAM, HD space
- *    VOLTTRON Platform status
-  * # Num of agents installed, running, stopped (error, expected)
+  *   Overall status of host machine 
+  *    CPU, RAM, HD space
+  *    VOLTTRON Platform status
+    * # Num of agents installed, running, stopped (error, expected)
   * Restricted - # moved onto platform
- * Status of service agents
-  *Actuator, Weather, etc.
-  * Historians
-  * Unable to write to remote destination
+  * Status of service agents
+    * Actuator, Weather, etc.
+    * Historians
+      * Unable to write to remote destination
   * Status of user agents
-  *AFDD – Unable to take command action (could not get reservation)
+    * AFDD – Unable to take command action (could not get reservation)
+
 Agent
 	Status: val
 	Message
+
 Status Message: {“status”: “red/green/OK”, “message”:”Failed to write to remote host”}
 When agents start, they register with their expected longevity: forever, periodic.
 
 See points similar to how sMAP does. See values
-
-
 
 
 Status:
