@@ -44,3 +44,4 @@ Information Exchange Standards
 [VOLTTRON 3.x](VOLTTRON-3.0-Placeholder)
  * [VIP - VOLTTRON Interconnect Protocol](VIP)
  * [[RPC by example]]
+ * [VIP - Known Identities](VIP-Known-Identities)
