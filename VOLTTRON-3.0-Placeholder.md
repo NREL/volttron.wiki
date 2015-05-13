@@ -1,5 +1,5 @@
 Page to start linking to V3 specific documentation
 
- * [VIP Well Known Identities](vip-know-identities)
+ * [VIP Well Known Identities](VIP-Known-Identities)
  * [Volttron Central Agent](volttron-central-agent)
  * [Platform Agent](platform-agent)
