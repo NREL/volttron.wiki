@@ -7,3 +7,4 @@ It is critical for systems to have known locations for receiving resources and s
 | volttron.central | Multi-Network | The default identity for a VolttronCentralAgent.  The PlatformAgent by default will use this as it's manager, but can be overridden in the configuration file of individual agents. |
 | platform.historian | platform | An individual platform may have many historians available to it, however the only one that will be available through Volttron Central by default will be called this.  Note that this does not require a specific type of historian, just that it's VIP Identity.   |
 | control | platform | Control is used to control the individual platform.  From the command line when issuing any volttron-ctl operations or when using Volttron Central.   |
+| pubsub | platform | Pub/Sub subsystem router |
