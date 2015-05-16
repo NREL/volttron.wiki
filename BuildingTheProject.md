@@ -10,7 +10,7 @@ Note: Some packages (especially numpy) can be very verbose when they install. Pl
 
 To test that installation worked, start up the platform in verbose mode and set a log file:
 
-- Activate the paltform: `. env/bin/activate`
+- Activate the paltform: `. env/bin/activate` or `source env/bin/activate`
 - Start the platform `volttron -vv -l volttron.log&`
 - If it starts with no errors, then your setup is correct
 - If you are developing in Eclipse, you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
