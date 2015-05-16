@@ -21,12 +21,8 @@ To test agent deployment and messaging, build and deploy ListenerAgent. From the
 
 - Activate the paltform (if not already activated): `. env/bin/activate` or `source env/bin/activate`
 - Package the agent: `volttron-pkg package Agents/ListenerAgent`
-- Set the config file: ```sh 
-volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent/config
-```
-- Install agent into platform (with platform running): ```sh 
-volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl
-```
+- Set the config file: `volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent/config`
+- Install agent into platform (with platform running): `volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl`
 - Start the agent: `volttron-ctl start --name listeneragent-0.1`
 - Check status: `volttron-ctl status`
 - Note the uuid
