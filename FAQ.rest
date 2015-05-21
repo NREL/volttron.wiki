@@ -62,14 +62,18 @@ Use the version of virtualenv included with the distribution to initialize the e
    volttron@beaglebone:~/volttron$ env/bin/python bootstrap.py
    ...
 
+Solution 1 will likely not work. :-(
+
 **Solution 2**
 
-Try solution 1 first. If it doesn't work, run the following command as root (or use sudo) in a terminal to generate a site.pyc file:
+Run the following commands as root (or use sudo) in a terminal to generate a site.pyc file and remove the .pyo file:
 
 .. code:: 
 
    root@beaglebone:~# python -N -m py_compile /usr/lib/python2.7/site.py
+   root@beaglebone:~# rm /usr/lib/python2.7/site.pyo
 
+Then remove the env directory in the volttron project and run bootstrap.py.
 
 Can VOLTTRON be made to build any faster?
 -----------------------------------------
