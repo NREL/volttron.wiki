@@ -49,9 +49,22 @@ Bad magic number in site.pyo when building in Angstrom Linux
 
 The problem is twofold: Angstrom only includes optimized .pyo bytecode files and not standard .pyc files in its Python package and virtualenv doesn't properly detect this issue. The former can be fixed following the solution below. A patch has been submitted to the virtualenv team which, once released, will prevent the issue in the first place.
 
-**Solution**
+**Solution 1**
 
-Run the following command as root (or use sudo) in a terminal to generate a site.pyc file:
+Use the version of virtualenv included with the distribution to initialize the environment and then run bootstrap:
+
+.. code::
+
+   volttron@beaglebone:~/volttron$ virtualenv-2.7 env
+   New python executable in env/bin/python2
+   Also creating executable in env/bin/python
+   Installing setuptools, pip...done.
+   volttron@beaglebone:~/volttron$ env/bin/python bootstrap.py
+   ...
+
+**Solution 2**
+
+Try solution 1 first. If it doesn't work, run the following command as root (or use sudo) in a terminal to generate a site.pyc file:
 
 .. code:: 
 
