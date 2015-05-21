@@ -50,6 +50,7 @@ Bad magic number in site.pyo when building in Angstrom Linux
 The problem is twofold: Angstrom only includes optimized .pyo bytecode files and not standard .pyc files in its Python package and virtualenv doesn't properly detect this issue. The former can be fixed following the solution below. A patch has been submitted to the virtualenv team which, once released, will prevent the issue in the first place.
 
 **Solution**
+
 Run the following command as root (or use sudo) in a terminal to generate a site.pyc file:
 
 .. code:: 
