@@ -100,7 +100,9 @@ If the command prints the empty string '', then the solutions below will likely 
 
 **Solution 1**
 
-Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline during sitecustomize execution, which executes too early in the Python initialization process to determine if Python is running interactively.
+Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline during sitecustomize execution, which executes too early in the Python initialization process to determine if Python is running interactively. Try this_ script as a replacement for sitecustomize.py
+
+.. _this: sitecustomize.py
 
 **Solution 2**
 
