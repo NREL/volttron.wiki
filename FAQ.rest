@@ -75,6 +75,37 @@ Run the following commands as root (or use sudo) in a terminal to generate a sit
 
 Then remove the env directory in the volttron project and run bootstrap.py.
 
+Bootstraping fails with a virtualenv executable test failure. What do I do?
+---------------------------------------------------------------------------
+
+On Angstrom Linux, and any distribution based on OpenEmbedded, a sitecustomize.py script is included in the Python 2.7 distribution which imports readline regardless of python being run interactively. This causes escape characters to be written to stdout and interferes with virtualenv's executable check.
+
+An error like this will be seen in the bootstrap.py output if this issue affects your distribution:
+
+.. code::
+
+   New python executable in env/bin/python
+   ERROR: The executable env/bin/python is not functioning
+   ERROR: It thinks sys.prefix is u'/home/user/volttron/\x1b[?1034h/home/user/volttron/testenv' (should be u'/home/user/volttron/testenv')
+   ERROR: virtualenv is not compatible with this system or executable
+
+You can verify the issue affects you by running the following command and verify the escape characters print:
+
+.. code::
+
+   volttron@beaglebone:~$ python -c 'pass' | python -c 'print repr(__import__("sys").stdin.read())'
+   '\x1b[?1034h'
+
+If the command prints the empty string '', then the solutions below will likely not help.
+
+**Solution 1**
+
+Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline during sitecustomize execution, which executes too early in the Python initialization process to determine if Python is running interactively.
+
+**Solution 2**
+
+Rename or move */usr/lib/python2.7/sitecustomize.py* while bootstrapping and then put it back afterward.
+
 Can VOLTTRON be made to build any faster?
 -----------------------------------------
 
