@@ -108,6 +108,25 @@ Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline 
 
 Rename or move */usr/lib/python2.7/sitecustomize.py* while bootstrapping and then put it back afterward.
 
+How can I get pandas to build on my embedded system?
+----------------------------------------------------
+
+Pandas requires a lot of memory to build. If bootstrap.py is failing while building/installing pandas, it is likely due to insufficient memory on the system.
+
+**Solution**
+
+If there is sufficient disk space, create and enable a swap partition or file. Do not make the swap file permanent if using flash storage as it will decrease the life of the flash device. Here are the steps to follow:
+
+.. code::
+
+   root@beaglebone:~# fallocate -l 500M /swapfile
+   root@beaglebone:~# chmod 600 /swapfile
+   root@beaglebone:~# mkswap /swapfile
+   ...
+   root@beaglebone:~# swapon /swapfile
+
+Now there should be sufficient memory to build pandas. Run bootstrap.py again to complete the build. Afterward, reboot the system and remove /swapfile to reclaim disk space.
+
 Can VOLTTRON be made to build any faster?
 -----------------------------------------
 
