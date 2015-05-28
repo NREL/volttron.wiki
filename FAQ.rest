@@ -108,8 +108,8 @@ Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline 
 
 Rename or move */usr/lib/python2.7/sitecustomize.py* while bootstrapping and then put it back afterward.
 
-How can I get pandas to build on my embedded system?
-----------------------------------------------------
+How can I build pandas on my embedded (low-memory) system?
+----------------------------------------------------------
 
 Pandas requires a lot of memory to build. If bootstrap.py is failing while building/installing pandas, it is likely due to insufficient memory on the system.
 
