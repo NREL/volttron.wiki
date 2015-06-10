@@ -21,5 +21,6 @@ VOLTTRON 2.0
 VOLTTRON 3.0
  * Modularize Data Historian
  * Modularize Device Drivers
+ * Secure and accountable communication using the VIP
  * Web Console for Monitoring and Administering VOLTTRON Deployments
 
