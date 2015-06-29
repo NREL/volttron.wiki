@@ -3,9 +3,9 @@ Page to start linking to V3 specific documentation
 When bootstrapping 3.0, please use the following after the bootstrap fails on BACpypes:
 
 
-. env/bin/activate
-pip install BACpypes
-python bootstrap.py
+    . env/bin/activate
+    pip install BACpypes
+    python bootstrap.py
 
 
 
