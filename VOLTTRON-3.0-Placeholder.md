@@ -13,5 +13,5 @@ When bootstrapping 3.0, please use the following after the bootstrap fails on BA
  * [Volttron Central Agent](volttron-central-agent)
  * [Platform Agent](platform-agent)
  * [Shell Scripts](volttron-3-scripts)
- * [VOLTTRON Central Demo]
+ * [VOLTTRON Central Demo] (VOLTTRON Central Demo)
  * [Setting up a multi platform example](example deployment)
