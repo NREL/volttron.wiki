@@ -134,4 +134,11 @@ Yes. See `Speeding Up VOLTTRON Builds`__.
 
 .. __: Speeding-Builds
 
+I'm having trouble installing? Should I be doing it as root?
+------------------------------------------------------------
+
+No. Absolutely not. Please, do not, under any circumstances, run bootstrap.py with elevated privileges. There is no need and it may break your Python install. Later versions of the bootstrap, volttron, and volttron-ctl scripts have logic to prevent running them as root.
+
+Only use root privileges for apt-get and other system-level programs that actually require it.
+
 .. vim: ft=rst spell wrap:
