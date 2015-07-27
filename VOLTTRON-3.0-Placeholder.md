@@ -8,3 +8,4 @@ Page to start linking to V3 specific documentation
  * [Shell Scripts](volttron-3-scripts)
  * [VOLTTRON Central Demo] (VOLTTRON Central Demo)
  * [Setting up a multi platform example](example deployment)
+ * [Notes on new drivers](3.0 Drivers)
