@@ -8,3 +8,9 @@ After building the platform, run the script:
 * Paste the token into Auth Token
 * Click Register Platform 1, 2, and 3
  * Go back to the first page, the platforms should now be listed
+
+### Register new Platform
+To register a new VOLTTRON Platform, click the Button at the bottom of the Platform screen. You will need to provide the address of the VOLTTRON Platform in order to add it.
+
+### Deregister Platform
+To deregister a VOLTTRON Platform, click on the ‘X’ at the far right of the platform display. 
