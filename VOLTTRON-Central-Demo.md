@@ -3,9 +3,7 @@ After building the platform, run the script:
 
 * This should start 3 platforms and launch the browser.
 * Log into the front page. Open the "Console" link on the bottom and copy the value for "authorization"
-
 ![Register New Platform](files/register-new-platform-authorization.png)
-
 * Open another tab to: http://localhost:8080/register-platforms.html
 * Paste the token into Auth Token
 * Click Register Platform 1, 2, and 3
