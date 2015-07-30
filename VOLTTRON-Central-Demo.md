@@ -17,9 +17,12 @@ To login to the Management Platform, navigate in a browser to localhost:8080, an
 To logout of the Management Platform, click the link at the top right of the screen.
 ![Logout Button](files/logout-button.png)
 
+## Platforms Screen
+This screen lists the registered VOLTTRON Platforms, and allows new platforms to be registered by clicking the button in the top right corner of the screen. This includes the Platform UID as well as the number of agents running, stopped and installed on each platform.
+![Platforms](files/platforms.png)
 
 ### Register new Platform
-To register a new VOLTTRON Platform, click the Button at the bottom of the Platform screen. You will need to provide a name and the IP address of the VOLTTRON Platform.
+To register a new VOLTTRON Platform, click the Button in the corner of the screen. You will need to provide a name and the IP address of the VOLTTRON Platform.
 ![Register Platform Information](files/register-new-platform.png)
 
 ### Deregister Platform
