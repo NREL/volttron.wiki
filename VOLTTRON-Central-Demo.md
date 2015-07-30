@@ -37,6 +37,7 @@ To Start or Stop an Agent, click on the button as shown in figure???. If the age
 
 ### Add Chart
 To add a chart, click the Add Chart button. You will need to provide the published topic the chart pulls data from. You may also select refresh interval and chart type as well as pin the chart to the dashboard.
+![Add Chart Screen](files/add-chart.png)
 
 ### Edit Chart
 To edit a chart, click the edit chart button. You will get a popup window of settings for the chart, as shown in the figure. To pin the chart to the dashboard select the checkbox. 
