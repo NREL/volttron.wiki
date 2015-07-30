@@ -19,7 +19,7 @@ To logout of the Management Platform, click the link at the top right of the scr
 
 
 ### Register new Platform
-To register a new VOLTTRON Platform, click the Button at the bottom of the Platform screen. You will need to provide the address of the VOLTTRON Platform in order to add it.
+To register a new VOLTTRON Platform, click the Button at the bottom of the Platform screen. You will need to provide a name and the IP address of the VOLTTRON Platform.
 ![Register Platform Information](files/register-new-platform.png)
 
 ### Deregister Platform
