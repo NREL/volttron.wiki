@@ -9,6 +9,15 @@ After building the platform, run the script:
 * Click Register Platform 1, 2, and 3
  * Go back to the first page, the platforms should now be listed
 
+### Login
+To login to the Management Platform, navigate in a browser to localhost:8080, and enter the username and password on the login screen.
+![Login Screen](files/login-screen.png)
+
+### Logout
+To logout of the Management Platform, click the link at the top right of the screen.
+![Logout Button](files/logout-button.png)
+
+
 ### Register new Platform
 To register a new VOLTTRON Platform, click the Button at the bottom of the Platform screen. You will need to provide the address of the VOLTTRON Platform in order to add it.
 
