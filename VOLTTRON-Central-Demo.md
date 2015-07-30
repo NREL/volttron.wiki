@@ -14,3 +14,12 @@ To register a new VOLTTRON Platform, click the Button at the bottom of the Platf
 
 ### Deregister Platform
 To deregister a VOLTTRON Platform, click on the ‘X’ at the far right of the platform display. 
+
+## Platform View
+Use the Platform View to manage a specific VOLTTRON Platform. This includes installing agents, start/stop agents, and configuring charts.
+![Platform Screen](files/platform-default.png)
+
+### Install Agent
+To install a new agent, all you need is the agent’s wheel file. Click on the button  To upload the wheel file used to install the agent.
+### Start/Stop Agents
+To Start or Stop an Agent, click on the button as shown in figure???. If the agent is running, its PID will be displayed.
