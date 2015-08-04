@@ -36,7 +36,8 @@ Use the Platform View to manage a specific VOLTTRON Platform. This includes inst
 To install a new agent, all you need is the agent’s wheel file. Click on the button  To upload the wheel file used to install the agent.
 
 ### Start/Stop Agents
-To Start or Stop an Agent, click on the button as shown in figure???. If the agent is running, its PID will be displayed.
+To Start or Stop an Agent, click on the button as shown in the figure. If the agent is running, its PID will be displayed.
+![Start Agent Button](files/start-agent.png)
 
 ### Add Chart
 To add a chart, click the Add Chart button. You will need to provide the published topic the chart pulls data from. You may also select refresh interval and chart type as well as pin the chart to the dashboard.
