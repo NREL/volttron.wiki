@@ -47,14 +47,14 @@ Overall Design
 What Problems does VIP Address?
 -------------------------------
 
-When VOLTTRON agents, controllers, or other entities need to exchange data, they could previously do it using the first generation pub/sub messaging mechanism and ad-hoc methods to set up direct connections. While the pub/sub messaging is easy to implement and use, it suffers from several limitations:
+When VOLTTRON agents, controllers, or other entities needed to exchange data, they previously used the first generation pub/sub messaging mechanism and ad-hoc methods to set up direct connections. While the pub/sub messaging is easy to implement and use, it suffers from several limitations:
 
 * It requires opening two listening sockets: one each for publishing and subscribing.
 * There is no trivial way to prevent message spoofing.
 * There is no trivial way to enable private messaging
 * It is not ideal for peer-to-peer communications.
 
-These limitations have severe security implications. For improved security in VOLTTRON, the communications protocol must provide a method for secure data exchange that is intuitive and simple to implement.
+These limitations have severe security implications. For improved security in VOLTTRON, the communications protocol must provide a method for secure data exchange that is intuitive and simple to implement and use.
 
 ZeroMQ already provides many of the building blocks to implement encrypted and authenticated communications over a shared socket. It already includes a socket type implementing the router pattern. What remains is a protocol built on ZeroMQ to provide a single connection point, secure message passing, and retain the ability for entities to come and go as they please.
 
@@ -117,12 +117,9 @@ VIP defines a message-based dialog between a *router* that transfers data betwee
 
 * The router SHALL use a ROUTER socket.
 * Peers SHALL use a DEALER or ROUTER socket.
-* The router SHALL bind to the "``inproc://platform``" endpoint.
-* Router services SHALL connect to the "``inproc://platform``" endpoint.
-* The router SHOULD bind to one or more additional endpoints.
-* Peers SHALL connect to these additional endpoints.
-* There SHALL be one router in a VOLTTRON process.
-* There MAY be any number of peers and services.
+* The router SHALL bind to one or more endpoints using inproc, tcp, or ipc address types.
+* Peers SHALL connect to these endpoints.
+* There MAY be any number of peers.
 
 
 Message Format
@@ -137,9 +134,9 @@ Messages sent to the router by peers SHALL consist of the following message fram
 * The *user id*, which SHALL be an implementation-defined value.
 * The *request id*, which SHALL contain an opaque binary blob.
 * The *subsystem*, which SHALL contain a string.
-* The *data*, which SHALL be zero or more opaque frames.
+* The *data*, which SHALL be zero or more subsystem-specific opaque frames.
 
-Messages received from a peer by the router will automatically have a *sender* frame prepended to the message by the ROUTER socket. When the router forwards the message, the sender and recipient fields are swapped so that the *recipient* is in the first frame and the *sender* is in the second frame. The *recipient* frame will be stripped by the ROUTER socket before delivery. Peers using ROUTER sockets must prepend the message with an *intermediary* frame, which SHALL contain the identity of a router socket.
+Messages received from a peer by the router will automatically have a *sender* frame prepended to the message by the ROUTER socket. When the router forwards the message, the sender and recipient fields are swapped so that the *recipient* is in the first frame and the *sender* is in the second frame. The *recipient* frame is automatically stripped by the ROUTER socket during delivery. Peers using ROUTER sockets must prepend the message with an *intermediary* frame, which SHALL contain the identity of a router socket.
 
 Messages received from the router by peers SHALL consist of the following message frames:
 
@@ -148,7 +145,7 @@ Messages received from the router by peers SHALL consist of the following messag
 * The *user id*, which MAY contain a UTF-8 encoded string.
 * The *request id*, which SHALL contain an opaque binary blob.
 * The *subsystem*, which SHALL contain a non-empty string.
-* The *data*, which SHALL be zero or more opaque frames.
+* The *data*, which SHALL be zero or more subsystem-specific opaque frames.
 
 The various fields have these meanings:
 
@@ -156,7 +153,7 @@ The various fields have these meanings:
 * recipient: the ZeroMQ DEALER or ROUTER identity of the recipient (destination) peer.
 * intermediary: the ZeroMQ ROUTER identity of the intermediary router.
 * user id: VIP authentication metadata set in the authenticator. See the discussion below for more information on this value.
-* request id: the meaning of this is defined by the sending peer. Replies SHALL echo the request id without modifying it.
+* request id: the meaning of this field is defined by the sending peer. Replies SHALL echo the request id without modifying it.
 * subsystem: this specifies the peer subsystem the data is intended for. The length of a subsystem name SHALL NOT exceed 255 characters and MUST only contain ASCII characters.
 * data: provides the data for the given subsystem. The number of frames required is defined by each subsystem.
 
@@ -164,7 +161,7 @@ The various fields have these meanings:
 User ID
 -------
 
-The value in the *user id* frame depends on the implementation and the version of ZeroMQ. If ZAP is used with libzmq 4.1.0 or newer, peers should send an empty string for the user id and the ZAP authenticator will replace it with an authentication token which receiving peers may use to authorize access. If ZAP is not used or a version of libzmq is used which lacks support for retrieving the user id metadata from messages, an authentication subsystem may be used to authenticate peers. The authentication subsystem SHALL provide peers with private tokens that must be sent with each message in the user id frame and which the router will substitute with a public token before forwarding. If the message cannot be authenticated, the user id received by peers SHALL be a zero-length string.
+The value in the *user id* frame depends on the implementation and the version of ZeroMQ. If ZAP is used with libzmq 4.1.0 or newer, peers should send an empty string for the user id and the ZAP authenticator will replace it with an authentication token which receiving peers may use to authorize access. If ZAP is not used or a version of libzmq is used which lacks support for retrieving the user id metadata, an authentication subsystem may be used to authenticate peers. The authentication subsystem SHALL provide peers with private tokens that must be sent with each message in the user id frame and which the router will substitute with a public token before forwarding. If the message cannot be authenticated, the user id received by peers SHALL be a zero-length string.
 
 
 Socket Types
@@ -181,11 +178,12 @@ Peers communicating via the router will typically use DEALER sockets and should 
 Routing Identities
 ------------------
 
-Routing identities are set on a socket using the ZMQ_IDENTITY socket option and may be set on both ROUTER and DEALER sockets. Aside from the restrictions already placed on the identity value, peers must abide by one more restriction:
+Routing identities are set on a socket using the ZMQ_IDENTITY socket option and may be set on both ROUTER and DEALER sockets. The following additional requirements are placed on the use of peer identities:
 
-* Peer identities MUST NOT start with a period ('.').
+* Peers SHALL set a valid identity rather than rely on the automatically generated identity.
+* The router MAY drop messages with automatically generated identities, which begin with the zero byte ('\0').
 
-Peer identities beginning with a period are reserved for internal platform services. A zero length identity is invalid for peers and is, therefore, unroutable. It is used instead to address the router itself.
+A zero length identity is invalid for peers and is, therefore, unroutable. It is used instead to address the router itself.
 
 * Peers SHALL use a zero length recipient to address the router.
 * Messages sent from the router SHALL have a zero length sender address.
@@ -194,11 +192,32 @@ Peer identities beginning with a period are reserved for internal platform servi
 Error Handling
 ==============
 
-The documented default behavior of ZeroMQ ROUTER sockets when entering the mute state (when the send buffer is full) is to silently discard messages without blocking. This behavior, however, is not consistently observed. Quietly discarding messages is not the desired behavior anyway because it prevents peers from taking appropriate action to the error condition. A router, therefore, SHALL set the ZMQ_SNDTIMEO socket option to 0 and forward EAGAIN errors to the sender, unless the recipient address matches the sender.
+The documented default behavior of ZeroMQ ROUTER sockets when entering the mute state (when the send buffer is full) is to silently discard messages without blocking. This behavior, however, is not consistently observed. Quietly discarding messages is not the desired behavior anyway because it prevents peers from taking appropriate action to the error condition.
 
-It is also the default behavior of a ROUTER socket to silently drop messages addressed to unknown peers. A router, therefore, SHALL set the ZMQ_ROUTER_MANDATORY socket option and forward EHOSTUNREACH errors to the sender, unless the recipient address matches the sender.
+* Routers SHALL set the ZMQ_SNDTIMEO socket option to 0.
+* Routers SHALL return EAGAIN errors to sending peers.
 
-TODO: define the error message format
+It is also the default behavior of ROUTER sockets to silently drop messages addressed to unknown peers.
+
+* Routers SHALL set the ZMQ_ROUTER_MANDATORY socket option.
+* Routers SHALL return EHOSTUNREACH errors to sending peers, unless the recipient address matches the sender.
+
+Most subsystems are optional and some way of communicating unsupported subsystems to peers is needed.
+
+* The error code 93, EPROTONOSUPPORT, SHALL be returned to peers to indicate unsupported or unimplemented subsystems.
+
+The errors above are reported via the *error* subsystem. Other errors MAY be reported via the *error* subsystem, but subsystems SHOULD provide mechanisms for reporting subsystem-specific errors whenever possible.
+
+An error message must contain the following:
+
+* The recipient frame SHALL contain the socket identity of the original sender of the message.
+* The sender frame SHALL contain the socket identity of the reporting entity, usually the router.
+* The request ID SHALL be copied from the from the message which triggered the error.
+* The subsystem frame SHALL be the 5 octets 'error'.
+* The first data frame SHALL be a string representation of the error number.
+* The second data frame SHALL contain a UTF-8 string describing the error.
+* The third data frame SHALL contain the identity of the original recipient, as it may differ from the reporter.
+* The fourth data frame SHALL contain the subsystem copied from the subsystem field of the offending message.
 
 
 Subsystems
