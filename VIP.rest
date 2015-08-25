@@ -103,7 +103,7 @@ For enhanced security, VOLTTRON recommends libzmq version 4.1 or greater, howeve
 Message Format and Version Detection
 ------------------------------------
 
-VIP uses a simple, multi-frame format for its messages. The first one (for peers) or two (for router) frames contain the delivery addresses and are follow immediately by the VIP signature ``VIP1``. The first characters of the signature are used to match the protocol and the last character digit indicates the protocol version, which will be incremented as the protocol is revised. This allows for fail-fast behavior and backward compatibility while being simple to implement in any language supported by ZeroMQ.
+VIP uses a simple, multi-frame format for its messages. The first one (for peers) or two (for router) frames contain the delivery address(es) and are follow immediately by the VIP signature ``VIP1``. The first characters of the signature are used to match the protocol and the last character digit indicates the protocol version, which will be incremented as the protocol is revised. This allows for fail-fast behavior and backward compatibility while being simple to implement in any language supported by ZeroMQ.
 
 
 Formal Specification
@@ -169,18 +169,23 @@ Socket Types
 
 Peers communicating via the router will typically use DEALER sockets and should not require additional handling. However, a DEALER peer may only connect to a single router. Peers may use ROUTER sockets to connect to multiple endpoints, but must prepend the routing ID of the destination.
 
-* When using a DEALER socket, the peer SHALL not send in intermediary address.
-* When using a DEALER socket, the peer SHALL connect to a single endpoint.
-* When using a ROUTER socket, the peer SHALL prepend the intermediary routing ID of to the message frames.
-* When using a ROUTER socket, the peer MAY connect to multiple endpoints.
+When using a DEALER socket:
+
+* A peer SHALL not send in intermediary address.
+* A peer SHALL connect to a single endpoint.
+
+When using a ROUTER socket:
+
+* A peer SHALL prepend the intermediary routing ID of to the message frames.
+* A peer MAY connect to multiple endpoints.
 
 
 Routing Identities
 ------------------
 
-Routing identities are set on a socket using the ZMQ_IDENTITY socket option and may be set on both ROUTER and DEALER sockets. The following additional requirements are placed on the use of peer identities:
+Routing identities are set on a socket using the ZMQ_IDENTITY socket option and MUST be set on both ROUTER and DEALER sockets. The following additional requirements are placed on the use of peer identities:
 
-* Peers SHALL set a valid identity rather than rely on the automatically generated identity.
+* Peers SHALL set a valid identity rather than rely on automatic identity generation.
 * The router MAY drop messages with automatically generated identities, which begin with the zero byte ('\0').
 
 A zero length identity is invalid for peers and is, therefore, unroutable. It is used instead to address the router itself.
@@ -195,12 +200,12 @@ Error Handling
 The documented default behavior of ZeroMQ ROUTER sockets when entering the mute state (when the send buffer is full) is to silently discard messages without blocking. This behavior, however, is not consistently observed. Quietly discarding messages is not the desired behavior anyway because it prevents peers from taking appropriate action to the error condition.
 
 * Routers SHALL set the ZMQ_SNDTIMEO socket option to 0.
-* Routers SHALL return EAGAIN errors to sending peers.
+* Routers SHALL forward EAGAIN errors to sending peers.
 
 It is also the default behavior of ROUTER sockets to silently drop messages addressed to unknown peers.
 
 * Routers SHALL set the ZMQ_ROUTER_MANDATORY socket option.
-* Routers SHALL return EHOSTUNREACH errors to sending peers, unless the recipient address matches the sender.
+* Routers SHALL forward EHOSTUNREACH errors to sending peers, unless the recipient address matches the sender.
 
 Most subsystems are optional and some way of communicating unsupported subsystems to peers is needed.
 
@@ -239,16 +244,17 @@ A peer hello request message must contain the following:
 * The recipient frame SHALL have a zero length value.
 * The request id MAY have an opaque binary value.
 * The subsystem SHALL be the 5 characters "hello".
-* There SHALL be no data frames.
+* The first data frame SHALL be the five octets 'hello' indicating the operation.
 
 A peer hello reply message must contain the following:
 
 * The sender frame SHALL have a zero length value.
 * The request id SHALL be copied unchanged from the associated request.
-* The subsystem SHALL be the 7 characters "welcome".
-* The first data frame SHALL be a string containing the router version number.
-* The second data frame SHALL be the router's identity blob.
-* The third data frame SHALL be the peer's identity blob.
+* The subsystem SHALL be the 7 characters "hello".
+* The first data frame SHALL be the 7 octets 'welcome'.
+* The second data frame SHALL be a string containing the router version number.
+* The third data frame SHALL be the router's identity blob.
+* The fourth data frame SHALL be the peer's identity blob.
 
 The hello subsystem can help a peer with the following tasks:
 
