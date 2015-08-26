@@ -1,5 +1,6 @@
 # Welcome to the VOLTTRON™ wiki. 
 
+## This documentation is a work in progress. If you have any questions please contact the VOLTTRON deve team.
 ***
 
 This wiki documents the latest release of VOLTTRON™ 2.0. For VOLTTRON 1.2 documentation, please see the [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
