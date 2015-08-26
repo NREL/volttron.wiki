@@ -2,9 +2,11 @@
 
 ***
 
-This wiki documents the latest release of VOLTTRON™ 2.0. For VOLTTRON 1.2 documentation, please see the [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
+This wiki documents the latest release of VOLTTRON™ 3.0. The documentation for previous versions can be found at:
+* [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
+* [VOLTTRON 2.x Wiki](https://github.com/VOLTTRON/volttron2.x/wiki)
 
-For differences between the two versions, please see [VOLTTRON 1.2 to 2.0 migration](1.2-2.0_Migration "wikilink")
+For differences between v2.x and v3.x, please see [VOLTTRON 2.x to 3.x migration](2.x to 3.x Migration)
 ***
 
 VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves.  Please explore our project and if you have any questions please email volttron@pnnl.gov. More information about VOLTTRON can be found at: http://transactionalnetwork.pnnl.gov/
@@ -28,7 +30,7 @@ The main features of the VOLTTRON platform are:
 
 ## New to VOLTTRON?
 
-**Please note**, the User Guide has been updated to reflect the changes for VOLTTRON 2.0. Additionally, see the [QuickStart](VOLTTRON-Development-Quick-Start "wikilink") page.
+**Please note**, the User Guide is in the process of being updated to reflect the changes for VOLTTRON 3.0. Additionally, see the [QuickStart](VOLTTRON-Development-Quick-Start "wikilink") page.
 
 If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](http://transactionalnetwork.pnnl.gov/documents/PNNL-23879.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
