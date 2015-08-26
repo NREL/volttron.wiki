@@ -1,0 +1,144 @@
+Frequently Asked Questions
+==========================
+
+The purpose of this page is to share issues other developers have run into either with the platform or the specifics of their deployment. It is meant to supplement the issue tracking in github.
+
+.. contents:: \ 
+   :depth: 2
+
+----------------------
+
+
+Problem installing VOLTTRON on BeagleBone Black
+-----------------------------------------------
+
+The following error message (or similar) is generated when I run the ``python2.7 bootstrap.py`` command to install VOLTTRON on a BeagleBone Black
+
+.. code::
+
+   Searching for BACpypes>=0.10,<0.11
+   Reading https://pypi.python.org/simple/BACpypes/
+   Download error on https://pypi.python.org/simple/BACpypes/: [Errno 1] _ssl.c:504:
+   error:14090086:SSL routines:SSL3_GET_SERVER_CERTIFICATE:certificate verify failed -- Some
+   packages may not be found!
+   Couldn't find index page for 'BACpypes' (maybe misspelled?)
+
+Note: This error will be generated for every package that tries to be installed from ``pypi.python.org/simple``. BACpypes was just the first one it encountered. The full error message is attached if that is more helpful.
+
+**Solution**
+
+It is very possible that the SSL certificate is failing because the hardware clock on your BeagleBone is not set to the current time. You may check this by typing ``date`` in a terminal. If the correct time and date do not appear, there are two methods to update it to the current time. The first (easiest) requires you to perform a command every time the BeagleBone Black is powered on. The second (more difficult) is a one-time fix. 
+
+(1)  Enter the command below in a terminal as a root user. (Note: This requires a network connection and might not work on networks with restrictive policies.)
+
+.. code:: 
+
+   root@beaglebone:~# ntpdate -b -s -u pool.ntp.org
+
+If you are still having trouble, consult Derek Molloy's instructions_.
+
+or
+
+(2)  Follow Derek Molloy's instructions_ to make the BeagleBone Black update its clock automatically when it is powered on.  
+
+.. _instructions: http://derekmolloy.ie/automatically-setting-the-beaglebone-black-time-using-ntp/
+
+
+Bad magic number in site.pyo when building in Angstrom Linux
+------------------------------------------------------------
+
+The problem is twofold: Angstrom only includes optimized .pyo bytecode files and not standard .pyc files in its Python package and virtualenv doesn't properly detect this issue. The former can be fixed following the solution below. A patch has been submitted to the virtualenv team which, once released, will prevent the issue in the first place.
+
+**Solution 1**
+
+Use the version of virtualenv included with the distribution to initialize the environment and then run bootstrap:
+
+.. code::
+
+   volttron@beaglebone:~/volttron$ virtualenv-2.7 env
+   New python executable in env/bin/python2
+   Also creating executable in env/bin/python
+   Installing setuptools, pip...done.
+   volttron@beaglebone:~/volttron$ env/bin/python bootstrap.py
+   ...
+
+Solution 1 will likely not work. :-(
+
+**Solution 2**
+
+Run the following commands as root (or use sudo) in a terminal to generate a site.pyc file and remove the .pyo file:
+
+.. code:: 
+
+   root@beaglebone:~# python -N -m py_compile /usr/lib/python2.7/site.py
+   root@beaglebone:~# rm /usr/lib/python2.7/site.pyo
+
+Then remove the env directory in the volttron project and run bootstrap.py.
+
+Bootstraping fails with a virtualenv executable test failure. What do I do?
+---------------------------------------------------------------------------
+
+On Angstrom Linux, and any distribution based on OpenEmbedded, a sitecustomize.py script is included in the Python 2.7 distribution which imports readline regardless of python being run interactively. This causes escape characters to be written to stdout and interferes with virtualenv's executable check.
+
+An error like this will be seen in the bootstrap.py output if this issue affects your distribution:
+
+.. code::
+
+   New python executable in env/bin/python
+   ERROR: The executable env/bin/python is not functioning
+   ERROR: It thinks sys.prefix is u'/home/user/volttron/\x1b[?1034h/home/user/volttron/testenv' (should be u'/home/user/volttron/testenv')
+   ERROR: virtualenv is not compatible with this system or executable
+
+You can verify the issue affects you by running the following command and verify the escape characters print:
+
+.. code::
+
+   volttron@beaglebone:~$ python -c 'pass' | python -c 'print repr(__import__("sys").stdin.read())'
+   '\x1b[?1034h'
+
+If the command prints the empty string '', then the solutions below will likely not help.
+
+**Solution 1**
+
+Modify */usr/lib/python2.7/sitecustomize.py* so that it doesn't import readline during sitecustomize execution, which executes too early in the Python initialization process to determine if Python is running interactively. Try this_ script as a replacement for sitecustomize.py
+
+.. _this: sitecustomize.py
+
+**Solution 2**
+
+Rename or move */usr/lib/python2.7/sitecustomize.py* while bootstrapping and then put it back afterward.
+
+How can I build pandas on my embedded (low-memory) system?
+----------------------------------------------------------
+
+Pandas requires a lot of memory to build. If bootstrap.py is failing while building/installing pandas, it is likely due to insufficient memory on the system.
+
+**Solution**
+
+If there is sufficient disk space, create and enable a swap partition or file. Do not make the swap file permanent if using flash storage as it will decrease the life of the flash device. Here are the steps to follow:
+
+.. code::
+
+   root@beaglebone:~# fallocate -l 500M /swapfile
+   root@beaglebone:~# chmod 600 /swapfile
+   root@beaglebone:~# mkswap /swapfile
+   ...
+   root@beaglebone:~# swapon /swapfile
+
+Now there should be sufficient memory to build pandas. Run bootstrap.py again to complete the build. Afterward, reboot the system and remove /swapfile to reclaim disk space.
+
+Can VOLTTRON be made to build any faster?
+-----------------------------------------
+
+Yes. See `Speeding Up VOLTTRON Builds`__.
+
+.. __: Speeding-Builds
+
+I'm having trouble installing? Should I be doing it as root?
+------------------------------------------------------------
+
+No. Absolutely not. Please, do not, under any circumstances, run bootstrap.py with elevated privileges. There is no need and it may break your Python install. Later versions of the bootstrap, volttron, and volttron-ctl scripts have logic to prevent running them as root.
+
+Only use root privileges for apt-get and other system-level programs that actually require it.
+
+.. vim: ft=rst spell wrap:
