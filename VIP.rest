@@ -512,7 +512,9 @@ The message would make its way back through the router in a similar fashion to t
 Reference Implementation
 ========================
 
-TODO: Implement and reference example implementation
+Reference VIP router: https://github.com/VOLTTRON/volttron/blob/master/volttron/platform/vip/router.py
+
+Reference VIP peer: https://github.com/VOLTTRON/volttron/blob/master/volttron/platform/vip/socket.py
 
 
 .. vim: set fenc=utf-8 ft=rst wrap spell:
