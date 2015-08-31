@@ -277,16 +277,18 @@ A peer ping request message must contain the following:
 * The recipient frame SHALL contain the identity of the endpoint to query.
 * The request id MAY have an opaque binary value.
 * The subsystem SHALL be the 4 characters "ping".
-* There MAY be zero or more data frames containing opaque binary blobs.
+* The first data frame SHALL be the 4 octets 'ping'.
+* There MAY be zero or more additional data frames containing opaque binary blobs.
 
 A ping response message must contain the following:
 
 * The sender frame SHALL contain the identity of the queried endpoint.
 * The request id SHALL be copied unchanged from the associated request.
-* The subsystem SHALL be the 4 characters "pong".
-* All data frames from the request SHALL be returned unchanged.
+* The subsystem SHALL be the 4 characters "ping".
+* The first data frame SHALL be the 4 octets 'pong'.
+* The remaining data frames SHALL be copied from the ping request unchanged, starting with the second data frame.
 
-The ping reply is a pong because all endpoints must support the ping subsystem and the pong allows endpoints to differentiate requests from replies while keeping the protocol simple. Any data can be included in the ping and should be returned unchanged in the pong, but limited trust should be placed in that data as it is possible a peer might modify it against the direction of this specification.
+Any data can be included in the ping and should be returned unchanged in the pong, but limited trust should be placed in that data as it is possible a peer might modify it against the direction of this specification.
 
 
 Discovery
@@ -319,6 +321,8 @@ This shows a hello request sent by a peer, with identity "alice", to a connected
     +------++
     | hello |           Subsystem, "hello" in this case
     +-------+
+    | hello |           Operation, "hello" in this case
+    +-------+
 
 This example assumes a DEALER socket. If a peer uses a ROUTER socket, it SHALL prepend an additional frame containing the router identity, similar to the following example.
 
@@ -339,6 +343,8 @@ This shows the example request received by the router:
     +------++
     | hello |           Subsystem, "hello" in this case
     +-------+
+    | hello |           Operation, "hello" in this case
+    +-------+
 
 This shows an example reply sent by the router:
 
@@ -356,7 +362,9 @@ This shows an example reply sent by the router:
     | 0001 |            Request ID, for example "0001"
     +------++
     | hello |           Subsystem, "hello" in this case
-    +-----+-+
+    +-------+-+
+    | welcome |         Operation, "welcome" in this case
+    +-----+---+
     | 1.0 |             Version of the router
     +-----+--+
     | router |          Router ID, "router" in this case
@@ -376,8 +384,10 @@ This shows an example reply received by the peer:
     | |                 Empty authentication metadata in user ID frame
     +-+----+
     | 0001 |            Request ID, for example "0001"
-    +------+--+
-    | welcome |         Subsystem, "welcome" in this case
+    +------++
+    | hello |           Subsystem, "hello" in this case
+    +-------+-+
+    | welcome |         Operation, "welcome" in this case
     +-----+---+
     | 1.0 |             Version of the router
     +-----+--+
@@ -404,6 +414,8 @@ This shows a ping request sent by the peer "alice" to the peer "bob" through the
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
+    +------+
+    | ping |            Operation, "ping" in this case
     +------+-----+
     | 1422573492 |      Data, a single frame in this case (Unix timestamp)
     +------------+
@@ -424,6 +436,8 @@ This shows the example request received by the router:
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
+    +------+
+    | ping |            Operation, "ping" in this case
     +------+-----+
     | 1422573492 |      Data, a single frame in this case (Unix timestamp)
     +------------+
@@ -444,6 +458,8 @@ This shows the example request forwarded by the router:
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
+    +------+
+    | ping |            Operation, "ping" in this case
     +------+-----+
     | 1422573492 |      Data, a single frame in this case (Unix timestamp)
     +------------+
@@ -462,6 +478,8 @@ This shows the example request received by "bob":
     | 0002 |            Request ID, for example "0002"
     +------+
     | ping |            Subsystem, "ping" in this case
+    +------+
+    | ping |            Operation, "ping" in this case
     +------+-----+
     | 1422573492 |      Data, a single frame in this case (Unix timestamp)
     +------------+
@@ -481,12 +499,14 @@ This shows an example reply from "bob" to "alice"
     +-+----+
     | 0002 |            Request ID, for example "0002"
     +------+
-    | pong |            Subsystem, "pong" in this case
+    | ping |            Subsystem, "ping" in this case
+    +------+
+    | pong |            Operation, "pong" in this case
     +------+-----+
     | 1422573492 |      Data, a single frame in this case (Unix timestamp)
     +------------+
 
-The message would make its way back through the router in a similar fashion to the request. The only difference is that it is destined for "alice" with a subsystem of "pong".
+The message would make its way back through the router in a similar fashion to the request.
 
 
 Reference Implementation
