@@ -31,6 +31,9 @@
 ## Core Services
 * historian
   - How many records can be processed per second?
+* drivers
+  - How many BACnet devices can we support?
+  - ModBUS?
 
 ## Tweaking tests
 * Configure message size
