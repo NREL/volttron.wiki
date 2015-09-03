@@ -9,15 +9,13 @@ There are two valid arguments for the "driver_config" section of the general dri
 * '''device_address''' - Address of the device. If the target device is behind an IP to MS/TP router then [[RouterAddressing|Remote Station addressing]] will probably be needed for the driver to find the device.
 * '''proxy_address''' - (Optional) VIP address of the BACnet proxy. Defaults to "platform.bacnet_proxy". See [[BACnet-Proxy-Agent|BACnet Proxy Agent]] for details.
 
+If the device address is unknown then the [[BacnetScan|bacnet_scan]] utility can be used to discover devices on a network.
+
 == Registry Configuration ==
 
 The device type specific configuration of the BACnet driver takes place in a CSV file specified in the driver configuration file. An example file can be found in the voltron repository at volttron/drivers/bacnet_example_config.csv 
 
 Most of the configuration file can be generated with the grab_bacnet_config.py utility. See [[AutoBacnetConfigGeneration]].
-
-
-
-If the device address is unknown then the [[BacnetScan|bacnet_scan]] utility can be used to discover devices on a network.
 
 Currently the driver provides no method to access array type properties even if the members of the array are of a supported type.
 
