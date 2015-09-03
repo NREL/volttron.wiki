@@ -43,6 +43,9 @@ Drivers
 * [BACnet Driver](BACnet-Driver)
 * [Modbus Drivers](Modbus-Driver)
 
+Historian Agents
+* [Historian Agent Overview](Historian-Agent)
+
 Information Exchange Standards
  * [[Data-Model-Standards]]
 
