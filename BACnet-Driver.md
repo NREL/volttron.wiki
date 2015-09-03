@@ -1,10 +1,10 @@
-== Requirements ==
+## Requirements ##
 Communicating with BACnet devices requires that the [BACnet Proxy Agent](BACnet-Proxy-Agent) is configured and running. All device communication happens through this agent. On some BACnet networks starting the Master Driver Agent before the BACnet Proxy may cause device communication to fail. 
 
-== Configuring BACnet driver ==
+## Configuring BACnet driver ##
 The configuration is broken into two parts. The general driver configuration and the registry config. The general driver config can be found [here](Master-Driver-Agent#configuration). 
 
-The device type specific configuration of the BACnet driver takes place in a CSV file specified in the driver configuration file. (See the register_config argument of the volttron.drivers.bacnet.BACnet in the sMAP config example [[ControllerAccess|here]].) An example file can be found in the voltron repository at volttron/drivers/bacnet_example_config.csv 
+The device type specific configuration of the BACnet driver takes place in a CSV file specified in the driver configuration file. An example file can be found in the voltron repository at volttron/drivers/bacnet_example_config.csv 
 
 Most of the configuration file can be generated with the grab_bacnet_config.py utility. See [[AutoBacnetConfigGeneration]].
 
@@ -18,13 +18,13 @@ The CSV file should be comma delimited. An Excel spreadsheet converted to CSV sh
 
 The CSV file requires a header line with the following columns labeled in any order (without quotes):
 
-== PNNL Point Name ==
+### Volttron Point Name ##
 The name to used access the point. References to this point will use this name.
 
-== Units ==
+### Units ##
 Used for meta data when creating point information on the sMAP historian.
 
-== BACnet Object Type ==
+### BACnet Object Type ##
 A string representing what kind of BACnet standard object the point belongs to. Examples include:
 *analogInput
 *analogOutput
@@ -34,21 +34,21 @@ A string representing what kind of BACnet standard object the point belongs to. 
 *binaryValue
 *multiStateValue
 
-== Property ==
+### Property ###
 A string representing the name of the property belonging to the object. Usually this will be "presentValue".
 
-== Writable ==
+### Writable ###
 Either TRUE or FALSE. Determines if the point can be written to. If TRUE an actuation point will be created in addition to the normal point representing periodically scraped data. Only points labeled TRUE can be accessed through the [[ActuatorAgent]]. Incorrectly labeled points will cause an error to be returned if the user attempts to write to the point. 
 
 Currently there the BACnet Driver will write at priority 16 (the lowest possible) when write requests are made.
 
-== Index ==
+### Index ###
 Object ID of the BACnet object.
 
-== Notes ==
+### Notes ###
 Additional notes for the point.
 
-== Example ==
+### Example ###
 Additional columns may be added at the user discretion as long as they are labeled differently. 
 
 The following is a simple example:
