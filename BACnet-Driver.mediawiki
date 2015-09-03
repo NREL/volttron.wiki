@@ -1,5 +1,5 @@
 == Requirements ==
-Communicating with BACnet devices requires that the [BACnet Proxy Agent](BACnet-Proxy-Agent) is configured and running. All device communication happens through this agent. On some BACnet networks starting the Master Driver Agent before the BACnet Proxy may cause device communication to fail. 
+Communicating with BACnet devices requires that the [[BACnet-Proxy-Agent|BACnet Proxy Agent]] is configured and running. All device communication happens through this agent. On some BACnet networks starting the Master Driver Agent before the BACnet Proxy may cause device communication to fail. 
 
 == Configuring BACnet driver ==
 The configuration is broken into two parts. The general driver configuration and the registry config. The general driver config can be found [here](Master-Driver-Agent#configuration). 
