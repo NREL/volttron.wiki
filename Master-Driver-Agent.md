@@ -11,6 +11,7 @@ The configuration consists a list of device configuration files to load at start
                "/home/kyle/configs/test_bacnet1.config",  
                "/home/kyle/configs/test_bacnet2.config",
                "/home/kyle/configs/test_modbus1.config"
+        ]
     }
 
 Each device configuration has the following form:
