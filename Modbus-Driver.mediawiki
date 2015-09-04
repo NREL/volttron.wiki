@@ -28,13 +28,13 @@ A string representing how to interpret the data register and how to read it it f
 ***"<H" - A little endian 16-bit unsigned integer.
 ***">l" - A big endian 32-bit integer.
 
-=== "Writable" ===
+=== Writable ===
 Either TRUE or FALSE. Determines if the point can be written to. If TRUE an actuation point will be created in addition to the normal point representing periodically scraped data. Only points labeled TRUE can be written to through the ActuatorAgent.
 
-=== "Point Address" ===
+=== Point Address ===
 Modbus address of the point. Cannot include any offset value, it must be the exact value of the address.
 
-=== "Notes" ===
+=== Notes ===
 Additional notes for the point.
 
 === Example ===
