@@ -11,7 +11,7 @@ For example to access the device at address 12 for a router configured for netwo
 
     1002:12
 
-"network" must be number from 0 to 65534 and <address> must be a number from 0 to 255.
+"network" must be number from 0 to 65534 and "address" must be a number from 0 to 255.
 
 This type of address can be used anywhere an address is required either in configuration of the Volttron BACnet driver or scraping the configuration.
 
