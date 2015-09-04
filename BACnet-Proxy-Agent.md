@@ -31,7 +31,7 @@ Valid options are 50, 128, 206, 480, 1024, and 1476. Defaults to 1024.(Optional)
 
 Possible setting are segmentedBoth (default), segmentedTransmit, segmentedReceive, or noSegmentation (Optional)
 
-### Device addressing ###
+## Device addressing ##
 In some cases it will be needed to specify the subnet mask of the virtual device or a different port number to listen on. The full format of the address is ADDRESS/SUBNET_MASK:PORT. For instance if you need to specify a subnet mask of 255.255.255.0 and the IP address bound to the network port is 192.168.1.2 you would use the address
 
     192.168.1.2/24
@@ -43,3 +43,53 @@ If your BACnet network is on a different port (47809) besides the default (47808
 If you need to do both
 
    192.168.1.2/24:47809
+
+## Communicating with multiple BACnet networks ##
+If two BACnet devices are connected to different ports they are considered to be on different BACnet networks. In order to communicate with both devices you will need to run one BACnet Proxy Agent per network.
+Each proxy will need to be bound to different ports appropriate to each BACnet network and will need a different VIP identity specified. When configuring drivers you will need to specify which proxy to use by specifying the VIP identity.
+
+For example a proxy connected to the default BACnet network
+
+    {
+        "vip_identity": "platform.bacnet_proxy_1",
+        "device_address": "192.168.1.2/24"
+    }
+
+and another on port 47809
+
+    {
+        "vip_identity": "platform.bacnet_proxy_2",
+        "device_address": "192.168.1.2/24:47809"
+    }
+
+a device one the first network
+
+    {
+        "driver_config": {"device_address": "1002:12",
+                          "proxy_address": "platform.bacnet_proxy_1" },
+        "campus": "campus",
+        "building": "building",
+        "unit": "bacnet1",
+        "driver_type": "bacnet",
+        "registry_config":"/home/kyle/configs/bacnet.csv",
+        "interval": 60,
+        "timezone": "UTC",
+        "heart_beat_point": "Heartbeat"
+    }
+
+and a device on the second network
+
+    {
+        "driver_config": {"device_address": "12000:5",
+                          "proxy_address": "platform.bacnet_proxy_2" },
+        "campus": "campus",
+        "building": "building",
+        "unit": "bacnet2",
+        "driver_type": "bacnet",
+        "registry_config":"/home/kyle/configs/bacnet.csv",
+        "interval": 60,
+        "timezone": "UTC",
+        "heart_beat_point": "Heartbeat"
+    }
+
+Notice that both configs use the same registry configuration (/home/kyle/configs/bacnet.csv). This is perfectly fine as long as the registry configuration is appropriate for both devices.
