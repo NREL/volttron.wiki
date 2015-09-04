@@ -5,13 +5,13 @@ The underlying library that Volttron uses for Bacnet supports IP to MS/TP router
 
     <network>:<address>
 
-where <network> is the configured network ID of the router and <address> is the address of the device behind the router.
+where "network" is the configured network ID of the router and "address" is the address of the device behind the router.
 
 For example to access the device at address 12 for a router configured for network 1002 can be accessed with this address:
 
     1002:12
 
-<network> must be number from 0 to 65534 and <address> must be a number from 0 to 255.
+"network" must be number from 0 to 65534 and <address> must be a number from 0 to 255.
 
 This type of address can be used anywhere an address is required either in configuration of the Volttron BACnet driver or scraping the configuration.
 
