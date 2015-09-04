@@ -1,5 +1,5 @@
 == Configuring Modbus Driver ==
-The configuration is broken into two parts. The general driver configuration and the registry config. Information about the general driver config can be found [[Master-Driver-Agent#configuration|here]]. 
+The configuration is broken into two parts. The general driver configuration and the registry config. Information about the general driver config can be found [[Master-Driver-Agent|here]]. 
 
 === driver_config ===
 There is one valid argument for the "driver_config" section of the general driver configuration.
