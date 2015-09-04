@@ -8,9 +8,9 @@ The agent configuration sets up the virtual BACnet device.
         "vip_identity": "platform.bacnet_proxy",
         "device_address": "10.0.2.15",
         "max_apdu_length": 1024,
-	"object_id": 599,
-	"object_name": "Volttron BACnet driver",
-	"vendor_id": 15,
+        "object_id": 599,
+        "object_name": "Volttron BACnet driver",
+        "vendor_id": 15,
         "segmentation_supported": "segmentedBoth"
     }
 
@@ -21,11 +21,25 @@ The agent configuration sets up the virtual BACnet device.
 
 These settings determine the capabilities of the virtual BACnet device. BACnet communication happens at the lowest common denominator between two devices. For instance if the BACnet proxy supports segmentation and the target device does not communication will happen without segmentation support and will be subject to those limitations. Consequently there is little reason to change the default settings outside of the max_apdu_length (the default is not the largest possible value).
 - **max_apdu_length** - (From bacpypes documentation) BACnet works on lots of different types of networks, from high speed Ethernet to “slower” and “cheaper” ARCNET or MS/TP (a serial bus protocol used for a field bus defined by BACnet). For devices to exchange messages they have to know the maximum size message the device can handle. (End BACpypes docs) 
+
 This setting determines the largest APDU accepted by the smap BACnet virtual device.
 Valid options are 50, 128, 206, 480, 1024, and 1476. Defaults to 1024.(Optional)
 - **object_id** - ID of the Device object of the virtual bacnet device. Defaults to 599. (Optional)
 - **object_name** - Name of the object. Defaults to "Volttron BACnet driver". (Optional)
 - **vendor_id** - Vendor ID of the virtual bacnet device. Defaults to 15. (Optional)
 - **segmentation_supported** -  (From bacpypes documentation) A vast majority of BACnet communications traffic fits in one message, but there can be   times when larger messages are convinient and more efficient. Segmentation allows larger messages to be broken up into segemnts and spliced back together. It is not unusual for “low power” field equipment to not support segmentation. (End BACpypes docs)
+
 Possible setting are segmentedBoth (default), segmentedTransmit, segmentedReceive, or noSegmentation (Optional)
 
+### Device addressing ###
+In some cases it will be needed to specify the subnet mask of the virtual device or a different port number to listen on. The full format of the address is ADDRESS/SUBNET_MASK:PORT. For instance if you need to specify a subnet mask of 255.255.255.0 and the IP address bound to the network port is 192.168.1.2 you would use the address
+
+    192.168.1.2/24
+
+If your BACnet network is on a different port (47809) besides the default (47808) you would use the address
+
+    192.168.1.2:47809
+
+If you need to do both
+
+   192.168.1.2/24:47809
