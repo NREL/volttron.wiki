@@ -40,6 +40,9 @@
 * Perform with/without encryption
 * Perform with/without authentication
 
+## Hardware profiling
+* Perform tests on hardware of varying resources: Raspberry Pi, NUC, Desktop, etc.
+
 ## Scenarios
 * One platform controlling large numbers of devices
 * One platform managing large numbers of platforms
