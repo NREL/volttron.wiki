@@ -39,3 +39,8 @@
 * Configure message size
 * Perform with/without encryption
 * Perform with/without authentication
+
+## Scenarios
+* One platform controlling large numbers of devices
+* One platform managing large numbers of platforms
+* Peer communication (Hardware demo type setup)
