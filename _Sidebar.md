@@ -18,6 +18,7 @@
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance)
 * [Developing New Historian Agents] (Develop-Historian-Agent)
+* [Developing With Eclipse] (Eclipse)
 
 Platform Administration
 
