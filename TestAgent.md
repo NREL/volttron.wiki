@@ -2,20 +2,19 @@ Full code of agent detailed in AgentDevelopment:
 
     import sys
     
-    from volttron.platform.agent import BaseAgent, PublishMixin
-    from volttron.platform.agent import utils, matching
-    from volttron.platform.messaging import headers as headers_mod
+    from volttron.platform.vip.agent import Agent, PubSub
+    from volttron.platform.agent import util
     
-    class TestAgent(PublishMixin, BaseAgent):
+    class TestAgent(Agent):
     
-        @matching.match_start('heartbeat/listeneragent')
-        def on_heartbeat_topic(self, topic, headers, message, match):
+        @PubSub.subscribe('pubsub', 'heartbeat/listeneragent')
+        def on_heartbeat_topic(self, peer, sender, bus, topic, headers, message):
                print "TestAgent got\nTopic: {topic}, {headers}, Message:   {message}".format(topic=topic,
                                          headers=headers, message=message)
     
     def main(argv=sys.argv):
         '''Main method called by the eggsecutable.'''
-        utils.default_main(TestAgent,
+        utils.vip_main(TestAgent,
                        description='Test Agent',
                        argv=argv)
 
