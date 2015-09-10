@@ -8,32 +8,32 @@
 
 [VOLTTRON Versions and Features](VOLTTRON_Versions)
 
-[VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (https://github.com/VOLTTRON/volttron/wiki/Transitioning-from-VOLTTRON-1.x-to-2.x)
+[VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (Transitioning-from-VOLTTRON-1.x-to-2.x)
 
-[ Transactional Network Platform Overview](https://github.com/VOLTTRON/volttron/wiki/TransactionalNetworkOverview)
+[ Transactional Network Platform Overview](TransactionalNetworkOverview)
 
-[ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/VOLTTRON-Development-Quick-Start)
-* [Building VOLTTRON] (https://github.com/VOLTTRON/volttron/wiki/BuildingTheProject)
-* [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents)
+[ Getting started with VOLTTRON Development](VOLTTRON-Development-Quick-Start)
+* [Building VOLTTRON] (BuildingTheProject)
+* [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
-* [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance)
+* [sMAP Test Server] (sMAP-Test-Instance)
 * [Developing New Historian Agents] (Develop-Historian-Agent)
 * [Developing With Eclipse] (Eclipse)
 
 Platform Administration
 
-* [Platform Commands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands)
-* [Platform Configuration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration)
-* [Platform Hardening Security Recommendations] (https://github.com/VOLTTRON/volttron/wiki/Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
+* [Platform Commands](PlatformCommands)
+* [Platform Configuration](PlatformConfiguration)
+* [Platform Hardening Security Recommendations] (Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
 
 
-[Platform Services](https://github.com/VOLTTRON/volttron/wiki/PlatformServiceAgents)
+[Platform Services](PlatformServiceAgents)
 
-* [Established Topics](https://github.com/VOLTTRON/volttron/wiki/topics)
-* [Working with the Actuator Agent](https://github.com/VOLTTRON/volttron/wiki/ActuatorAgent)
-* [Working with the RTU Controller](https://github.com/VOLTTRON/volttron/wiki/ControllerAccess)
-* [Logging](https://github.com/VOLTTRON/volttron/wiki/Logging)
-* [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging)
+* [Established Topics](topics)
+* [Working with the Actuator Agent](ActuatorAgent)
+* [Working with the RTU Controller](ControllerAccess)
+* [Logging](Logging)
+* [Multi-Node Communication] (MultiBuildingMessaging)
 
 [Volttron Restricted](Volttron-Restricted)
 * [Resource Monitor](Resource-Monitor)
