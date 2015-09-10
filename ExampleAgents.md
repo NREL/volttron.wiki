@@ -7,7 +7,7 @@ Some example agents are included with the platform to help explore its features.
 * [[SchedulerExampleAgent]]
 * [[WeatherAgent]]
 
-More complex agents contributed by other researchers can also be found in the Agents directory. It is recommended that developers new to VOLTTRON understand the example agents first before diving into the other agents.
+More complex agents contributed by other researchers can also be found in the examples directory. It is recommended that developers new to VOLTTRON understand the example agents first before diving into the other agents.
 
 ## Example Agent Conventions
 
