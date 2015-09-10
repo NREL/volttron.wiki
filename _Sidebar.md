@@ -17,6 +17,7 @@
 * [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents)
 * [Agent Development](https://github.com/VOLTTRON/volttron/wiki/AgentDevelopment)
 * [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance)
+* [Developing New Historian Agents] (Develop-Historian-Agent)
 
 Platform Administration
 
