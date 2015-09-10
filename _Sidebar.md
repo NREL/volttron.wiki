@@ -15,7 +15,7 @@
 [ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/VOLTTRON-Development-Quick-Start)
 * [Building VOLTTRON] (https://github.com/VOLTTRON/volttron/wiki/BuildingTheProject)
 * [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents)
-* [Agent Development](https://github.com/VOLTTRON/volttron/wiki/AgentDevelopment)
+* [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance)
 * [Developing New Historian Agents] (Develop-Historian-Agent)
 
