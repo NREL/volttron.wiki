@@ -25,3 +25,8 @@ Test devices will be run on remote hosts from the Volttron test deployment.
 - The script may shutdown the master driver.
 - The script may shutdown any related agents.
 
+###Performance Metrics Agent
+This agent will track the publishes by the different drivers and generate data in some form to indicate:
+- Total time for all devices to be scraped
+- Any devices that were not successfully scraped.
+- Performance of the message bus.
