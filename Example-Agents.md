@@ -15,9 +15,10 @@ Some of the example agent classes are defined inside a method, for instance:
 
     def ScheduleExampleAgent(config_path, **kwargs):
         config = utils.load_config(config_path)
-        agent_id = config['agentid']
+        campus= config['campus']
 
  
 This allows configuration information to be extracted from an agent config file for use in topics.
-            @matching.match_headers({headers_mod.REQUESTER_ID: agent_id})
-            def actuate(self, topic, headers, message, match):
+           
+            @Pubsub.subscribe('pubsub', DEVICES_VALUE(campus=campus))
+            def actuate(self, peer, sender, bus,  topic, headers, message):
