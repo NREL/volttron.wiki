@@ -6,7 +6,7 @@ On the machine running the VOLTTRON Central agent
 Modify a copy of volttron/scripts/management-service-demo/volttron-central-config
 Change the ip address to the ip of the machine hosting VOLTTRON Central
     "server" : {
-        "host": "<ip>",
+        "host": "\<ip\>",
         "port": 8080
      },
 
@@ -28,7 +28,7 @@ Create a config file to set VIP socket to an externally visible port
 
 create the file: ~/.volttron/config
 with the content:
-vip-address=tcp://<ip>:8081
+vip-address=tcp://\<ip\>:8081
 
 Create a configuration for the platform agent
 filename: platform-config 
@@ -36,13 +36,13 @@ filename: platform-config
 {
     "agentid": "Your Agent Name",
     "agent_type": "platform node",
-    "volttron_central_vip_address": "tcp://<vc-ip>:8081"
+    "volttron_central_vip_address": "tcp://\<vc-ip\>:8081"
 }
 
 Package, install, and start the platform agent agent.
 
 
-Once all this is done, go to http://<url of volttron central>:8080/
+Once all this is done, go to http://\<url of volttron central\>:8080/
 
 Log in using the password you created for admin above.
 
@@ -50,7 +50,7 @@ Open the console tab to see the authorization string:
  "authorization": "ed97f9e5-6f6e-49f4-92ca-d532eb66ab83"
 
 In another browser go to:
-http://<url of volttron central>:8080/register-platforms.html
+http://\<url of volttron central\>:8080/register-platforms.html
 
 Put the auth string into "Auth Token"
 
