@@ -1,7 +1,7 @@
 ## Introduction
-Historian Agents are the way by which device, actuator, datalogger, and analysis are captured and stored in some sort of data store. Historian Agents for sMap and general support for SQL based database stores (TODO: link to SQL historian and sMap pages) already exist.
+Historian Agents are the way by which device, actuator, datalogger, and analysis are captured and stored in some sort of data store. Historian Agents for [sMAP](sMAP-Historian) and general support for [SQL based database](SQL-Historian) (sqlite and MySql) stores already exist.
 
-Volttron provides a convenient base class for developing new historian agents. The base class automatically subscribes to all pertinent topics, cache published data to disk until it is successfully recorded to a historian, create the public facing interface for querying results, and spells out a simple interface for concrete implementation to meet to make a working Historian Agent.
+VOLTTRON provides a convenient base class for developing new historian agents. The base class automatically subscribes to all pertinent topics, cache published data to disk until it is successfully recorded to a historian, create the public facing interface for querying results, and spells out a simple interface for concrete implementation to meet to make a working Historian Agent.
 
 The base class also breaks data to publish into reasonably sized chunks before handing it off to the concrete implementation for publication. The size of the chunk is configurable.
 
@@ -36,7 +36,7 @@ This method is called by the BaseHistorian class when it has received data from 
 
 For each item in the list the concrete implementation should attempt to publish (or discard if non-publishable) every item in the list. Publication should be batched if possible. For every successfully published record and every record that is to be discarded because it is non-publishable the agent must call report_handled on those records. Records that should be published but were not for whatever reason require no action. Future calls to publish_to_historian will include these unpublished records. publish_to_historian is always called with the oldest unhandled records. This allows the historian to no lose data due to lost connections or other problems.
 
-As a convenience report_all_handled can be called if everything was successfully handled.
+As a convenience report_all_handled can be called if all of the items in published_list were successfully handled.
 
 ### query_topic_list(self)
 Must return a list of all unique topics published. 
