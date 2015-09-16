@@ -18,6 +18,7 @@
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (sMAP-Test-Instance)
 * [Developing New Historian Agents] (Develop-Historian-Agent)
+* [Developing New Driver Agents] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse)
 
 Platform Administration
