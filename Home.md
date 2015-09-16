@@ -6,7 +6,7 @@ This wiki documents the latest release of VOLTTRON™ 3.0. The documentation for
 * [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
 * [VOLTTRON 2.x Wiki](https://github.com/VOLTTRON/volttron2.x/wiki)
 
-For differences between v2.x and v3.x, please see [VOLTTRON 2.x to 3.x migration](2.x to 3.x Migration)
+For differences between v2.x and v3.x, please see [VOLTTRON 2.x to 3.x migration](2.x-to 3.x-Migration)
 ***
 
 VOLTTRON is an open source agent development and deployment platform designed to enable researchers to interact with devices and appliances without having to write drivers themselves.  Please explore our project and if you have any questions please email volttron@pnnl.gov. More information about VOLTTRON can be found at: http://transactionalnetwork.pnnl.gov/
