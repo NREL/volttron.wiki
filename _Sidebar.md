@@ -46,13 +46,6 @@
 * [Developing New Driver Agent] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse)
 
-Platform Administration
-
-* [Platform Commands](PlatformCommands)
-* [Platform Configuration](PlatformConfiguration)
-* [Platform Hardening Security Recommendations] (Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
-
-
 [Platform Services](PlatformServiceAgents)
 
 * [Established Topics](topics)
