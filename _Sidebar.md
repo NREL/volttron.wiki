@@ -1,8 +1,8 @@
 [Wiki Home](Home)
 
-Core Services
+VOLTTRON Core Services
 * Historians
-* Drivers
+* [Drivers](VOLTTRON Drivers)
 * Instance Management
 
 Applications
@@ -10,6 +10,12 @@ Applications
 
 Examples
 * ...
+
+Shortcut Scripts
+* ...
+
+HOWTOS
+* 
 
 [Office Hours Agenda](Office Hours Agenda)
 
