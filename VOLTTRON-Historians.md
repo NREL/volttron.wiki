@@ -1,2 +1,2 @@
 
-* [Historian Agent Overview](Historian-Agent)
+* [sMAP Historian](sMAP-Historain)
