@@ -1,6 +1,8 @@
 == Configuring Modbus Driver ==
 The configuration is broken into two parts. The general driver configuration and the registry config. Information about the general driver config can be found [[Master-Driver-Agent#configuration|here]]. 
 
+Currently the Modbus driver only supports modbus over TCP.
+
 === driver_config ===
 There is one valid argument for the "driver_config" section of the general driver configuration.
 * '''device_address''' - IP Address of the device.
