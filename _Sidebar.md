@@ -32,7 +32,10 @@
 
 
 ##### HOWTOS
-* Shortcut Scripts 
+* Shortcut Scripts
+* [Create New Historian Agent] (Develop-Historian-Agent)
+* [Create New Driver Agent] (Develop-Driver-Agent)
+* [Developing With Eclipse] (Eclipse) 
 * Migrations
  * [2.x to 3.x Migration](2.x-to 3.x-Migration)
  * [1.2 to 2.0 Migration](Transitioning-from-VOLTTRON-1.x-to-2.x)
@@ -49,9 +52,7 @@
 * [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (sMAP-Test-Instance)
-* [Developing New Historian Agents] (Develop-Historian-Agent)
-* [Developing New Driver Agent] (Develop-Driver-Agent)
-* [Developing With Eclipse] (Eclipse)
+* 
 
 [Platform Services](PlatformServiceAgents)
 
