@@ -40,7 +40,7 @@ HOWTOS
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview)
 
-[ Getting started with VOLTTRON Development](VOLTTRON-Development-Quick-Start)
+[ VOLTTRON Development Quick Start](VOLTTRON-Development-Quick-Start)
 * [Building VOLTTRON] (BuildingTheProject)
 * [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
