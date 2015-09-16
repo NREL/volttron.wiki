@@ -1,5 +1,7 @@
 [Wiki Home](Home)
 
+[Quick Start Guide](VOLTTRON-Development-Quick-Start)
+
 [VOLTTRON Community](VOLTTRON-Community)
 
 ##### VOLTTRON Core Services
@@ -41,7 +43,7 @@
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview)
 
-[ VOLTTRON Development Quick Start](VOLTTRON-Development-Quick-Start)
+
 * [Building VOLTTRON] (BuildingTheProject)
 * [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
