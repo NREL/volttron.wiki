@@ -32,6 +32,7 @@
 
 
 ##### HOWTOS
+* [Deployment Walkthrough](Deployment-Walkthrough)
 * Shortcut Scripts
 * [Create New Historian Agent] (Develop-Historian-Agent)
 * [Create New Driver Agent] (Develop-Driver-Agent)
