@@ -14,10 +14,10 @@ In preparation for the release of VOLTTRON v3.0 we are presenting the new featur
 
 The following is the tentative agenda for the next few office hours:
 
-8/7 - Modularized Drivers
-8/21 - Transitioning v2.0 agents to v3.0
-9/4 - The new Historian model and selecting your own storage solution
-9/18 - VOLTTRON Management Interface
-10/2 - Discussion of a PNNL VOLTTRON Deployment as an example of using new features
+* 8/7 - Modularized Drivers
+* 8/21 - Transitioning v2.0 agents to v3.0
+* 9/4 - The new Historian model and selecting your own storage solution
+* 9/18 - VOLTTRON Management Interface
+* 10/2 - Discussion of a PNNL VOLTTRON Deployment as an example of using new features
 
 
