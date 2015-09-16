@@ -1,9 +1,9 @@
 [Wiki Home](Home)
 
 VOLTTRON Core Services
-* Historians
+* [Historians](VOLTTRON-Historians)
 * [Drivers](VOLTTRON-Drivers)
-* Instance Management
+* [Instance Management](VOLTTRON-Platform-Management)
 
 Applications
 * ...
