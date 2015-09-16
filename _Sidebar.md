@@ -58,10 +58,6 @@ Platform Administration
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
 
-
-Historian Agents
-* [Historian Agent Overview](Historian-Agent)
-
 Information Exchange Standards
  * [[Data-Model-Standards]]
 
