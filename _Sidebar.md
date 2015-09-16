@@ -1,8 +1,5 @@
 [Wiki Home](Home)
 
-[How do I ...](How-To)
-
-### What comes with VOLTTRON
 Core Services
 * Historians
 * Drivers
