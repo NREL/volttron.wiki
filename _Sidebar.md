@@ -1,5 +1,7 @@
 [Wiki Home](Home)
 
+[VOLTTRON Community](VOLTTRON-Community)
+
 ##### VOLTTRON Core Services
 [Historians](VOLTTRON-Historians)
 * [sMAP Historian](sMAP-Historian)
