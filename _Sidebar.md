@@ -2,6 +2,9 @@
 
 VOLTTRON Core Services
 * [Historians](VOLTTRON-Historians)
+** [sMAP Historian](sMAP-Historian)
+** [SQL Historian](SQL-Historian)
+** [OpenEIS Historain](Analyitics-Historian)
 * [Drivers](VOLTTRON-Drivers)
 * [Instance Management](VOLTTRON-Platform-Management)
 
