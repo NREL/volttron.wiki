@@ -34,8 +34,8 @@
 ##### HOWTOS
 * Shortcut Scripts 
 * Migrations
- * [VOLTTRON 2 to 3 Migrations](Transitioning-from-VOLTTRON-2-to-3)
- * [VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (Transitioning-from-VOLTTRON-1.x-to-2.x)
+ * [VOLTTRON 2 to 3 Migrations](2.x-to 3.x-Migration)
+ * [VOLTTRON 1.2 to VOLTTRON 2.0 Migration](Transitioning-from-VOLTTRON-1.x-to-2.x)
 
 
 [VOLTTRON Versions and Features](VOLTTRON_Versions)
