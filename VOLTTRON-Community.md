@@ -9,8 +9,15 @@ PNNL hosts office hours every other week on Fridays at 10:30 AM (PST).  These me
 Dial in Number: 1-866-528-1882
 Conference Number: 886916
 
-[Office Hours Agenda](Office Hours Agenda)
+#### Office Hour Agenda
+In preparation for the release of VOLTTRON v3.0 we are presenting the new features of 3.0 during this time to give people a preview of the coming changes.
 
-[VOLTTRON 4.0 Wish List](VOLTTRON-4.0-Wish-List)
+The following is the tentative agenda for the next few office hours:
 
-[Project Home](http://transactionalnetwork.pnnl.gov/)
+8/7 - Modularized Drivers
+8/21 - Transitioning v2.0 agents to v3.0
+9/4 - The new Historian model and selecting your own storage solution
+9/18 - VOLTTRON Management Interface
+10/2 - Discussion of a PNNL VOLTTRON Deployment as an example of using new features
+
+
