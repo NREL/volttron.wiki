@@ -24,16 +24,16 @@
 ##### Examples
 * ...
 
-Shortcut Scripts
-* ...
 
-HOWTOS
-* 
+##### HOWTOS
+* Shortcut Scripts 
+* Migrations
+ * [VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (Transitioning-from-VOLTTRON-1.x-to-2.x)
 
 
 [VOLTTRON Versions and Features](VOLTTRON_Versions)
 
-[VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (Transitioning-from-VOLTTRON-1.x-to-2.x)
+
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview)
 
