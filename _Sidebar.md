@@ -9,8 +9,8 @@
 * [OpenEIS Historain](Analyitics-Historian)
 
 [Drivers](VOLTTRON-Drivers)
-* [Master Driver Agent](Master-Driver-Agent)
-* [BACnet Proxy Agent](BACnet-Proxy-Agent)
+* [Master Driver](Master-Driver-Agent)
+* [BACnet Proxy](BACnet-Proxy-Agent)
 * [BACnet Driver](BACnet-Driver)
 * [Modbus Drivers](Modbus-Driver)
 
