@@ -1,3 +1,5 @@
+[Available Test Instance of sMAP](sMAP-Test-Instance)
+
 The previous version of the DataLogger automatically created the sMAP source if it did not exist. The new sMAP historian does not use sMAP libraries so this step must be done manually.
 
 Create an smap.ini file such as this:
