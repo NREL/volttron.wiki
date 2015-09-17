@@ -116,7 +116,9 @@ Here is a simple example from the BACnet driver. In this case it only has to pas
                                        self.target_address, point_map).get()
         return result[point_name]
 
-Failure to raise a useful exception being raised. (In this case the we just leave the Exception raised by the BACnet proxy un-handled.)
+Failure should be indicated by a useful exception being raised. (In this case the we just leave the Exception raised by the BACnet proxy un-handled. This could be improved with better handling when register that does not exist is requested.)
+
+The Register instance for the point can be retrieved with self.get_register_by_name(point_name) 
 
 ####set_point(self, point_name, value)
 This method must be implemented by an Interface implementation. 
@@ -138,3 +140,26 @@ Here is a simple example from the BACnet driver. In this case it only has to pas
 
 Failure to raise a useful exception being raised. (In this case the we just leave the Exception raised by the BACnet proxy un-handled unless the point is read only.)
 
+####scrape_all(self)
+This method must be implemented by an Interface implementation. 
+
+This must return a dictionary mapping point names to values for ALL registers.
+
+Here is a simple example from the BACnet driver. In this case it only has to pass the work on to the BACnet Proxy Agent for handling.
+
+    def scrape_all(self):
+        point_map = {}
+        read_registers = self.get_registers_by_type("byte", True)
+        write_registers = self.get_registers_by_type("byte", False) 
+        for register in read_registers + write_registers:             
+            point_map[register.point_name] = [register.object_type, 
+                                              register.instance_number, 
+                                              register.property]
+        
+        result = self.vip.rpc.call(self.proxy_address, 'read_properties', 
+                                       self.target_address, point_map).get()
+        return result
+
+self.get_registers_by_type allows you to get lists of registers by their type and if they are read only. (As BACnet currently only uses "byte", "bit" is ignored.) As the procedure for handling all the different types in BACnet is the same we can bundle them all up into a single request from the proxy.
+
+In the Modbus protocol the distinction is important and so each category must be handled differently.
