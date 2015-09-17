@@ -4,7 +4,7 @@ The configuration is broken into two parts. The general driver configuration and
 Currently the Modbus driver only supports modbus over TCP.
 
 === driver_config ===
-There is one valid argument for the "driver_config" section of the general driver configuration.
+There are three arguments for the "driver_config" section of the general driver configuration.
 * '''device_address''' - IP Address of the device.
 * '''port''' - Port the device is listening on. Defaults to 502.
 * '''slave_id''' - Slave ID of the device. Defaults to 0.
