@@ -7,7 +7,7 @@ The configuration is broken into two parts. The general driver configuration and
 === driver_config ===
 There are two valid arguments for the "driver_config" section of the general driver configuration.
 * '''device_address''' - Address of the device. If the target device is behind an IP to MS/TP router then [[RouterAddressing|Remote Station addressing]] will probably be needed for the driver to find the device.
-* '''proxy_address''' - (Optional) VIP address of the BACnet proxy. Defaults to "platform.bacnet_proxy". See [[BACnet-Proxy-Agent|BACnet Proxy Agent]] for details.
+* '''proxy_address''' - (Optional) VIP address of the BACnet proxy. Defaults to "platform.bacnet_proxy". See [[BACnet-Proxy-Agent|BACnet Proxy Agent]] for details. Unless your BACnet network has special needs you should not change this value.
 
 If the device address is unknown then the [[BacnetScan|bacnet_scan]] utility can be used to discover devices on a network.
 
