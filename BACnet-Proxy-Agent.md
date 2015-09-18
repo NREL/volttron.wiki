@@ -22,7 +22,7 @@ The agent configuration sets up the virtual BACnet device.
 These settings determine the capabilities of the virtual BACnet device. BACnet communication happens at the lowest common denominator between two devices. For instance if the BACnet proxy supports segmentation and the target device does not communication will happen without segmentation support and will be subject to those limitations. Consequently there is little reason to change the default settings outside of the max_apdu_length (the default is not the largest possible value).
 - **max_apdu_length** - (From bacpypes documentation) BACnet works on lots of different types of networks, from high speed Ethernet to “slower” and “cheaper” ARCNET or MS/TP (a serial bus protocol used for a field bus defined by BACnet). For devices to exchange messages they have to know the maximum size message the device can handle. (End BACpypes docs) 
 
-This setting determines the largest APDU accepted by the smap BACnet virtual device.
+This setting determines the largest APDU accepted by the BACnet virtual device.
 Valid options are 50, 128, 206, 480, 1024, and 1476. Defaults to 1024.(Optional)
 - **object_id** - ID of the Device object of the virtual bacnet device. Defaults to 599. (Optional)
 - **object_name** - Name of the object. Defaults to "Volttron BACnet driver". (Optional)
