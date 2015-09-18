@@ -22,7 +22,7 @@ Each device configuration has the following form:
         "building": "building",
         "unit": "modbus1",
         "driver_type": "modbus",
-        "registry_config":"/home/kyle/configs/catalyst371.csv",
+        "registry_config":"/home/volttron-user/configs/catalyst371.csv",
         "interval": 60,
         "timezone": "UTC",
         "heart_beat_point": "Heartbeat"
