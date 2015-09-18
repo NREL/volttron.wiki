@@ -8,9 +8,9 @@ The configuration consists a list of device configuration files to load at start
 
     {
         "driver_config_list": [
-               "/home/kyle/configs/test_bacnet1.config",  
-               "/home/kyle/configs/test_bacnet2.config",
-               "/home/kyle/configs/test_modbus1.config"
+               "/home/volttron-user/configs/test_bacnet1.config",  
+               "/home/volttron-user/configs/test_bacnet2.config",
+               "/home/volttron-user/configs/test_modbus1.config"
         ]
     }
 
