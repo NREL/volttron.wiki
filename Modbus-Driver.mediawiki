@@ -21,7 +21,7 @@ The CSV file requires a header line with the following columns labeled in any or
 The name to used access the point. References to this point will use name.
 
 === Units ===
-Used for meta data when creating point information on the sMAP historian.
+Used for meta data when creating point information on the historian.
 
 === Modbus Register ===
 A string representing how to interpret the data register and how to read it it from the device. The string takes two forms:
