@@ -27,7 +27,7 @@ The CSV file requires a header line with the following columns labeled in any or
 The name to used access the point. References to this point will use this name.
 
 === Units ===
-Used for meta data when creating point information on the sMAP historian.
+Used for meta data when creating point information on the historian.
 
 === BACnet Object Type ===
 A string representing what kind of BACnet standard object the point belongs to. Examples include:
