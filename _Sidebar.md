@@ -33,7 +33,7 @@
 
 ##### HOWTOS
 * [Deployment Walkthrough](Deployment-Walkthrough)
-* Shortcut Scripts
+* [Shortcut Scripts] (Scripts)
 * [Create New Historian Agent] (Develop-Historian-Agent)
 * [Create New Driver Agent] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse) 
