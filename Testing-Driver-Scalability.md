@@ -30,3 +30,6 @@ This agent will track the publishes by the different drivers and generate data i
 - Total time for all devices to be scraped
 - Any devices that were not successfully scraped.
 - Performance of the message bus.
+
+### Additional Benefits
+Most parts of a test bed run should be configurable. If a user wanted to verify that the Master Driver worked, for instance, they could run the test bed with only a few virtual device to confirm that the platform is working correctly. 
