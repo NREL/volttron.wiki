@@ -1,7 +1,7 @@
 Agent Creation Walkthrough
 --------------------------
 
-It is recommended that developers look at the ListenerAgent before developing their own agent. That agent expresses the basic functionality this example with walk through and being familiar with the concepts will be useful.
+It is recommended that developers look at the ListenerAgent (https://github.com/VOLTTRON/volttron/tree/master/examples/HelloAgent) before developing their own agent. That agent expresses the basic functionality this example will walk through and being familiar with the concepts will be useful.
 
 Full versions of the files discussed below are at: [TestAgent](TestAgent "wikilink")
 
@@ -9,7 +9,7 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
 
 ### Create Folders
 
--   In the Agents directory, create a new folder TestAgent
+-   In the "applications" directory, create a new directory called TestAgent.
 -   In TestAgent, create a new folder tester, this is the package where our python code will be created
 
 ### Create Agent Code
@@ -23,26 +23,25 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
 
     import sys
 
-    from volttron.platform.agent import BaseAgent, PublishMixin
-    from volttron.platform.agent import utils, matching
-    from volttron.platform.messaging import headers as headers_mod
+    from volttron.platform.vip.agent import Agent, PubSub
+    from volttron.platform.agent import utils
 
 -   -   This agent will extend BaseAgent to get all the default functionality
     -   Since we want to publish we will use the PublishMixin. Mixins should be put first in the class definition
 
 <!-- -->
 
-    class TestAgent(PublishMixin, BaseAgent):
+    class TestAgent(Agent):
 
--   We don't need to add anything to the BaseAgent <u>init</u> method so we will not create our own
+-   We don't need to add anything to the Agent <u>init</u> method so we will not create our own
 
 #### Setting up a Subscription
 
-We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ matching](SubscriptionMatching "wikilink") package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
+We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ PubSub](SubscriptionMatching "wikilink") package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
 
 
-        @matching.match_start('heartbeat/listeneragent')
-        def on_heartbeat_topic(self, topic, headers, message, match):
+        @PubSub.subscribe('pubsub', 'heartbeat/listeneragent')
+        def on_heartbeat_topic(self, peer, sender, bus, topic, headers, message):
                print "TestAgent got\nTopic: {topic}, {headers}, Message: {message}".format(topic=topic, headers=headers, message=message)
 
 #### Argument Parsing and Main
@@ -51,9 +50,9 @@ Our agent will need to be able to parse arguments being passed on the command li
 
     def main(argv=sys.argv):
         '''Main method called by the platform.'''
-        utils.default_main(TestAgent,
-                           description='Test Agent',
-                           argv=argv)
+        utils.vip_main(TestAgent,
+                       description='Test Agent',
+                       argv=argv)
 
 
     if __name__ == '__main__':

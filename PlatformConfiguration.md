@@ -6,4 +6,4 @@ By default, the VOLTTRON projects bases its files out of VOLTTRON_HOME which def
 * `$VOLTTRON_HOME/run` contains files create by the platform during execution. The main ones are the 0MQ files created for publish and subcribe.
 * `$VOLTTRON_HOME/ssh` keys used by agent mobility in the Licensed VOLTTRON code
 * `$VOLTTRON_HOME/config` Default location to place a config file to override any platform settings. 
-* `/tmp/volttron_wheels` is where agent packages created with `volttron-pkg package <AGENT_DIR> are created
+* `$VOLTTRON_HOME/packaged` is where agent packages created with `volttron-pkg package <AGENT_DIR> are created

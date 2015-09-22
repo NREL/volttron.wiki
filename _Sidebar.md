@@ -1,51 +1,80 @@
 [Wiki Home](Home)
 
-[Office Hours Agenda](Office Hours Agenda)
+[Quick Start Guide](VOLTTRON-Development-Quick-Start)
 
-[VOLTTRON 4.0 Wish List](VOLTTRON-4.0-Wish-List)
+[VOLTTRON Community](VOLTTRON-Community)
 
-[Project Home](http://transactionalnetwork.pnnl.gov/)
+##### VOLTTRON Core Services
+[Historians](VOLTTRON-Historians)
+* [sMAP Historian](sMAP-Historian)
+* [SQL Historian](SQL-Historian)
+* [OpenEIS Historain](Analyitics-Historian)
+
+[Drivers](VOLTTRON-Drivers)
+* [Master Driver](Master-Driver-Agent)
+* [BACnet Proxy](BACnet-Proxy-Agent)
+* [BACnet Driver](BACnet-Driver)
+* [Modbus Drivers](Modbus-Driver)
+
+[Instance Management](VOLTTRON-Platform-Management)
+* [Platform Agent](Platform-Agent)
+* [VOLTTRON Central Agent](VOLTTRON-Central)
+* [Platform Commands](PlatformCommands)
+* [Platform Configuration](PlatformConfiguration)
+* [Platform Hardening Security Recommendations] (Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
+
+
+##### Applications
+* ...
+
+##### Examples
+* ...
+
+
+##### HOWTOS
+* [Deployment Walkthrough](Deployment-Walkthrough)
+* [Shortcut Scripts] (Scripts)
+* [Create New Historian Agent] (Develop-Historian-Agent)
+* [Create New Driver Agent] (Develop-Driver-Agent)
+* [Developing With Eclipse] (Eclipse) 
+* Migrations
+ * [2.x to 3.x Migration](2.x-to 3.x-Migration)
+ * [1.2 to 2.0 Migration](Transitioning-from-VOLTTRON-1.x-to-2.x)
+
 
 [VOLTTRON Versions and Features](VOLTTRON_Versions)
 
-[VOLTTRON 1.2 to VOLTTRON 2.0 Migration] (https://github.com/VOLTTRON/volttron/wiki/Transitioning-from-VOLTTRON-1.x-to-2.x)
+[VOLTTRON 4.0 Wish List](VOLTTRON-4.0-Wish-List)
 
-[ Transactional Network Platform Overview](https://github.com/VOLTTRON/volttron/wiki/TransactionalNetworkOverview)
-
-[ Getting started with VOLTTRON Development](https://github.com/VOLTTRON/volttron/wiki/VOLTTRON-Development-Quick-Start)
-* [Building VOLTTRON] (https://github.com/VOLTTRON/volttron/wiki/BuildingTheProject)
-* [Example Agents](https://github.com/VOLTTRON/volttron/wiki/ExampleAgents)
-* [Agent Development](https://github.com/VOLTTRON/volttron/wiki/AgentDevelopment)
-* [sMAP Test Server] (https://github.com/VOLTTRON/volttron/wiki/sMAP-Test-Instance)
-
-Platform Administration
-
-* [Platform Commands](https://github.com/VOLTTRON/volttron/wiki/PlatformCommands)
-* [Platform Configuration](https://github.com/VOLTTRON/volttron/wiki/PlatformConfiguration)
-* [Platform Hardening Security Recommendations] (https://github.com/VOLTTRON/volttron/wiki/Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
+[ Transactional Network Platform Overview](TransactionalNetworkOverview)
 
 
-[Platform Services](https://github.com/VOLTTRON/volttron/wiki/PlatformServiceAgents)
+* [Building VOLTTRON] (BuildingTheProject)
+* [Example Agents](ExampleAgents)
+* [Agent Development](AgentDevelopment)
+* [sMAP Test Server] (sMAP-Test-Instance)
+* 
 
-* [Established Topics](https://github.com/VOLTTRON/volttron/wiki/topics)
-* [Working with the Actuator Agent](https://github.com/VOLTTRON/volttron/wiki/ActuatorAgent)
-* [Working with the RTU Controller](https://github.com/VOLTTRON/volttron/wiki/ControllerAccess)
-* [Logging](https://github.com/VOLTTRON/volttron/wiki/Logging)
-* [Multi-Node Communication] (https://github.com/VOLTTRON/volttron/wiki/MultiBuildingMessaging)
+[Platform Services](PlatformServiceAgents)
+
+* [Established Topics](topics)
+* [Working with the Actuator Agent](ActuatorAgent)
+* [Working with the RTU Controller](ControllerAccess)
+* [Logging](Logging)
+* [Multi-Node Communication] (MultiBuildingMessaging)
 
 [Volttron Restricted](Volttron-Restricted)
 * [Resource Monitor](Resource-Monitor)
 * [Agent Signing](Agent-Signing)
 * [Agent Mobility](Agent-Mobility)
 
-Drivers
-* [Bacnet Driver](https://github.com/VOLTTRON/volttron/wiki/BacnetDriver)
-* [Modbus Drivers](https://github.com/VOLTTRON/volttron/wiki/ModbusDriver) 
-
 Information Exchange Standards
  * [[Data-Model-Standards]]
 
 [[FAQ]]
+[VOLTTRON 4.0 Wish List](VOLTTRON-4.0-Wish-List)
+####  
+[Project Home](http://transactionalnetwork.pnnl.gov/)
 
 [VOLTTRON 3.x](VOLTTRON-3.0-Placeholder)
  * [VIP - VOLTTRON Interconnect Protocol](VIP)

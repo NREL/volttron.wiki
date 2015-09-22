@@ -1,5 +1,3 @@
-Moved to the volttron 3.0 docs here: https://github.com/VOLTTRON/VOLTTRON3.0-docs/wiki/Scalability
-
 # Instrumentation
 
 ## Core Platform
