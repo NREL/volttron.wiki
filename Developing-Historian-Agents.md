@@ -1,5 +1,5 @@
 ## Introduction
-VOLTTRON provides a convenient base class for developing new historian agents. The base class automatically subscribes to all pertinent topics, cache published data to disk until it is successfully recorded to a historian, create the public facing interface for querying results, and spells out a simple interface for concrete implementation to meet to make a working Historian Agent.
+VOLTTRON provides a convenient base class for developing new historian agents. The base class automatically subscribes to all pertinent topics, cache published data to disk until it is successfully recorded to a historian, create the public facing interface for querying results, and spells out a simple interface for concrete implementation to meet to make a working Historian Agent.  VOLTTRON provides support for [sMAP](sMAP-Historian), general support for [SQL based database](SQL-Historian) (sqlite and MySql), and an [OpenEIS](Analyitics-Historian).  Please use one of these if it fits your project criteria, otherwise continue reading.
 
 The base class also breaks data to publish into reasonably sized chunks before handing it off to the concrete implementation for publication. The size of the chunk is configurable.
 
