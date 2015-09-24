@@ -20,3 +20,16 @@ In addition, the mysql database must be created and permissions granted for sele
             }
         }
     }
+
+### Sqlite3 Specifics
+An Sqlite Historian provides a convenient solution for under powered systems.  The database is parameter is a location on the file system.  By default it is relative to the agents installation directory, however it will respect a rooted or relative path to the database.
+
+    {
+        "agentid": "sqlhistorian-sqlite",
+        "connection": {
+            "type": "sqlite",
+            "params": {
+                "database": "data/historian.sqlite",
+            }
+        }
+    }
