@@ -1,3 +1,22 @@
 An SQL Historian is available as a core service.  The sql historian has been programmed to allow for inconsistent network connectivity (automatic re-connection to tcp based databases).  All additions to the historian are batched and wrapped within a transaction with commit and rollback functions properly implemented.  This allows the maximum throughput of data with the most protection.  The following example configurations show the different options available for configuring the SQL Historian Agent.
 
-`
+### MySQL Specifics
+MySQL requires a third party driver (mysql-connector) to be installed in order for it to work.  Please execute the following from an activated shell in order to install it.
+
+    pip install --allow-external mysql-connector-python mysql-connector-python
+
+The following is a minimal configuration file for using a MySQL based historian.  
+
+    {
+        "agentid": "sqlhistorian-mysql",
+        "connection": {
+            "type": "mysql",
+            "params": {
+                "host": "localhost",
+                "port": 3306,
+                "database": "volttron",
+                "user": "user",
+                "passwd": "pass"
+            }
+        }
+    }
