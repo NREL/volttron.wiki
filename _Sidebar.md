@@ -8,7 +8,8 @@
 [Historians](VOLTTRON-Historians)
 * [sMAP Historian](sMAP-Historian)
 * [SQL Historian](SQL-Historian)
-* [OpenEIS Historain](Analyitics-Historian)
+* [OpenEIS Historian](Analyitics-Historian)
+* [Platform Historian](Platform-Historain)
 
 [Drivers](VOLTTRON-Drivers)
 * [Master Driver](Master-Driver-Agent)
