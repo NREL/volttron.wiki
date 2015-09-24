@@ -1,0 +1,1 @@
+A platform historian is a named historian on a VOLTTRON instance.  It always has the identity (see vip) of platform.historian.  A platform historian is made available to a volttron central agent for monitoring of the VOLTTRON instances health and plotting topics from the platform historian.
