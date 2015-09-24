@@ -5,7 +5,7 @@ MySQL requires a third party driver (mysql-connector) to be installed in order f
 
     pip install --allow-external mysql-connector-python mysql-connector-python
 
-The following is a minimal configuration file for using a MySQL based historian.  
+In addition, the mysql database must be created and permissions granted for select, insert and update before the agent is started.  The following is a minimal configuration file for using a MySQL based historian.  Other options are available and are documented http://dev.mysql.com/doc/connector-python/en/connector-python-connectargs.html.  **Not all parameters have been tested, use at your own risk**.
 
     {
         "agentid": "sqlhistorian-mysql",
