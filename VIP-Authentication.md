@@ -41,7 +41,7 @@ It is unnecessary to provide auth entries for local agents started by the platfo
 
 ## Configuring Agents
 
-A remote agent must know the platform's secret key to successfully authenticate. The secret key can be passed in via the remote address. VOLTTRON extends ZeroMQ's address scheme by supporting URL-style parameters for configuration. The following parameters are supported when connecting:
+A remote agent must know the platform's public key (also called the server key) to successfully authenticate. The public key can be passed in via the remote address. VOLTTRON extends ZeroMQ's address scheme by supporting URL-style parameters for configuration. The following parameters are supported when connecting:
 
 * serverkey: encoded public key of remote server
 * secretkey: agent's own private/secret key
