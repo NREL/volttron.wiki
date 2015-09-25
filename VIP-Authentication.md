@@ -1,5 +1,3 @@
-`* Note: some of the features referred to in this document are in development and only available in the auth branch of the repository`
-
 [VIP](VIP) (VOLTTRON Interconnect Protocol) authentication is implemented in the auth module (*volttron/platform/auth.py*) and extends the ZeroMQ Authentication Protocol [ZAP](http://rfc.zeromq.org/spec:27) to VIP by including the ZAP User-Id in the VIP payload, thus allowing peers to authorize access based on ZAP credentials. This document does not cover ZAP in any detail, but its understanding is fundamental to securely configuring ZeroMQ. While this document will attempt to instruct on securely configuring VOLTTRON for use on the Internet, it is recommended that the ZAP documentation also be consulted.
 
 ## Default Encryption
