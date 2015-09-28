@@ -36,23 +36,25 @@
 
 # VOLTTRON 3.0
 * Modularized Historian
- * Historians can be built for any storage solution
- * Previous versions did not have option for local storage
- * BaseHistorian
-  * Can be extended for any solution
-  * Handles subscribing to Bus
-  * Local cache
+  * Historians can be built for any storage solution
+    * Previous versions did not have option for local storage
+  * BaseHistorian
+    * Can be extended for any solution
+    * Handles subscribing to Bus
+    * Local cache
 * Modularized Drivers
- * Standardized creating custom drivers to scrape data and publish to the message bus
- * Simplify developing drivers and contributing new capabilities back to VOLTTRON
- * Abstracted out driver interfaces allowing Actuator Agent to handle controlling devices via any protocol
+  * Standardized creating custom drivers to scrape data and publish to the message bus
+  * Simplify developing drivers and contributing new capabilities back to VOLTTRON
+  * Abstracted out driver interfaces allowing Actuator Agent to handle controlling devices via any protocol
 * VIP - VOLTTRON Interconnect Protocol
- * Increase security of the message bus and allow direct communication where appropriate
- * New communication model underneath VOLTTRON Message Bus
- * Compatibility layer so changes are transparent to existing agents
+  * Increase security of the message bus and allow direct communication where appropriate
+  * New communication model underneath VOLTTRON Message Bus
+  * Compatibility layer so changes are transparent to existing agents
 * Platform Agent
+  * Provides point of contact for the platform
+  * Enables VOLTTRON Management Central control of platform
 * VOLTTRON Management Central 
- * Web interface for administering VOLTTRON platforms in deployment
+  * Web interface for administering VOLTTRON platforms in deployment
 
 
 
