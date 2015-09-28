@@ -1,4 +1,4 @@
-An Analytics Historian (OpenEIS) has been developed to integrate real time data ingestion into the OpenEIS platform.   An example configuration for the historian is as follows 
+An Analytics Historian (OpenEIS) has been developed to integrate real time data ingestion into the OpenEIS platform.  In order for the OpenEIS historian to be able to communicate with an OpenEIS server a datasource must be created on the OpenEIS server.  The process of creating a dataset is documented in the [OpenEIS User's Guid](https://github.com/VOLTTRON/openeis/blob/2.x/guides/PNNL-24065%20-%20OpenEIS%20Users%20Guide.pdf) under Creating a Dataset heading.  Once a dataset is created you will be able to add datasets through the configuration file.  An example configuration for the historian is as follows: 
 
 	{
 		# The agent id is used for display in volttron central.
