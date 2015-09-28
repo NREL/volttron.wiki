@@ -4,3 +4,5 @@ Historian Agents are the way by which device, actuator, datalogger, and analysis
 * [sMAP Historian](sMAP-Historian)
 * [SQL Historian](SQL-Historian)
 * [OpenEIS Historian](Analytics-Historian)
+
+Other implementations of historians can be created by following the [developing historian agents](Developing-Historian-Agents) section of the wiki.
