@@ -33,6 +33,7 @@
 
 
 ##### HOWTOS
+* [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
 * [Deployment Walkthrough](Deployment-Walkthrough)
 * [Shortcut Scripts] (Scripts)
 * [Create New Historian Agent] (Develop-Historian-Agent)
