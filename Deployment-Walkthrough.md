@@ -1,8 +1,11 @@
 This page is meant as an overview of setting up a VOLTTRON deployment which consists of one or more platforms collecting data and being managed by another platform running the VOLTTRON Central agent. High level instructions are included but for more details on each step, please follow links to that section of the wiki.
 
-Notes/Tips
+Notes/Tips:
 * Aside from installing the required packages with apt-get, `sudo` is not required and should not be used. VOLTTRON is designed to be run as a non-root user and running with sudo is not supported.
 * The convenience [scripts](Scripts) have been developed to simplify many of the of the repetitive multi-step processes. For instance, `scripts/core/make-listener` can be modified for any agent and make it one command to stop, remove, build, install, configure, tag, start, and (optionally) enable an agent for autostart.
+* Creating a config directory under volttron can help keep local configration files from being committed to the repository
+* Double check firewall rules/policies when setting up a multi-node deployment to ensure that platforms can communicate
+
 
 
 # On all machines:
@@ -12,7 +15,6 @@ On all machines in the deployment, setup the platform, setup encryption, authent
 ## [Install required packages](DevelopmentPrerequisites)
 
 * `sudo apt-get install build-essential python-dev openssl libssl-dev libevent-dev git`
-
 
 
 ## [Build the project](BuildingTheProject)
