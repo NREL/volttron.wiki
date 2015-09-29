@@ -46,24 +46,10 @@ Remaining instructions assume encryption and authorization are on.
 
 # On client platforms
 * Setup [drivers](VOLTTRON-Drivers)
-  * For [MODBUS](Modbus-Driver) devices, create config files. For instance:
-
-    {
-        "driver_config": {"device_address": "130.20.116.14"},
-
-        "campus": "PNNL",
-
-        "building": "LAB",
-        "unit": "Catalyst8",  
-        "driver_type": "modbus",  
-        "registry_config":"/home/volttron/git/volttron/volttron/drivers/catalyst371.csv",
-        "interval": 60,
-        "timezone": "UTC",
-        "heart_beat_point": "PlatformHeartBeat"
-    }
-
-  * For BACnet devices, 
-* Setup [Historian](VOLTTRON-Historians)
+  * Create a [Master Driver Agent](Master-Driver-Agent) to coordinate drivers for the devices controlled by this platform.
+  * For [MODBUS](Modbus-Driver) devices, create config files and point configuration files.
+  * For BACnet devices, create a [Proxy Agent](BACnet-Proxy-Agent) for [BACnet drivers](BACnet-Driver) to communicate through
+* Setup a [Platform Historian](Platform-Historain) to record data from the drivers. A [SQLite](https://github.com/VOLTTRON/VOLTTRON3.0-docs/wiki/SQL-Historian) based historian is recommended for initial exploration.
 
 # On VOLTTRON Central platform
 * Setup [VOLTTRON Central](VOLTTRON-Central)
