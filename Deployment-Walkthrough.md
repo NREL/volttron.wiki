@@ -1,4 +1,6 @@
-On all machines:
+This page is meant as an overview of setting up a VOLTTRON deployment which consists of one or more platforms collecting data and being managed by another platform running the VOLTTRON Central agent. High level instructions are included but for more details on each step, please see that section of the wiki.
+
+On all machines do the following:
 
 ## [Install required packages](DevelopmentPrerequisites)
 * `sudo apt-get install build-essential python-dev openssl libssl-dev libevent-dev git`
