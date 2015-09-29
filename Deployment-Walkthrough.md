@@ -1,9 +1,19 @@
-This page is meant as an overview of setting up a VOLTTRON deployment which consists of one or more platforms collecting data and being managed by another platform running the VOLTTRON Central agent. High level instructions are included but for more details on each step, please see that section of the wiki.
+This page is meant as an overview of setting up a VOLTTRON deployment which consists of one or more platforms collecting data and being managed by another platform running the VOLTTRON Central agent. High level instructions are included but for more details on each step, please follow links to that section of the wiki.
 
-# On all machines do the following:
+Notes/Tips
+* Aside from installing the required packages with apt-get, `sudo` is not required and should not be used. VOLTTRON is designed to be run as a non-root user and running with sudo is not supported.
+* The convenience [scripts](Scripts) have been developed to simplify many of the of the repetitive multi-step processes. For instance, `scripts/core/make-listener` can be modified for any agent and make it one command to stop, remove, build, install, configure, tag, start, and (optionally) enable an agent for autostart.
+
+
+# On all machines:
+
+On all machines in the deployment, setup the platform, setup encryption, authentication, and authorization. Also, build the basic agents for the deployment. All platforms will need a PlatformAgent and a Historian. Using [scripts](scripts) will help simplify this project. 
 
 ## [Install required packages](DevelopmentPrerequisites)
+
 * `sudo apt-get install build-essential python-dev openssl libssl-dev libevent-dev git`
+
+
 
 ## [Build the project](BuildingTheProject)
 * Clone the repository and build using `python bootstrap.py`
@@ -26,7 +36,10 @@ VIP-Authentication
   * To disable: truncate ~/.volttron/curve.key to a 0 size file: `truncate -s 0 $VOLTTRON_HOME/curve.key`
 
 Remaining instructions assume you are running with encryption and authorization on
+
+
 * Setup [PlatformAgent](PlatformAgent)
+
 
 # On client platforms
 * Setup [drivers](VOLTTRON-Drivers)
