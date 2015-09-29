@@ -17,7 +17,7 @@ The configuration consists a list of device configuration files to load at start
 Each device configuration has the following form:
 
     {
-        "driver_config": {"device_address": "130.20.116.14"},
+        "driver_config": {"device_address": "<IP ADDRESS>"},
         "campus": "campus",
         "building": "building",
         "unit": "modbus1",
