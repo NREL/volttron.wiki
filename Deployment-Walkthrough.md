@@ -3,7 +3,8 @@ This page is meant as an overview of setting up a VOLTTRON deployment which cons
 Notes/Tips:
 * Aside from installing the required packages with apt-get, `sudo` is not required and should not be used. VOLTTRON is designed to be run as a non-root user and running with sudo is not supported.
 * The convenience [scripts](Scripts) have been developed to simplify many of the of the repetitive multi-step processes. For instance, `scripts/core/make-listener` can be modified for any agent and make it one command to stop, remove, build, install, configure, tag, start, and (optionally) enable an agent for autostart.
-* Creating a config directory under volttron can help keep local configration files from being committed to the repository
+* These instructions assume default directories are used (for instance, `/home/<user>/volttron` for the project directory and `/home/<user>/.volttron` for the VOLTTRON Home directory.
+* Creating a separate `config` directory for agent configuration files used in the deployment can prevent them from being committed back to the repository.
 * Double check firewall rules/policies when setting up a multi-node deployment to ensure that platforms can communicate
 
 
@@ -37,14 +38,31 @@ VIP-Authentication
 * Turn off encryption only:
   * To disable: truncate ~/.volttron/curve.key to a 0 size file: `truncate -s 0 $VOLTTRON_HOME/curve.key`
 
-Remaining instructions assume you are running with encryption and authorization on
-
+Remaining instructions assume encryption and authorization are on.
 
 * Setup [PlatformAgent](PlatformAgent)
-
+  * Copy the platform config file from the PlatformAgent directory into config.
+  * Copy the make-listener script and modify it for PlatformAgent
 
 # On client platforms
 * Setup [drivers](VOLTTRON-Drivers)
+  * For [MODBUS](Modbus-Driver) devices, create config files. For instance:
+
+    {
+        "driver_config": {"device_address": "130.20.116.14"},
+
+        "campus": "PNNL",
+
+        "building": "LAB",
+        "unit": "Catalyst8",  
+        "driver_type": "modbus",  
+        "registry_config":"/home/volttron/git/volttron/volttron/drivers/catalyst371.csv",
+        "interval": 60,
+        "timezone": "UTC",
+        "heart_beat_point": "PlatformHeartBeat"
+    }
+
+  * For BACnet devices, 
 * Setup [Historian](VOLTTRON-Historians)
 
 # On VOLTTRON Central platform
