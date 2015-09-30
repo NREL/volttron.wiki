@@ -21,7 +21,8 @@ On all machines in the deployment, setup the platform, setup encryption, authent
 ## [Build the project](BuildingTheProject)
 * Clone the repository and build using `python bootstrap.py`
 
-VIP-Authentication
+VIP-Authentication - auth.json
+
 ## Configuring Platform
 * To make the platform available for remote platforms, edit or create a [config file](PlatformConfigFile) named `config` at the VOLTTRON home. By default, this is at: ~/.volttron
   * Add the following:
