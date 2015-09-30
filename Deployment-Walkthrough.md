@@ -52,6 +52,9 @@ Remaining instructions assume encryption and authorization are on.
   * For BACnet devices, create a [Proxy Agent](BACnet-Proxy-Agent) for [BACnet drivers](BACnet-Driver) to communicate through
 * Setup a [Platform Historian](Platform-Historain) to record data from the drivers. A [SQLite](https://github.com/VOLTTRON/VOLTTRON3.0-docs/wiki/SQL-Historian) based historian is recommended for initial exploration.
 
+edit auth.json to allow VOLTTRON Central to access it
+Add other clients if you want them to communicate directly with it
+
 # On VOLTTRON Central platform
 * Setup [VOLTTRON Central](VOLTTRON-Central)
 
