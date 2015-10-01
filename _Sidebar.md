@@ -31,6 +31,11 @@
 ##### Examples
 * [VOLTTRON Management Demo](VOLTTRON-Central-Demo)
 
+##### Developers
+* [Building VOLTTRON] (BuildingTheProject)
+* [Example Agents](ExampleAgents)
+* [Agent Development](AgentDevelopment)
+* [sMAP Test Server] (sMAP-Test-Instance)
 
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
@@ -49,13 +54,6 @@
 [VOLTTRON 4.0 Wish List](VOLTTRON-4.0-Wish-List)
 
 [ Transactional Network Platform Overview](TransactionalNetworkOverview)
-
-
-* [Building VOLTTRON] (BuildingTheProject)
-* [Example Agents](ExampleAgents)
-* [Agent Development](AgentDevelopment)
-* [sMAP Test Server] (sMAP-Test-Instance)
-* 
 
 [Platform Services](PlatformServiceAgents)
 
