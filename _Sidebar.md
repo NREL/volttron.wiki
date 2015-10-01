@@ -24,7 +24,6 @@
 * [Platform Configuration](PlatformConfiguration)
 * [Platform Hardening Security Recommendations] (Linux-Platform-Hardening-Recommendations-for-VOLTTRON-users)
 
-
 ##### Applications
 * ...
 
@@ -36,6 +35,10 @@
 * [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (sMAP-Test-Instance)
+* __VIP__
+ * [VIP - VOLTTRON Interconnect Protocol](VIP)
+ * [[RPC by example]]
+ * [VIP - Known Identities](VIP-Known-Identities)
 
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
@@ -44,7 +47,7 @@
 * [Create New Historian Agent] (Develop-Historian-Agent)
 * [Create New Driver Agent] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse) 
-* Migrations
+* _Migrations_
  * [2.x to 3.x Migration](2.x-to 3.x-Migration)
  * [1.2 to 2.0 Migration](Transitioning-from-VOLTTRON-1.x-to-2.x)
 
