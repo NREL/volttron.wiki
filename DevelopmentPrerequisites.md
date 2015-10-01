@@ -19,5 +19,6 @@ If you have an agent which requires the pyodbc package, install the following:
 - unixodbc-dev
 
 ```
+sudo apt-get update
 sudo apt-get install freetds-bin  unixodbc-dev
 ```
