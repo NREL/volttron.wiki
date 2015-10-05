@@ -6,4 +6,4 @@ The scripts/core directory contains scripts that are meant to be included in oth
 
 * `scripts/score/pack-install.sh` takes the agent source directory, config file, and tag name. It will then build, configure, and install the agent using the supplied tag.
 
-* `make-listener-enc-auth` is similar to make-listener but uses [encryption and authentication](VIP-Authentication). Note: for local
+* `make-listener-enc-auth` is similar to make-listener but uses [encryption and authentication](VIP-Authentication). 
