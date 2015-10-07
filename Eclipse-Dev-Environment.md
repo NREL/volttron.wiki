@@ -3,6 +3,10 @@ The only thing that is necessary to create a VOLTTRON agent is a text editor and
 ## PyDev Plugin
 Installing the PyDev plugin from the Eclipse Market place There is a python plugin for eclipse that makes development much easier.  Install it from the eclipse marketplace.
 
+![Help -> Eclipse Marketplace... ](files/eclipse-marketplace.png)
+
+![Click Install](files/eclipse-marketplace2.png)
+
 
 
 The VOLTTRON code is stored in a git repository. There is a plugin available for Eclipse that makes development more convenient (note: you must have Git [already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](BuildingTheProject "wikilink")):
