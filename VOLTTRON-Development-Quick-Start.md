@@ -8,6 +8,6 @@ The following links are current.
 
 [ Building the VOLTTRON project](Building-VOLTTRON "wikilink")
 
-[Agent Development](AgentDevelopment "wikilink")
+[Agent Development](Agent-Development "wikilink")
 
 [ VOLTTRON Development in Eclipse](EclipseDevEnvironment "wikilink")
