@@ -31,7 +31,7 @@
 * [VOLTTRON Management Demo](VOLTTRON-Central-Demo)
 
 ##### Developers
-* [Building VOLTTRON] (BuildingTheProject)
+* [Building VOLTTRON] (Building-VOLTTRON)
 * [Example Agents](ExampleAgents)
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (sMAP-Test-Instance)
