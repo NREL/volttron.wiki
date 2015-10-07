@@ -12,7 +12,7 @@ Installing the PyDev plugin from the Eclipse Market place There is a python plug
 
 ## Cloning the Source Code
 
-The VOLTTRON code is stored in a git repository.  Eclipse (Luna and Mars) come with a git plugin out of the box.  For other versions the plugin is available for Eclipse that makes development more convenient (note: you must have Git [already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](Building-VOLTTRON "wikilink")):
+The VOLTTRON code is stored in a git repository.  Eclipse (Luna and Mars) come with a git plugin out of the box.  For other versions the plugin is available for Eclipse that makes development more convenient (note: you must have Git [already installed](VOLTTRON Prerequisites "wikilink") on the system and have [ built the project](Building-VOLTTRON "wikilink")):
 
 If your version of Eclipse has the Eclipse Marketplace, find and install EGit and PyDev. If your version of Eclipse does not have the marketplace follow these [[instructions|Manual-Plugin-Install]].
 
