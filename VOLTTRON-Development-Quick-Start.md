@@ -10,4 +10,4 @@ The following links are current.
 
 [Agent Development](Agent-Development "wikilink")
 
-[ VOLTTRON Development in Eclipse](EclipseDevEnvironment "wikilink")
+[ VOLTTRON Development in Eclipse](Eclipse-Dev-Environment "wikilink")
