@@ -6,7 +6,7 @@ The following links are current.
 
 [ Install required software](DevelopmentPrerequisites "wikilink")
 
-[ Building the VOLTTRON project](BuildingTheProject "wikilink")
+[ Building the VOLTTRON project](Building-VOLTTRON "wikilink")
 
 [Agent Development](AgentDevelopment "wikilink")
 
