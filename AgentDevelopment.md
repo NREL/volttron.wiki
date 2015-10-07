@@ -1,7 +1,7 @@
 Agent Creation Walkthrough
 --------------------------
 
-It is recommended that developers look at the ListenerAgent (https://github.com/VOLTTRON/volttron/tree/master/examples/HelloAgent) before developing their own agent. That agent expresses the basic functionality this example will walk through and being familiar with the concepts will be useful.
+It is recommended that developers look at the [ListenerAgent](https://github.com/VOLTTRON/volttron/tree/master/examples/ListenerAgent) before developing their own agent. That agent expresses the basic functionality this example will walk through and being familiar with the concepts will be useful.
 
 Full versions of the files discussed below are at: [TestAgent](TestAgent "wikilink")
 
