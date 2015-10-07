@@ -4,7 +4,7 @@ A detailed guide to starting development can be found here:  [VOLTTRON User's Gu
 
 The following links are current.
 
-[ Install required software](DevelopmentPrerequisites "wikilink")
+[ Install required software](VOLTTRON-Prerequisites "wikilink")
 
 [ Building the VOLTTRON project](Building-VOLTTRON "wikilink")
 
