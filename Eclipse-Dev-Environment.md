@@ -32,7 +32,7 @@ The project can now be checked out from the repository into Eclipse.
 ![Finish import](files/finish-import.png)
 * Switch to the PyDev perspective
 
--   The project must now be built outside Eclipse. Please follow the directions [ here](BuildingTheProject "wikilink") and skip the git clone portion.
+-   VOLTTRON must now be built outside Eclipse. Please follow the directions [here](Building-VOLTTRON "wikilink") and skip the git clone portion.
 -   Right-click on the project name and select Refresh so that Eclipse will pickup the filesystem changes
 -   PyDev must now be pointed at the correct version of Python.
     -   Window-\> Preferences
