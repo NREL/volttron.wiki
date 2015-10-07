@@ -1,4 +1,8 @@
-The Eclipse IDE has a Python plugin which is already installed in the VOLTTRON VM. In order to setup Eclipse outside the VM, download the IDE from: <http://www.eclipse.org/> or through the Software Manager in Linux.
+The only thing that is necessary to create a VOLTTRON agent is a text editor and the shell.  However, we have found that the Eclipse Development Environment (IDE) to be a valuable tool for helping to develop VOLTTRON agents.  You can obtain the latest (MARS as fo 10/7/15) from <http://www.eclipse.org/>.  
+
+## PyDev Plugin
+There is a python plugin for eclipse that makes development much easier.  Install it from the eclipse marketplace.
+
 
 The VOLTTRON code is stored in a git repository. There is a plugin available for Eclipse that makes development more convenient (note: you must have Git [already installed](DevelopmentPrerequisites "wikilink") on the system and have [ built the project](BuildingTheProject "wikilink")):
 
@@ -6,7 +10,7 @@ If your version of Eclipse has the Eclipse Marketplace, find and install EGit an
 
 The project can now be checked out from the repository into Eclipse.
 
-* Open the Git view
+* Open the Git 1. view
 ![Select Git view](files/git-view.png)
 * Clone a Git Repository
 ![Clone existing repo](files/clone-existing.png)
