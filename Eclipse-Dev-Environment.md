@@ -104,7 +104,8 @@ Create a new run configuration entry for the listener agent.
 1. Under Python Run pick "volttron agent.py"
 1. Click on the Arguments tab
  - Change Working Directory to Default
-1. In the Environment tab, click new set the name to AGENT_CONFIG with the value of /home/\<USER\>/git/volttron/examples/ListenerAgent/config
+1. In the Environment tab, click new set the variable to AGENT_CONFIG with the value of /home/\<USER\>/git/volttron/examples/ListenerAgent/config
 ![Pick Python](files/listener-all-vars.png)
-    -   Click Run, this launches the agent
-    -   You should see the agent start to publish and receive its own heartbeat message in the console.
+1. Click Run, this launches the agent
+
+You should see the agent start to publish and receive its own heartbeat message in the console.
