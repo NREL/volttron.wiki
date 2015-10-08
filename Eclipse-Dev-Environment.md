@@ -48,7 +48,7 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 
 1. Choose Window - \> Preferences
 1. Expand the PyDev tree
-1. Select Interpreter-Python
+1. Select Interpreters - \> Python Interpreter
 1. Click New
 1. Click Browse and browse to the pydev-python file located in scripts directory off of the volttron source
 1. Click Ok
