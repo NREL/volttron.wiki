@@ -1,5 +1,6 @@
 Some example agents are included with the platform to help explore its features. 
 
+* [Data Publisher](Data-Publisher)
 * [[ListenerAgent]]
 * [[MultiNodeExample]]
 * [[PingPongAgent]]
