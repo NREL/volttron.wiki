@@ -71,7 +71,11 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 Eclipse should now be configured to use the project's environment.
 
 ## Testing the Installation
+In order to test the installation the VOLTTRON platform must be running.  You can do this either through [the shell](#execute-volttron-platform-from-shell) or [through Eclipse](#execute-volttron-platform-from-shell).
 
+### Execute VOLTTRON Platform from Shell
+
+### Execute VOLTTRON Through Eclipse
 -   Setup a run configuration for the platform
     -   In the Package Explorer view, open the env/bin folder
     -   Create a new Run Configuration
