@@ -35,6 +35,7 @@
 * [Building VOLTTRON] (Building-VOLTTRON)
 * [Example Agents](Example-Agents)
 * [Agent Development](Agent-Development)
+* [Shortcut Scripts] (Scripts)
 * [sMAP Test Server] (sMAP-Test-Instance)
 * __VIP__
  * [VIP - VOLTTRON Interconnect Protocol](VIP)
@@ -44,7 +45,6 @@
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
 * [Deployment Walkthrough](Deployment-Walkthrough)
-* [Shortcut Scripts] (Scripts)
 * [Create New Historian Agent] (Develop-Historian-Agent)
 * [Create New Driver Agent] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse) 
