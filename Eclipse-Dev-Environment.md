@@ -78,15 +78,21 @@ In order to test the installation the VOLTTRON platform must be running.  You ca
 ### Execute VOLTTRON Platform from Shell
 
 ### Execute VOLTTRON Platform from Eclipse
--   Setup a run configuration for the platform
-    -   In the Package Explorer view, open the env/bin folder
-    -   Create a new Run Configuration
-    -   On the menu bar, pick Run -\> Run Configurations...
-    -   Create a new configuration and choose env/bin/volttron for the Main Module
-![Pick Python](files/volttron-pick-main.png)
-    -   Click on the Argument tab
-    -   Change Working Directory to Default
-    -   Click Run, this launches the platform. If the run does not succeed, click the all stop icon (two red boxes overlaid) on the console and then retry.
+1. Click Run -\> Run Configuration from the Eclipse Main Menu
+1. Click the New Launch Configuration button 
+![New Launch Configuration](files/new-python-run.png)
+
+1. Change the name and select the main module volttron/platform/main.py
+![Main Module](files/volttron-pick-main.png)
+
+1. Click the Arguments Tab add '-vv --developer-mode' as in the following image.
+- Change Working Directory to Default
+![Arguments](files/volttron-main-args.png)
+
+1. Click Run.  The following image displays the output of a successfully started platform
+![Successful Start](files/run-results.png)
+
+### Start Listener Agent
 -   Setup a run configuration for the ListenerAgent
     -   In the Package Explorer view, open Agents -\> ListenerAgent --\> listener
     -   Righ-click on agent.py and select Run As -\> Python Run (this will create a run configuration but fail)
