@@ -1,22 +1,12 @@
-[Available Test Instance of sMAP](sMAP-Test-Instance)
+This historian allows VOLTTRON data to be published to an sMAP server. This replaces the DataLogger functionality of V2.0 as well as the capability of 2.0 drivers to publish directly to sMAP.
 
-The previous version of the DataLogger automatically created the sMAP source if it did not exist. The new sMAP historian does not use sMAP libraries so this step must be done manually.
+To configure this historian the following must be in the config file. This file is setup to point at the [available Test Instance of sMAP](sMAP-Test-Instance). For reliable storage, please setup your own instance.
 
-Create an smap.ini file such as this:
+    {
+        "agentid": "smap_historian",
+        "source": "MyTestSource",
+        "archiver_url": "http://smap-test.cloudapp.net",
+        "key": "LEq1cEGc04RtcKX6riiX7eaML8Z82xEgQrp7"
+    }
 
-    [report 0]
-    ReportDeliveryLocation = \<URL\>/backend/add/\<KEY\>
-
-    [/]
-    type = Collection
-    uuid = SOME_UUID
-    Metadata/SourceName = SOURCE_NAME
-
-    [/test]
-    type = smap.driver.BaseDriver
-    Metadata/Instrument/Manufacturer = sMAP Implementer Forum
-    StartVal = 10
-
-Then start smap with: twistd -n smap smap.ini
-
-Let it run enough to publish some data then stop. You can now use the source for your smap historian.
+That's it! With this configuration, data will be pulled off the message bus and published to your sMAP server.
