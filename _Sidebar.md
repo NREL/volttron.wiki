@@ -28,7 +28,7 @@
 * ...
 
 ##### Examples
-* [VOLTTRON Management Demo](VOLTTRON-Central-Demo)
+* [VOLTTRON Central Demo](VOLTTRON-Central-Demo)
 * [Example Agents](Example-Agents)
 
 ##### Developers
