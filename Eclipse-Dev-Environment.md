@@ -18,19 +18,19 @@ If your version of Eclipse does not have the marketplace follow these [[instruct
 
 The project can now be checked out from the repository into Eclipse.
 
-# Open the Git 1. view
+1. Open the Git 1. view
 ![Select Git view](files/git-view.png)
-# Clone a Git Repository
+1. Clone a Git Repository
 ![Clone existing repo](files/clone-existing.png)
-# Fill out the URI: https://github.com/VOLTTRON/volttron
+1. Fill out the URI: https://github.com/VOLTTRON/volttron
 ![Clone existing repo](files/select-repo.png)
-# Select 3.x branch for latest release ** master for latest stable version **
+1. Select 3.x branch for latest release ** master for latest stable version **
 ![Clone existing repo](files/select-branch.png)
-# Import the cloned repository as a general project
+1. Import the cloned repository as a general project
 ![Import project](files/import-project.png)
-# Pick a project name (default volttron) and hit Finish
+1. Pick a project name (default volttron) and hit Finish
 ![Finish import](files/finish-import.png)
-# Switch to the PyDev perspective
+1. Switch to the PyDev perspective
 
 -   VOLTTRON must now be built outside Eclipse. Please follow the directions [here](Building-VOLTTRON "wikilink") and skip the git clone portion.
 -   Right-click on the project name and select Refresh so that Eclipse will pickup the filesystem changes
