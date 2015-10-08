@@ -26,8 +26,10 @@ The project can now be checked out from the repository into Eclipse.
 
 1. Fill out the URI: https://github.com/VOLTTRON/volttron
 ![Clone existing repo](files/select-repo.png)
-1. Select 3.x branch for latest release _master for latest stable version_
+
+1. Select 3.x branch for latest release **master for latest stable version**
 ![Clone existing repo](files/select-branch.png)
+
 1. Import the cloned repository as a general project
 ![Import project](files/import-project.png)
 1. Pick a project name (default volttron) and hit Finish
