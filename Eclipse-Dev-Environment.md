@@ -53,7 +53,7 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 1. Click Browse and browse to the pydev-python file located in scripts directory off of the volttron source
 1. Click Ok
 
-![Pick Python](files/pick-python.png)
+![Pick Python](files/pydev-python.png)
 
     -   Select All, then Hit Ok
 ![Pick Python](files/confirm-python.png)
