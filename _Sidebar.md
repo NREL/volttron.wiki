@@ -29,10 +29,11 @@
 
 ##### Examples
 * [VOLTTRON Management Demo](VOLTTRON-Central-Demo)
+* [Example Agents](Example-Agents)
 
 ##### Developers
 * [Building VOLTTRON] (Building-VOLTTRON)
-* [Example Agents](ExampleAgents)
+* [Example Agents](Example-Agents)
 * [Agent Development](AgentDevelopment)
 * [sMAP Test Server] (sMAP-Test-Instance)
 * __VIP__
