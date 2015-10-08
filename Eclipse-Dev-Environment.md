@@ -18,8 +18,9 @@ If your version of Eclipse does not have the marketplace follow these [[instruct
 
 The project can now be checked out from the repository into Eclipse.
 
-1. Open the Git 1. view
+1. Open the Git view
 ![Select Git view](files/git-view.png)
+
 1. Clone a Git Repository
 ![Clone existing repo](files/clone-existing.png)
 1. Fill out the URI: https://github.com/VOLTTRON/volttron
