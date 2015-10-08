@@ -86,8 +86,7 @@ In order to test the installation the VOLTTRON platform must be running.  You ca
 ![Main Module](files/volttron-pick-main.png)
 
 1. Click the Arguments Tab add '-vv --developer-mode' as in the following image.
-
-- Change Working Directory to Default
+ - Change Working Directory to Default
 ![Arguments](files/volttron-main-args.png)
 
 1. Click Run.  The following image displays the output of a successfully started platform
