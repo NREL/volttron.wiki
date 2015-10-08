@@ -56,7 +56,7 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 ![Pick Python](files/pick-python.png)
 
     -   Select All, then Hit Ok
-![Pick Python](files/confirm-python.png)
+![Pick Python](files/select-path.png)
     -   You may need to redo this after a platform update and buildout
 -   In the Project/PackageExplorer view on the left, right-click on the project, PyDev-\> Set as PyDev Project
 -   Switch to the PyDev perspective (if it has not already switched), Window -\> Open Perspective -\> PyDev
