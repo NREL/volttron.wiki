@@ -1,8 +1,20 @@
-* See a list of platforms being managed (will be there as soon as threading is resolved)
-* Platform status	
-  *   Overall status of host machine 
-  *    CPU, RAM, HD space
-  *    VOLTTRON Platform status
+# Agent Introduction
+
+The VOLTTRON Central Agent is responsible for controlling multiple VOLTTRON instances through a single interfaces.  The VOLTTRON instances can be either local or remote.  VOLTTRON Central provides a web based interface to our JSON based web api.  Both the web api and the interface are serviced through the VOLTTRON Central agent.  There is a [VOLTTRON Central Demo](VOLTTRON-Central-Demo) that will allow you to quickly setup and see the current offerings of the interface.  VOLTTRON Central will allow you to
+
+* See a list of platforms being managed.
+* Add and Remove platforms.
+* Install, Start and Stop agents to the registered platforms.
+* Create graphs from the historians based upon the points.
+
+## Configuration
+
+## Agent Execution
+
+ * Platform status	
+  * Overall status of host machine 
+  * CPU, RAM, HD space
+  * VOLTTRON Platform status
     * # Num of agents installed, running, stopped (error, expected)
   * Restricted - # moved onto platform
   * Status of service agents
