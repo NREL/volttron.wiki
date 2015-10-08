@@ -97,6 +97,7 @@ In order to test the installation the VOLTTRON platform must be running.  You ca
 The listener agent will listen to the message bus for any published messages.  It will also publish a heartbeat message ever 10 seconds (by default).
 
 Create a new run configuration entry for the listener agent.
+
 1. In the Package Explorer view, open Agents -\> ListenerAgent --\> listener
 1. Righ-click on agent.py and select Run As -\> Python Run (this will create a run configuration but fail)
 1. On the menu bar, pick Run -\> Run Configurations...
