@@ -1,6 +1,7 @@
 VOLTTRON Central is a platform management web application that allows platforms to communicate and to be managed from a centralized server.  This agent alleviates the need to ssh into independent nodes in order to manage them.  The demo will start up 3 different instances of VOLTTRON with 3 historians and different agents on each host.  The following entries will help to navigate around the VOLTTRON Central interface.
 
 - [Running the Demo](#running-the-demo)
+- [Stopping the Demo](#stopping-the-demo)
 - [The Login](#login)
 - [Logging Out](#logout)
 - [Platforms Screen](#platforms-screen)
@@ -30,6 +31,13 @@ Upon completion a browser window (opened to http://localhost:8080/) should be op
 1. Type 'Platform 1' in the name parameter and paste the first platforms ipc address that you copied from step 2.
  - The Platform 1 should show up in the list of platforms on this page.
 1. Repeat step 4 for the other 2 platforms.
+
+### Stopping the Demo
+Once you have completed your walk through of the different elements of the VOLTTRON Central demo you can stop the demos by executing
+
+    ./scripts/management-service-demo/stop-platforms.sh
+
+Once the demos is complete you may wish to see the [VOLTTRON Central](VOLTTRON-Central) page for more details on how to configure the agent for your specific use case.
 
 ### Login
 To login to the Management Platform, navigate in a browser to localhost:8080, and enter the username and password on the login screen.
