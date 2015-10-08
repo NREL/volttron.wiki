@@ -41,17 +41,17 @@ The project can now be checked out from the repository into Eclipse.
 1. Switch to the PyDev perspective
 
 ## Build VOLTTRON
-Continue the installation process by opening a command shell.  Make the current directory the root of your cloned VOLTTRON directory.  Follow the instructions in our [Building VOLTTRON](Building-VOLTTRON) section of the wiki and then continue below.
+Continue the setup process by opening a command shell.  Make the current directory the root of your cloned VOLTTRON directory.  Follow the instructions in our [Building VOLTTRON](Building-VOLTTRON) section of the wiki and then continue below.
 
 ## Linking Eclipse and the VOLTTRON Python Environment
--   VOLTTRON must now be built outside Eclipse. Please follow the directions [here](Building-VOLTTRON "wikilink") and skip the git clone portion.
--   Right-click on the project name and select Refresh so that Eclipse will pickup the filesystem changes
--   PyDev must now be pointed at the correct version of Python.
-    -   Window-\> Preferences
-    -   Expand PyDev
-    -   Select Interpreter-Python
-    -   Hit New
-    -   Hit Browse and browse to the pydev-python file located in scripts directory off of the volttron source.  Then hit Ok
+From the Eclipse IDE right click on the project name and select Refresh so eclipse will be aware of the file system changes.  The next step will define the python version that PyDev will use for VOLTTRON
+
+1. Choose Window - \> Preferences
+1. Expand the PyDev tree
+1. Select Interpreter-Python
+1. Click New
+1. Click Browse and browse to the pydev-python file located in scripts directory off of the volttron source
+1. Click Ok
 
 ![Pick Python](files/pick-python.png)
 
