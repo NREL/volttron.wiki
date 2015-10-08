@@ -22,7 +22,7 @@ execute the script
 
 Upon completion a browser window (opened to http://localhost:8080/) should be opened with a login prompt and the shell should look like the following image.
 
-!![Run VC Demo](files/vc-run-demo.png)
+![Run VC Demo](files/vc-run-demo.png)
 
 1. Log into the front page using credentials admin/admin. 
 1. From the console window copy the first platform address from the shell.
