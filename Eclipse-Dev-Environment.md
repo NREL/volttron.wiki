@@ -77,6 +77,14 @@ Eclipse should now be configured to use the project's environment.
 In order to test the installation the VOLTTRON platform must be running.  You can do this either through [the shell](#execute-volttron-platform-from-shell) or [through Eclipse](#execute-volttron-platform-from-eclipse).
 
 ### Execute VOLTTRON Platform from Shell
+1. Open a console and cd into the root of the volttron repository.
+1. Execute 
+    . env/bin/activate
+1. Execute
+    volttron -vv --developer-mode
+![Execute VOLTTRON in Shell](files/volttron-console.png)
+
+You now have a running VOLTTRON logging to standard out.  The next step to verifying the installation is to [start a listeneragent](#start-a-listeneragent).
 
 ### Execute VOLTTRON Platform from Eclipse
 1. Click Run -\> Run Configuration from the Eclipse Main Menu
