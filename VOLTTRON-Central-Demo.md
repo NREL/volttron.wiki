@@ -1,3 +1,17 @@
+VOLTTRON Central is a platform management web application that allows platforms to communicate and to be managed from a centralized server.  This agent alleviates the need to ssh into independent nodes in order to manage them.  The demo will start up 3 different instances of VOLTTRON with 3 historians and different agents on each host.  The following entries will help to navigate around the VOLTTRON Central interface.
+
+- [Running the Demo](#running-the-demo)
+- [The Login](#login)
+- [Logging Out](#logout)
+- [Platforms Screen](#platforms-screen)
+- [Register new Platform](#register-new-platform)
+- [Deregister Platform](#deregister-platform)
+- [Platform View](#platform-view)
+ - [Start and Stop Agents](#start-and-stop-agents)
+ - [Add Chart](#add-chart)
+ - [Edit Chart](#edit-chart)
+
+## Runnning the Demo
 After [building VOLTTRON](Building-VOLTTRON), open a shell with the current directory the root of the volttron repository.  Activate the shell 
 
     . env/bin/activate
@@ -6,18 +20,16 @@ execute the script
 
     ./volttron/scripts/management-service-demo/run-demo
 
-Upon completion a browser window should be opened with a login prompt and the shell should look like the following image.
+Upon completion a browser window (opened to http://localhost:8080/) should be opened with a login prompt and the shell should look like the following image.
 
 !![Run VC Demo](files/vc-run-demo.png)
 
 1. Log into the front page using credentials admin/admin. 
 1. From the console window copy the first platform address from the shell.
 1. In the upper right of the browser window, click Platforms, then click Register Platform.
-![Register New Platform](files/register-new-platform-authorization.png)
-* Open another tab to: http://localhost:8080/register-platforms.html
-* Paste the token into Auth Token
-* Click Register Platform 1, 2, and 3
- * Go back to the first page, the platforms should now be listed
+1. Type 'Platform 1' in the name parameter and paste the first platforms ipc address that you copied from step 2.
+ - The Platform 1 should show up in the list of platforms on this page.
+1. Repeat step 4 for the other 2 platforms.
 
 ### Login
 To login to the Management Platform, navigate in a browser to localhost:8080, and enter the username and password on the login screen.
@@ -45,7 +57,7 @@ Use the Platform View to manage a specific VOLTTRON Platform. This includes inst
 ### Install Agent
 To install a new agent, all you need is the agent’s wheel file. Click on the button  To upload the wheel file used to install the agent.
 
-### Start/Stop Agents
+### Start and Stop Agents
 To Start or Stop an Agent, click on the button as shown in the figure. If the agent is running, its PID will be displayed.
 ![Start Agent Button](files/start-agent.png)
 
