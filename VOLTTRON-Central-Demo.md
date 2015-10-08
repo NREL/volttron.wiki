@@ -11,7 +11,7 @@ VOLTTRON Central is a platform management web application that allows platforms 
  - [Add Chart](#add-chart)
  - [Edit Chart](#edit-chart)
 
-## Runnning the Demo
+## Running the Demo
 After [building VOLTTRON](Building-VOLTTRON), open a shell with the current directory the root of the volttron repository.  Activate the shell 
 
     . env/bin/activate
