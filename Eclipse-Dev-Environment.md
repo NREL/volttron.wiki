@@ -53,12 +53,13 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 1. Click New
 1. Click Browse and browse to the pydev-python file located in scripts directory off of the volttron source
 1. Click Ok
-
 ![Pick Python](files/pick-python.png)
 
 1. Select All, then uncheck the VOLTTRON root like the picture below
 ![Pick Python](files/select-path.png)
+
 1. Click Ok
+
 * **You may need redo this stage after platform updates**
 
 ## Make Project a PyDev Project
