@@ -3,9 +3,9 @@
 The VOLTTRON Central Agent is responsible for controlling multiple VOLTTRON instances through a single interfaces.  The VOLTTRON instances can be either local or remote.  VOLTTRON Central provides a web based interface to our JSON based web api.  Both the web api and the interface are serviced through the VOLTTRON Central agent.  There is a [VOLTTRON Central Demo](VOLTTRON-Central-Demo) that will allow you to quickly setup and see the current offerings of the interface.  VOLTTRON Central will allow you to
 
 * See a list of platforms being managed.
-* Add and Remove platforms.
-* Install, Start and Stop agents to the registered platforms.
-* Create graphs from the historians based upon the points.
+* Add and remove platforms.
+* Install, start and stop agents to the registered platforms.
+* Create dynamic graphs from the historians based upon points.
 
 ## Configuration
 
