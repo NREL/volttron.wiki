@@ -8,7 +8,7 @@ The only thing that is necessary to create a VOLTTRON agent is a text editor and
 - [Testing the Installation](#testing-the-installation)
   - [Execute VOLTTRON Through Shell](#execute-volttron-platform-from-shell)
   - [Execute VOLTTRON Through Eclipse](#execute-volttron-platform-from-eclipse)
-  - [Start a ListenerAgen](#start-a-listeneragent)
+  - [Start a ListenerAgent](#start-a-listeneragent)
 
 ## PyDev Plugin
 Installing the PyDev plugin from the Eclipse Market place There is a python plugin for eclipse that makes development much easier.  Install it from the eclipse marketplace.
@@ -93,7 +93,7 @@ In order to test the installation the VOLTTRON platform must be running.  You ca
 1. Click Run.  The following image displays the output of a successfully started platform
 ![Successful Start](files/run-results.png)
 
-### Start a Listener Agent
+### Start a ListenerAgent
 The listener agent will listen to the message bus for any published messages.  It will also publish a heartbeat message ever 10 seconds (by default).
 
 Create a new run configuration entry for the listener agent.
