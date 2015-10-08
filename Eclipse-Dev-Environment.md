@@ -2,7 +2,8 @@ The only thing that is necessary to create a VOLTTRON agent is a text editor and
 
 - [Install PyDev Plugin](#pydev-plugin)
 - [Clone the VOLTTRON Source](#cloning-the-source-code)
-- [Build VOLTTRON](Building-Volttron)
+- [Build VOLTTRON](#build-volttron)
+- [Link Eclipse to VOLTTRON Python Environment](#linking-eclipse-and-the-volttron-python-environment)
 
 ## PyDev Plugin
 Installing the PyDev plugin from the Eclipse Market place There is a python plugin for eclipse that makes development much easier.  Install it from the eclipse marketplace.
@@ -39,6 +40,10 @@ The project can now be checked out from the repository into Eclipse.
 
 1. Switch to the PyDev perspective
 
+## Build VOLTTRON
+Continue the installation process by opening a command shell.  Make the current directory the root of your cloned VOLTTRON directory.  Follow the instructions in our [Building VOLTTRON](Building-VOLTTRON) section of the wiki and then continue below.
+
+## Linking Eclipse and the VOLTTRON Python Environment
 -   VOLTTRON must now be built outside Eclipse. Please follow the directions [here](Building-VOLTTRON "wikilink") and skip the git clone portion.
 -   Right-click on the project name and select Refresh so that Eclipse will pickup the filesystem changes
 -   PyDev must now be pointed at the correct version of Python.
