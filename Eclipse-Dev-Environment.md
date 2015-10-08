@@ -6,7 +6,8 @@ The only thing that is necessary to create a VOLTTRON agent is a text editor and
 - [Link Eclipse to VOLTTRON Python Environment](#linking-eclipse-and-the-volttron-python-environment)
 - [Make Project a PyDev Project](#make-project-a-pydev-project)
 - [Testing the Installation](#testing-the-installation)
-
+  - [Execute VOLTTRON Through Shell](execute-volttron-platform-from-shell)
+  - [Execute VOLTTRON Through Eclipse](execute-volttron-platform-from-eclipse)
 ## PyDev Plugin
 Installing the PyDev plugin from the Eclipse Market place There is a python plugin for eclipse that makes development much easier.  Install it from the eclipse marketplace.
 
@@ -71,11 +72,11 @@ From the Eclipse IDE right click on the project name and select Refresh so eclip
 Eclipse should now be configured to use the project's environment.
 
 ## Testing the Installation
-In order to test the installation the VOLTTRON platform must be running.  You can do this either through [the shell](#execute-volttron-platform-from-shell) or [through Eclipse](#execute-volttron-platform-from-shell).
+In order to test the installation the VOLTTRON platform must be running.  You can do this either through [the shell](#execute-volttron-platform-from-shell) or [through Eclipse](#execute-volttron-platform-from-eclipse).
 
 ### Execute VOLTTRON Platform from Shell
 
-### Execute VOLTTRON Through Eclipse
+### Execute VOLTTRON Platform from Eclipse
 -   Setup a run configuration for the platform
     -   In the Package Explorer view, open the env/bin folder
     -   Create a new Run Configuration
