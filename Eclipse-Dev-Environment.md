@@ -27,13 +27,15 @@ The project can now be checked out from the repository into Eclipse.
 1. Fill out the URI: https://github.com/VOLTTRON/volttron
 ![Clone existing repo](files/select-repo.png)
 
-1. Select 3.x branch for latest release **master for latest stable version**
+1. Select 3.x branch for latest release (**master for latest stable version**)
 ![Clone existing repo](files/select-branch.png)
 
 1. Import the cloned repository as a general project
 ![Import project](files/import-project.png)
+
 1. Pick a project name (default volttron) and hit Finish
 ![Finish import](files/finish-import.png)
+
 1. Switch to the PyDev perspective
 
 -   VOLTTRON must now be built outside Eclipse. Please follow the directions [here](Building-VOLTTRON "wikilink") and skip the git clone portion.
