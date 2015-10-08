@@ -1,8 +1,18 @@
-After building the platform, run the script:
-   volttron/scripts/management-service-demo/run-demo
+After [building VOLTTRON](Building-VOLTTRON), open a shell with the current directory the root of the volttron repository.  Activate the shell 
 
-* This should start 3 platforms and launch the browser.
-* Log into the front page. Open the "Console" link on the bottom and copy the value for "authorization"
+    . env/bin/activate
+
+execute the script
+
+    ./volttron/scripts/management-service-demo/run-demo
+
+Upon completion a browser window should be opened with a login prompt and the shell should look like the following image.
+
+!![Run VC Demo](files/vc-run-demo.png)
+
+1. Log into the front page using credentials admin/admin. 
+1. From the console window copy the first platform address from the shell.
+1. In the upper right of the browser window, click Platforms, then click Register Platform.
 ![Register New Platform](files/register-new-platform-authorization.png)
 * Open another tab to: http://localhost:8080/register-platforms.html
 * Paste the token into Auth Token
