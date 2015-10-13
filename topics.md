@@ -5,8 +5,8 @@ Agents in VOLTTRON(tm) communicate with each other using a publish/subscribe mec
 
 While this flexibility is powerful, it also could also lead to confusion if some standard is not followed. The current conventions for communicating in the VOLTTRON are:
 
--   -   Topics and subtopics follow the format: topic/subtopic/subtopic
-    -   Subscribers can subscribe to any and all levels. Subscriptions to "topic" will include messages for the base topic and all subtopics. Subscriptions to "topic/subtopic1" will only receive messages for that subtopic and any children subtopics. Subscriptions to empty string ("") will receive ALL messages. This is not recommended.
+- Topics and subtopics follow the format: topic/subtopic/subtopic
+- Subscribers can subscribe to any and all levels. Subscriptions to "topic" will include messages for the base topic and all subtopics. Subscriptions to "topic/subtopic1" will only receive messages for that subtopic and any children subtopics. Subscriptions to empty string ("") will receive ALL messages. This is not recommended.
     -   All agents should subscribe to the "platform" topic. This is the topic the VOLTTRON will use to send messages to agents, such as "shutdown".
 
 Agents should set the "From" header. This will allow agents to filter on the "To" message sent back. This is especially useful for requests to the ArchiverAgent so agents do not receive replies not meant for their request.
