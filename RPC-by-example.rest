@@ -12,10 +12,10 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
     Basic example:
 
         import gevent
-        from volttron.platform.agent.vipagent import RPCAgent
-        rpc = RPCAgent(vip_address)
-        gevent.spawn(rpc.run).join(0)
-        rpc.rpc_call(peer, method, args, kwargs).get(timeout=10)
+        from volttron.platform.vip.agent import Agent
+        agent = Agent(address=vip_address)
+        gevent.spawn(agent.core.run).join(0)
+        agent.vip.rpc.call(peer, method, args, kwargs).get(timeout=10)
 
     This module contains a working example that queries the control service.
     '''
@@ -28,7 +28,7 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
     import gevent
 
     from volttron.platform.jsonrpc import RemoteError
-    from volttron.platform.agent.vipagent import RPCAgent
+    from volttron.platform.vip.agent import Agent
 
 
     # Connect to platform VIP socket
@@ -36,22 +36,22 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
     abstract = sys.platform.startswith('linux')
     path = os.path.expanduser(os.path.expandvars(home))
     vip_address = 'ipc://%s%s' % ('@' if abstract else '', path)
-    rpc = RPCAgent(vip_address)
+    agent = Agent(address=vip_address)
 
     # Start agent loop in new Greenlet and yield to it to allow it to connect
-    greenlet = gevent.spawn(rpc.run)
+    greenlet = gevent.spawn(agent.core.run)
     greenlet.join(0)   # or gevent.sleep(0)
 
     # Make RPC calls till the cows come home!
-    asyncresult = rpc.rpc_call('control', 'list_agents')
+    asyncresult = agent.vip.rpc.call('control', 'list_agents')
     print('Agent list:', asyncresult.get(timeout=10))
 
-    asyncresult = rpc.rpc_call(
+    asyncresult = agent.vip.rpc.call(
         'control', 'agent_status', ['01234567-89ab-cdef-0123-456789abcdef'])
     print('Agent status:', asyncresult.get(timeout=10))
 
     try:
-        asyncresult = rpc.rpc_call(
+        asyncresult = agent.vip.rpc.call(
             'control', 'tag_agent',
             ['01234567-89ab-cdef-0123-456789abcdef'], {'tag': 'one'})
         asyncresult.get(timeout=10)
