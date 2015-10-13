@@ -62,7 +62,6 @@
 
 * [Established Topics](topics)
 * [Working with the Actuator Agent](ActuatorAgent)
-* [Working with the RTU Controller](ControllerAccess)
 * [Logging](Logging)
 * [Multi-Node Communication] (MultiBuildingMessaging)
 
