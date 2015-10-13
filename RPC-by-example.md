@@ -42,15 +42,21 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
     greenlet = gevent.spawn(agent.core.run)
     greenlet.join(0)   # or gevent.sleep(0)
 
-    # Make RPC calls till the cows come home!
+    # The function 'list_agents' is being called on the remote agent 
+    # with the identity 'control' with no parameters.
     asyncresult = agent.vip.rpc.call('control', 'list_agents')
     print('Agent list:', asyncresult.get(timeout=10))
 
+    # The function 'list_agents' is being called on the remote agent 
+    # with the identity 'control' with sequential arguments.
     asyncresult = agent.vip.rpc.call(
         'control', 'agent_status', ['01234567-89ab-cdef-0123-456789abcdef'])
     print('Agent status:', asyncresult.get(timeout=10))
 
     try:
+        # The function 'tag_agent' is being called on the remote agent 
+        # with the identity 'control' and passing both sequential and key
+        # word arguments for that function.
         asyncresult = agent.vip.rpc.call(
             'control', 'tag_agent',
             ['01234567-89ab-cdef-0123-456789abcdef'], {'tag': 'one'})
