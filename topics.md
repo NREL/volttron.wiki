@@ -16,9 +16,13 @@ Topics
 
 ### In VOLTTRON
 
--   -   platform - Base topic used by the platform to inform agents of platform events
-    -   platform/shutdown - General shutdown command. All agents should exit upon receiving this. Message content will be a reason for the shutdown
-    -   platform/shutdown\_agent - This topic will provide a specific agent id. Agents should subscribe to this topic and exit if the id in the message matches their id.
+- platform - Base topic used by the platform to inform agents of platform events
+ -  platform/shutdown - General shutdown command. All agents should exit upon receiving this. Message content will be a reason for the shutdown
+ - platform/shutdown\_agent - This topic will provide a specific agent id. Agents should subscribe to this topic and exit if the id in the message matches their id.
+
+- devices - Base topic for data being published by drivers
+- datalogger - Base topic for agents wishing to record time series data 
+- record  - Base topic for agents to record data in an arbitrary format.
 
 ### Controller Agent Topics
 
