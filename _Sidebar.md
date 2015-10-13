@@ -36,6 +36,7 @@
 * [Example Agents](Example-Agents)
 * [Agent Development](Agent-Development)
 * [Shortcut Scripts] (Scripts)
+* [VOLTTRON Conventions] (Conventions)
 * [sMAP Test Server] (sMAP-Test-Instance)
 * __VIP__
  * [VIP - VOLTTRON Interconnect Protocol](VIP)
