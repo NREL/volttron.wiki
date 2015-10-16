@@ -6,10 +6,26 @@ In the first, the agent periodically retrieves information about a specific area
 
 The second mode of operation is on demand. An agent may specifically request weather data for an area by posting a message on the "*weather/request*" topic. The agents message includes the identifying information about the area (region/city, or zip code) which is used in the request to Weather Underground. The Weather Agent replies on the "weather/response" topic (to avoid confusion with agents subscribing to the periodic posts). As with the first mode of operation, the agent making the request can subscribe to the "*weather/response/all*" subtopic, "*weather/response/&lt;subtopic&gt;/all*", or "*weather/response/&lt;subtopic&gt;/&lt;field&gt;*" topics to receive the response data from the Weather Agent. Agents making requests must have the requesterID header set.
 
+## 3.0 Agent Example
+To make a request of the weather agent.
+```
+Python 2.7.6 (default, Jun 22 2015, 17:58:13) 
+[GCC 4.8.2] on linux2
+Type "help", "copyright", "credits" or "license" for more information.
+>>> from volttron.platform.vip.agent import *
+>>> a = Agent()
+>>> import gevent
+>>> gevent.spawn(a.core.run).join(0)
+>>> a.vip.pubsub.publish('pubsub', 'weather/request', headers={'requesterID': 'agentid'}, message={'zipcode': '99336'}).get(timeout=10)
+```
+
+```
+
     headers = {}
     headers[headers_mod.REQUESTER_ID] = agent_id
     msg = {"zipcode": "99352"}
     self.publish_json('weather/request', headers, msg)
+```
 
 **Make sure you get your own API Key from Weather Underground before using the weather agent.**
 
