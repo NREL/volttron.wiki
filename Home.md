@@ -6,6 +6,8 @@ This wiki documents the latest release of VOLTTRON™ 3.0. The documentation for
 * [VOLTTRON 1.x Wiki](https://github.com/VOLTTRON/volttron1.2/wiki)
 * [VOLTTRON 2.x Wiki](https://github.com/VOLTTRON/VOLTTRON-DEPRECATED-2/wiki)
 
+This wiki is being updated for 3.0. If you encounter any problems, please file a Git issue.
+
 For differences between v2.x and v3.x, please see [VOLTTRON 2.x to 3.x migration](2.x-to 3.x-Migration)
 ***
 
