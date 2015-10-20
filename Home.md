@@ -32,7 +32,7 @@ The main features of the VOLTTRON platform are:
 
 **Please note**, the User Guide is in the process of being updated to reflect the changes for VOLTTRON 3.0. Additionally, see the [QuickStart](VOLTTRON-Development-Quick-Start "wikilink") page.
 
-If you are new to VOLTTRON, please take a look at the [VOLTTRON User's Guide](http://transactionalnetwork.pnnl.gov/documents/PNNL-23879.pdf) for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
+If you are new to VOLTTRON, please take a look at the VOLTTRON User's Guide for instructions on how to get started. This guide will walk you through getting the code, configuration, and running an example agent application.
 
 ## Contributor Documentation
 
