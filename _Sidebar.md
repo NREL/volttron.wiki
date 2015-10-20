@@ -42,6 +42,7 @@
  * [VIP - VOLTTRON Interconnect Protocol](VIP)
  * [[RPC by example]]
  * [VIP - Known Identities](VIP-Known-Identities)
+ * [VIP - Authentication](VIP-Authentication)
 
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
