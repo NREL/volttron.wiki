@@ -14,8 +14,8 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
 
 ### Create Agent Code
 
--   In tester, create a file called "`__init__.py`" which tells Python to treat this folder as a package
--   In the tester package folder, create the file agent.py
+-   In tester, create a file called `__init__.py` which tells Python to treat this folder as a package
+-   In the tester package folder, create the file `agent.py`
 -   Create a class called TestAgent
     -   Import the packages and classes we will need:
 
