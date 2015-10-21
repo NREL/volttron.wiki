@@ -26,8 +26,8 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
     from volttron.platform.vip.agent import Agent, PubSub
     from volttron.platform.agent import utils
 
--   -   This agent will extend BaseAgent to get all the default functionality
-    -   Since we want to publish we will use the PublishMixin. Mixins should be put first in the class definition
+ -   This agent will extend BaseAgent to get all the default functionality
+    -   Since we want to publish we will import the PubSub module
 
 <!-- -->
 
