@@ -33,11 +33,14 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
 
     class TestAgent(Agent):
 
--   We don't need to add anything to the Agent <u>init</u> method so we will not create our own
+-   Create an init method to deal with creating the agent and getting the config file later
+
+        def __init__(self, config_path, **kwargs):
+            super(TestAgent, self).__init__(**kwargs)
 
 #### Setting up a Subscription
 
-We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ PubSub](SubscriptionMatching "wikilink") package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
+We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ PubSub](SubscriptionMatching) package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
 
 
         @PubSub.subscribe('pubsub', 'heartbeat/listeneragent')
@@ -50,9 +53,7 @@ Our agent will need to be able to parse arguments being passed on the command li
 
     def main(argv=sys.argv):
         '''Main method called by the platform.'''
-        utils.vip_main(TestAgent,
-                       description='Test Agent',
-                       argv=argv)
+        utils.vip_main(TestAgent)
 
 
     if __name__ == '__main__':
@@ -101,7 +102,7 @@ For TestAgent,
 ### Agent Directory
 At this point, the contents of the TestAgent directory should look like:
 
-    Agents/TestAgent/
+    applications/TestAgent/
     ├── setup.py
     ├── testagent.config
     └── tester
@@ -120,16 +121,16 @@ From the project directory, activate the VOLTTRON environment with:
 
 Then call:
 
-`volttron-pkg package Agents/TestAgent`
+`volttron-pkg package applications/TestAgent`
 
-By default, this creates a wheel file in "/tmp/volttron_wheels". Next, we add our configuration file to this package with:
+By default, this creates a wheel file in the VOLTTRON_HOME directory (~/.volttron by default) in the `packaged` dreictory. Next, we add our configuration file to this package with:
 
-`volttron-pkg configure /tmp/volttron_wheels/testeragent-0.1-py2-none-any.whl Agents/TestAgent/testagent.config`
+`volttron-pkg configure ~/.volttron/packaged/testeragent-0.1-py2-none-any.whl applications/TestAgent/testagent.config`
 
 ### Installing the Agent
 Now we must install it into the platform. Use: 
 
-`volttron-ctl install /tmp/volttron_wheels/testeragent-0.1-py2-none-any.whl`
+`volttron-ctl install ~/.volttron/packaged/testeragent-0.1-py2-none-any.whl`
 
 ### Testing the Agent
 
