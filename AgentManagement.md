@@ -8,11 +8,11 @@ The "volttron-pkg" command is used for packaging and configuring agents. It is n
 
 To create an agent package, call `volttron-pkg <Agent Dir>`. 
 
-For instance: `volttron-pkg package Agents/ListenerAgent`
+For instance: `volttron-pkg package examples/ListenerAgent`
 
-The `package` command uses the setup.py in the agent directory to create the package. The name and version number portion of the Wheel filename come from this. The resulting wheels are created at "/tmp/volttron_wheels". 
+The `package` command uses the setup.py in the agent directory to create the package. The name and version number portion of the Wheel filename come from this. The resulting wheels are created at "~/.volttron/packaged". 
 
-For example: `/tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl`.
+For example: `~/.volttron/packaged/listeneragent-0.1-py2-none-any.whl`.
 
 # Agent Configuration
 
