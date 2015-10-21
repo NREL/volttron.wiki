@@ -40,7 +40,7 @@ Additional details about the commands used in this walkthrough are at: [AgentMan
 
 #### Setting up a Subscription
 
-We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the [ PubSub](SubscriptionMatching) package, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
+We will set our agent up to listen to heartbeat messages (published by ListenerAgent). Using the PubSub  decorator, we declare we want to match all topics which start with "heartbeat/listeneragent". This will give us all heartbeat messages from all listeneragents but no others.
 
 
         @PubSub.subscribe('pubsub', 'heartbeat/listeneragent')
