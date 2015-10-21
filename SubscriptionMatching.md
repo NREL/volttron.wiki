@@ -1,3 +1,5 @@
+# Deprecated
+
 Declaratively attach topic prefix and additional tests for topic matching to agent methods allowing for automated callback registration and topic subscription.
 
 Example:
