@@ -1,6 +1,6 @@
 The VOLTTRON project includes a bootstrap script which automatically downloads dependencies and builds VOLTTRON. The script also creates a Python virtual environment for use by the project which can be activated after bootsraping with ". env/bin/activate". This activated Python virtual environment should be used for subsequent bootstraps whenever there are significant changes. The system's Python need only be used on the initial bootstrap.
 
-Before bootstrapping, ensure the [required packages](DevelopmentPrerequisites "wikilink") are installed. If you intend to develop in Eclipse, we recommend creating the work directory: \~/git or \~/workspace. Then run the following commands in the work directory:
+Before bootstrapping, ensure the [required packages](VOLTTRON-Prerequisites) are installed. If you intend to develop in Eclipse, we recommend creating the work directory: \~/git or \~/workspace. Then run the following commands in the work directory:
 
 - git clone <https://github.com/VOLTTRON/volttron>
 - cd volttron
