@@ -1,4 +1,4 @@
-A detailed guide to starting development can be found here:  [VOLTTRON User's Guide](http://transactionalnetwork.pnnl.gov/documents/PNNL-23879.pdf)
+A detailed guide to starting development can be found here:  VOLTTRON User's Guide(Currently being updated)
 
 **Note:** The user guide is being updated and is currently written for VOLTTRON 2.0
 
