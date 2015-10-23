@@ -1,6 +1,6 @@
 The PingPongAgent demonstrates how to use the mobility feature within VOLTTRON. This simple agent moves back and forth between two VOLTTRON platforms. The agent will update a "count" file each time it moves to demonstrate the carrying of data along the agents journey. This agent code is available in:
 
-Agents/PingPongAgent directory of the VOLTTRON platform.
+examples/PingPongAgent directory of the VOLTTRON platform.
 
 **NOTE:  In order for this agent to be successfully used the VOLTTRON-Restricted package must be installed and enabled. For information on this package see [VOLTTRON™ Restricted](Volttron-Restricted).**
 
@@ -9,7 +9,7 @@ The PingPongAgent requires that the VOLTTRON-Restricted module be installed and 
 
 The ping pong agent requires hosts and how often a request to move should be sent.  Within the host list add the IP for the two VOLTTRON platforms and how often to move the agent from one platform to the other. The configuration file should appear similar to this example:
 
-Typical file location: ~/volttron/Agents/PingPongAgent/config.json
+Typical file location: ~/volttron/examples/PingPongAgent/config.json
 
     {
     "hosts": ["1xx.x.x.1", "1yy.y.y.1"],
@@ -33,23 +33,23 @@ The following steps will show how to sign (VOLTTRON-Restricted agent verificatio
 
 4. Sign the agent as creator (resource_contract is a text file containing the hardware and software requirements for the agent, see [Resource Monitor](Resource Monitor)):
 
-    ```volttron-pkg sign --creator --contract resource_contract /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --creator --contract resource_contract ~/.volttron/packaged/pingpongagent-0.1-py2-none-any.whl```
 
 5. Sign the agent as admin:
 
-    ```volttron-pkg sign --admin /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --admin ~/.volttron/packaged/pingpongagent-0.1-py2-none-any.whl```
 
 6. Sign the agent as initiator:
 
-    ```volttron-pkg sign --initiator --config-file Agents/PingPongAgent/config.json /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --initiator --config-file examples/PingPongAgent/config.json ~/.volttron/packaged/pingpongagent-0.1-py2-none-any.whl```
 
 7. Set the configuration file:
 
-    ```volttron-pkg configure /tmp/volttron_wheels/pingpongagent-0.1-py2-none-any.whl Agents/PingPongAgent/config.json```
+    ```volttron-pkg configure ~/.volttron/packaged/pingpongagent-0.1-py2-none-any.whl examples/PingPongAgent/config.json```
 
 8. Install agent into platform (with the platform running):
 
-    ```volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+    ```volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl```
 
 9. Check volttron status to verify agent is ready to start:
 

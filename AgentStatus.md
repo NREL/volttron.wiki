@@ -1,7 +1,7 @@
 # Agent List Display
 
       AGENT             TAG      PRI
-    d listeneragent-0.1 listener  30
+    d listeneragent-3.0 listener  30
     2 testeragent-0.1  
 
 
@@ -15,7 +15,7 @@
 # Agent Status Display
 
       AGENT             TAG      STATUS
-    d listeneragent-0.1 listener running [3813]
+    d listeneragent-3.0 listener running [3813]
     2 testeragent-0.1                 0
 
 `volttron-ctl statu` shows a list of all agents installed on the platform and their current status.

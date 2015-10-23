@@ -15,18 +15,18 @@ To test that installation worked, start up the platform in verbose mode and set 
 - If it starts with no errors, then your setup is correct
 - If you are developing in Eclipse, you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
 
-Note: The default working directory is ~/.volttron. The default directory for creation of agent packages is /tmp/volttron_wheels
+Note: The default working directory is ~/.volttron. The default directory for creation of agent packages is ~/.volttron/packaged
 
 To test agent deployment and messaging, build and deploy ListenerAgent. From the volttron directory:
 
 - Activate the paltform (if not already activated): `. env/bin/activate` or `source env/bin/activate`
-- Package the agent: `volttron-pkg package Agents/ListenerAgent`
-- Set the config file: `volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent/config`
-- Install agent into platform (with platform running): `volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl`
-- Start the agent: `volttron-ctl start --name listeneragent-0.1`
+- Package the agent: `volttron-pkg package examples/ListenerAgent`
+- Set the config file: `volttron-pkg configure ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl examples/ListenerAgent/config`
+- Install agent into platform (with platform running): `volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl`
+- Start the agent: `volttron-ctl start --name listeneragent-3.0`
 - Check status: `volttron-ctl status`
 - Note the uuid
 - Check that Listener is publishing heartbeat message: `cat volttron.log`
-- Stop the agent with: `volttron-ctl stop --name listeneragent-0.1` or with `volttron-ctl stop <uuid>`
+- Stop the agent with: `volttron-ctl stop --name listeneragent-3.0` or with `volttron-ctl stop <uuid>`
 
 See [Speeding Up VOLTTRON Builds](Speeding-Builds "wikilink") for information on improving VOLTTRON build times.

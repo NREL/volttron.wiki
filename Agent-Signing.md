@@ -27,36 +27,36 @@ If VOLTTRON Restricted is installed and the security features are enabled, all a
 
 1. Package the agent:
 
-    ```volttron-pkg package Agents/ListenerAgent```
+    ```volttron-pkg package examples/ListenerAgent```
 
 1. Sign the agent as creator:
 
-    ```volttron-pkg sign --creator --contract resource_contract /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --creator --contract resource_contract ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl```
 
 1. Sign the agent as admin:
 
-    ```volttron-pkg sign --admin /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --admin ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl```
 
 1. Sign the agent as initiator:
 
-    ```volttron-pkg sign --initiator --config-file Agents/ListenerAgent/config /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+    ```volttron-pkg sign --initiator --config-file examples/ListenerAgent/config ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl```
 
 1. Set the configuration file:
 
-    ```volttron-pkg configure /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl Agents/ListenerAgent /config```
+    ```volttron-pkg configure ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl examples/ListenerAgent /config```
 
 1. Install agent into platform (with the platform running):
 
-    ```volttron-ctl install /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl```
+    ```volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl```
 
 Upon successful completion of this command the terminal output will inform one of the install directory, the agent UUID (unique identifier for an agent, each instance of an agent will have a different UUID) and the agent name:
 
-```Installed /tmp/volttron_wheels/weatheragent-0.1-py2-none-any.whl as 
-a9d67c55-7f58-4591-80af-3c1ff8a81740 listeneragent-0.1```
+```Installed ~/.volttron/packaged/weatheragent-3.0-py2-none-any.whl as 
+a9d67c55-7f58-4591-80af-3c1ff8a81740 listeneragent-3.0```
 
 Now the agent can be started, enter the following command to start the agent:
 
-```volttron-ctl start --name listeneragent-0.1```
+```volttron-ctl start --name listeneragent-3.0```
 
 > or
 
@@ -64,8 +64,8 @@ Now the agent can be started, enter the following command to start the agent:
 
 The previous steps document the signing of an agent using the Listener agent as an example.  When deploying other agents the following parameters, used in the example, will need to be modified according to which agent you are signing and starting. The following is a brief description of the components of the commands in the signing example above:
 
-   - Agents/ListenerAgent - Path to agents top-level directory.
+   - examples/ListenerAgent - Path to agents top-level directory.
 
-   - /tmp/volttron_wheels/listeneragent-0.1-py2-none-any.whl - Path to the agent wheel (check the /tmp/volttron_wheels directory after step 1 in this example to view the name of the wheel).
+   - ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl - Path to the agent wheel (check the ~/.volttron/packaged directory after step 1 in this example to view the name of the wheel).
 
-   - Agents/ListenerAgent/config - Path to the agents json style configuration file (note this configuration file is named config).
+   - examples/ListenerAgent/config - Path to the agents json style configuration file (note this configuration file is named config).

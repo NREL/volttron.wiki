@@ -12,7 +12,7 @@ For instance: `volttron-pkg package examples/ListenerAgent`
 
 The `package` command uses the setup.py in the agent directory to create the package. The name and version number portion of the Wheel filename come from this. The resulting wheels are created at "~/.volttron/packaged". 
 
-For example: `~/.volttron/packaged/listeneragent-0.1-py2-none-any.whl`.
+For example: `~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl`.
 
 # Agent Configuration
 

@@ -71,7 +71,7 @@ When configuring a BACnet device be sure to setup the following:
 
 After configuring the Modbus/BACnet registry file(s) and the sMAP configuration file, the driver can now be launched. The driver can be run as a VOLTTRON agent or by directly calling Twisted. Running the device driver as an agent is the same process as the building and launching the Listener agent or the  Weather agent.  The following steps describe how to launch the sMAP driver via the TwistdLauncher agent:
 
-1. Edit the TwistdLauncher configuration file (~/volttron/Agents/TwistdLauncher/twisd.launcher).  The file should contain the following entry where <smap.ini> is the name of the sMAP configuration file: 
+1. Edit the TwistdLauncher configuration file (~/volttron/services/core/TwistdLauncher/twisd.launcher).  The file should contain the following entry where <smap.ini> is the name of the sMAP configuration file: 
 
         {
 
@@ -90,15 +90,15 @@ After configuring the Modbus/BACnet registry file(s) and the sMAP configuration 
 
 4. Set the configuration file:
 
-    ```volttron-pkg configure /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl Agents/TwistdLauncher/twistd.launcher```
+    ```volttron-pkg configure ~/.volttron/packaged/launcheragent-0.1-py2-none-any.whl Agents/TwistdLauncher/twistd.launcher```
 
 5. Install agent into platform (with the platform running):
 
-    ```volttron-ctl install /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl```
+    ```volttron-ctl install ~/.volttron/packaged/launcheragent-0.1-py2-none-any.whl```
 
 Upon successful completion of this command, the terminal output will inform one on the install directory, the agent uuid (unique identifier for an agent) and the agent name:
 
- > Installed /tmp/volttron_wheels/launcheragent-0.1-py2-none-any.whl as <UUID> launcheragent-0.1
+ > Installed ~/.volttron/packaged/launcheragent-0.1-py2-none-any.whl as <UUID> launcheragent-0.1
 
 To launch the the sMAP driver as a service from a terminal enter the following:
 

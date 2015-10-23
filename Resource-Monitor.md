@@ -18,7 +18,7 @@ The contract _must_ contain the `requirements` object, specifying the soft requi
 
 Each agent, including newly developed agents, must maintain their own requirements. The execution requirements for an agent are located in a file in the individual agent directory, called _exereqs.json_.
 
-For example, the execution requirements for the Listener Agent are located at _volttron/Agents/ListenerAgent/exereqs.json_
+For example, the execution requirements for the Listener Agent are located at _volttron/examples/ListenerAgent/exereqs.json_
 
 ### Soft requirements
 Soft requirements are considered _soft_ on the platform because they change depending on the number of agents and other services are running on the system. They may also be negotiated on the fly in a future release. A list of the current resources which may be reserved follows:
@@ -44,7 +44,7 @@ In this example we modify the execution requirements for the Listener Agent.
   ```cat /proc/meminfo | grep MemTotal``` 
 The output will be the total memory available on the system. Save this number.
 
-2. In a text editor, open _volttron/Agents/ListenerAgent/exereqs.json_
+2. In a text editor, open _volttron/examples/ListenerAgent/exereqs.json_
 3. Replace the requirements with the following text: 
 
     ```JSON
