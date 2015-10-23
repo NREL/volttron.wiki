@@ -1,3 +1,5 @@
+# Deprecated
+
 -   Modify the driver.ini file
     -   Add your SMAP Key to the url
     -   Name your collection source
