@@ -11,7 +11,7 @@ The purpose of this page is to share issues other developers have run into eithe
 I am seeing errors in the log for my historians (invalid literal)
 -----------------------------------------------
 
-If you are seeing errors in the log similar to: `ValueError: invalid literal for int() with base 10: '27+00'` then you have run into this error.
+If you are seeing errors in the log similar to: `ValueError: invalid literal for int() with base 10: '27+00'` then you have run into this error which is caused by: https://bugs.python.org/issue19065
 
 The built in Python library dbapi2.py has issues parsing timestamps with timezones in them. In fact, it can store timestamps that it will be unable to parse as they come back out. This is especially a problem in Python 2.7.3 where a timestamp containing microseconds and a timezone will fail to parse. This is fixed in newer versions of Python. This problem is documented in issue #91.
 
