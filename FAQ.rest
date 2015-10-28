@@ -8,6 +8,13 @@ The purpose of this page is to share issues other developers have run into eithe
 
 ----------------------
 
+I am seeing errors in the log for my historians
+-----------------------------------------------
+
+The built in Python library dbapi2.py has issues parsing timestamps with timezones in them. In fact, it can store timestamps that it will be unable to parse as they come back out. This is especially a problem in Python 2.7.3 where a timestamp containing microseconds and a timezone will fail to parse. This is fixed in newer versions of Python. This problem is documented in issue #91.
+
+Another issue (#174) occurs if the timestamp does not contain microseconds. This is in the next line of code in dbapi2 and is not fixed in newer versions of Python. VOLTTRON has implemented a workaround in version 3.0.1 to make sure all datetimes have a timestamp. While less than ideal, this has the smallest impact on the rest of the framework. Anyone working off the original 3.0 or beta releases should update immediately to get this fix.
+
 
 Problem installing VOLTTRON on BeagleBone Black
 -----------------------------------------------
