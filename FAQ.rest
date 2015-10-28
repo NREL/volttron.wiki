@@ -20,7 +20,7 @@ Another issue (#174) occurs if the timestamp does not contain microseconds. This
 Redeploying agents after a simple change takes too many steps during the development cycle
 -----------------------------------------------
 
-We agree! This is why we created [shortcut scripts](Scripts). Under volttron/scripts are a collection of scripts we have used to make life easier. For instance, scripts/core/make-listener provides an example script for modification. Copy this file to the root of the project and edit the lines for agent source, config file, and tag name. Then running this script will: stop the tagged agent, disable autostart, remove it, build, install, enable (if set), and start it. Having this in one command greatly reduces the development cycle for an agent.
+We agree! This is why we created shortcut scripts. Under volttron/scripts are a collection of scripts we have used to make life easier. For instance, scripts/core/make-listener provides an example script for modification. Copy this file to the root of the project and edit the lines for agent source, config file, and tag name. Then running this script will: stop the tagged agent, disable autostart, remove it, build, install, enable (if set), and start it. Having this in one command greatly reduces the development cycle for an agent.
 
 
 Problem installing VOLTTRON on BeagleBone Black
