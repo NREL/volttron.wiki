@@ -4,7 +4,7 @@ Some example agents are included with the platform to help explore its features.
 * [Listener](ListenerAgent)
 * [Multi-Node](MultiNodeExample)
 * [Ping-Pong](PingPongAgent)
-* [Processing](ProcessAgent)
+* [Non-Python agents](ProcessAgent)
 * [Scheduling Example](SchedulerExampleAgent)
 * [Weather](WeatherAgent)
 
