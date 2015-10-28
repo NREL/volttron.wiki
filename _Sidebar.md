@@ -2,6 +2,8 @@
 
 [Quick Start Guide](VOLTTRON-Development-Quick-Start)
 
+[Getting VOLTTRON](VOLTTRON-Source-Options)
+
 [VOLTTRON Community](VOLTTRON-Community)
 
 ##### VOLTTRON Core Services
