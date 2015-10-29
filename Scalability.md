@@ -59,3 +59,14 @@ What is the impact of a large number of devices being scraped on a platform (and
   * Affect on round trip times (Agent A sends message, Agent B replies, Agent A receives reply)
   * Do messages get lost at some point (EAgain error)?
  * What impact does security have? Are things significantly faster in developer-mode?
+
+ * Regulation Agent
+Every 10 minutes there is an action the master node determines. Duty cycle cannot be faster than that but is set to 2 seconds for simulation.
+Some clients miss duty cycle signal
+Mathematically each node solves ODE.
+Model notes accept switch on/off from master.
+Bad to lose connection to clients in the field
+
+Chaos router to introduce delays and dropped packets.
+
+MasterNode needs to have vip address of clients.
