@@ -2,11 +2,11 @@ Some example agents are included with the platform to help explore its features.
 
 * [Data Publisher](Data-Publisher)
 * [Listener](ListenerAgent)
-* [Multi-Node](MultiNodeExample)
 * [Ping-Pong](PingPongAgent)
 * [Non-Python agents](ProcessAgent)
 * [Scheduling Example](SchedulerExampleAgent)
 * [Weather](WeatherAgent)
+* [Multi-Node](MultiNodeExample)
 
 More complex agents contributed by other researchers can also be found in the examples directory. It is recommended that developers new to VOLTTRON understand the example agents first before diving into the other agents.
 
