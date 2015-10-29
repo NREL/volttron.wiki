@@ -47,3 +47,15 @@
 * One platform controlling large numbers of devices
 * One platform managing large numbers of platforms
 * Peer communication (Hardware demo type setup)
+
+## Impact on Platform
+What is the impact of a large number of devices being scraped on a platform (and how does it scale with the hardware)?
+
+ * Historians
+  * At what point are historians unable to keep up with the traffic being generated?
+  * Is the bottleneck the sqlite cache or the specific implementation (SQLite, MySQL, sMAP)
+ * How does a large message flow affect the router?
+  * Response time for volttron-ctl commands (for instance: status)
+  * Affect on round trip times (Agent A sends message, Agent B replies, Agent A receives reply)
+  * Do messages get lost at some point (EAgain error)?
+ * What impact does security have? Are things significantly faster in developer-mode?
