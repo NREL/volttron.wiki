@@ -51,10 +51,15 @@
 ## Impact on Platform
 What is the impact of a large number of devices being scraped on a platform (and how does it scale with the hardware)?
 
+
+
  * Historians
   * At what point are historians unable to keep up with the traffic being generated?
   * Is the bottleneck the sqlite cache or the specific implementation (SQLite, MySQL, sMAP)
+  * Do historian queues grow so large we have a memory problem?
+  * Large number of devices with small number of points vs small number of devices with large number of points
  * How does a large message flow affect the router?
+  * Examine effects of the watermark (does increasing help)
   * Response time for volttron-ctl commands (for instance: status)
   * Affect on round trip times (Agent A sends message, Agent B replies, Agent A receives reply)
   * Do messages get lost at some point (EAgain error)?
@@ -70,3 +75,6 @@ Bad to lose connection to clients in the field
 Chaos router to introduce delays and dropped packets.
 
 MasterNode needs to have vip address of clients.
+
+Experiment capture historian - not listening to devices, just capturing results
+ * Go straight to db to see how far behind other historians
