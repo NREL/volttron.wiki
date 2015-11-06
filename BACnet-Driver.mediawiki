@@ -50,6 +50,9 @@ Currently there the BACnet Driver will write at priority 16 (the lowest possible
 === Index ===
 Object ID of the BACnet object.
 
+=== Write Priority ===
+Optional column. BACnet priority for writing to this point. Valid values are 1-16. Missing this column or leaving the column blank will use the default priority of 16.
+
 === Notes ===
 Additional notes for the point.
 
