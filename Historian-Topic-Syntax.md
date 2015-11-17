@@ -2,7 +2,7 @@
 Each historian will subscribe to the following message bus topics (actuator/*, anaylsis/*, record/* and devices/*).  For each of these topics there is a different message syntax that must be adhered to in order for the correct interpretation of the data being specified.
 
 ## devices/*
-The devices topic is meant to be data structured from a scraping of a ModBus or BacNet device.  Currently there are drivers for both of these protocols write data to the message bus in the proper format.  VOLTTRON drivers also publish an aggregation of points in an "all" topic.  The all topic is what is read and published to a historian.  Both the all topic have the same header information, but the message body for each is slightly different.
+The devices topic is meant to be data structured from a scraping of a ModBus or BacNet device.  Currently there are drivers for both of these protocols write data to the message bus in the proper format.  VOLTTRON drivers also publish an aggregation of points in an "all" topic.  The all topic is what is read and published to a historian.  Both the all topic have the same header information, but the message body for each is slightly different.  For a complete working example of these messages please see https://github.com/VOLTTRON/volttron/blob/develop/examples/ExampleSubscriber/subscriber/subscriber_agent.py
 
 ```
 # Header contains the data associated with the message.
