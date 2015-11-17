@@ -5,5 +5,14 @@ Each historian will subscribe to the following message bus topics (actuator/*, a
 The devices topic is meant to be data structured from a scraping of a ModBus or BacNet device.  Currently there are drivers for both of these protocols write data to the message bus in the proper format.  The format they write to is as follows:
 
 ```
+# Header
+{
+    # datetime.utcnow().isoformat(' ') + 'Z'
+    "Date": "2015-11-17T21:24:10.189393Z"
+}
 
+# All message
+{
+    
+}
 ```
