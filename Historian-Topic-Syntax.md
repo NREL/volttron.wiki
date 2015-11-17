@@ -16,6 +16,13 @@ The devices topic is meant to be data structured from a scraping of a ModBus or 
     "Date": "2015-11-17T21:24:10.189393Z"
 }
 
+# Individual Point topic
+# Messages contains a two element list.  The first element contains an individual reading.  The second
+# element contains a list of meta data.
+{
+    [52.5, {'units': 'F', 'tz': 'UTC', 'type': 'float'}]
+}
+
 # ALL TOPIC
 # Messages contains a two element list.  The first element contains a dictionary of all points 
 # under a #specific parent.  While the second element contains a dictionary of meta data for each of the specified points.  For example devices/pnnl/OutsideAirTemperature1 and 
