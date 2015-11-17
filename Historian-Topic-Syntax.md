@@ -25,14 +25,14 @@ The devices topic is meant to be data structured from a scraping of a ModBus or 
 
 # ALL TOPIC
 # Messages contains a two element list.  The first element contains a dictionary of all points 
-# under a #specific parent.  While the second element contains a dictionary of meta data for each of the specified points.  For example devices/pnnl/OutsideAirTemperature1 and 
-# devices/pnnl/OutsideAirTemperature2 ALL message would be created like:
+# under a #specific parent.  While the second element contains a dictionary of meta data for each of the specified points.  For example devices/pnnl/building/OutsideAirTemperature and 
+# devices/pnnl/building/MixedAirTemperature ALL message would be created like:
 {
     [
-        {"OutsideAirTemperature1": 52.5, "OutsideAirTemperature2": 58.5},
+        {"OutsideAirTemperature ": 52.5, "MixedAirTemperature ": 58.5},
         {
-             "OutsideAirTemperature1": {'units': 'F', 'tz': 'UTC', 'type': 'float'}, 
-             "OutsideAirTemperature2": {'units': 'F', 'tz': 'UTC', 'type': 'float'}
+             "OutsideAirTemperature ": {'units': 'F', 'tz': 'UTC', 'type': 'float'}, 
+             "MixedAirTemperature ": {'units': 'F', 'tz': 'UTC', 'type': 'float'}
         }
     ],
     ...
