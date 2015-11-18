@@ -21,6 +21,11 @@ ZAP defines a method for verifying credentials exchanged when a connection is in
 
 During authentication, VOLTTRON checks these pieces against a list of accepted peers defined in a file, called the "auth file" in this document. This JSON-formatted file is located at `$VOLTTRON_HOME/auth.json` and must have a matching entry in the allow list for remote connections to be accepted. The file is initially generated automatically with a sample entry commented out. The file must consist of a dictionary with an "allow" key. The "allow" key should be a list of dictionaries containing auth entries. The only required key in those entries is "credentials" which is the colon-separated (:) concatenation of the auth mechanism (one of *NULL*, *CURVE*, or *PLAIN*) and the credentials. Optional keys in the auth entry are "domain" and "address". Here are some examples:
 
+**Note: ** If using regular expressions in the "address" portion, denote this with "/". Backslashes must be escaped "\\". 
+
+This is a valid regular expression: "/192\\.168\\.1\\..*/"
+These are invalid: "/192\.168\.1\..*/", "/192\.168\.1\..*", "192\\.168\\.1\\..*"
+
 ```JSON
 {
     "allow": [
@@ -31,7 +36,7 @@ During authentication, VOLTTRON checks these pieces against a list of accepted p
 }
 ```
 
-Each entry can be a string or a list of strings. Strings beginning and ending with forward slashes are considered regular expressions and match that way. When authenticating, the credentials are checked. If they don't exist or don't match, authentication fails. Otherwise, if domain and address are not present (or are null), authentication succeeds. If address and/or domain exist, they must match as well for authentication to succeed.
+Each entry can be a string or a list of strings. Strings beginning and ending with forward slashes are considered regular expressions and match that way. Backward slashes must be escaped within this regular expression "\\". When authenticating, the credentials are checked. If they don't exist or don't match, authentication fails. Otherwise, if domain and address are not present (or are null), authentication succeeds. If address and/or domain exist, they must match as well for authentication to succeed.
 
 The *NULL* mechanism includes no credentials and is useful for IPC connections, which have an address like `localhost:UID:GID:PID`, where the latter parts are the peer's user, group, and process IDs. *CURVE* credentials include the remote peer's public key. Watching the **INFO** level log output of the auth module can help determine the required values for a specific peer.
 
