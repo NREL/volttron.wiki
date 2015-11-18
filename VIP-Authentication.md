@@ -21,7 +21,8 @@ ZAP defines a method for verifying credentials exchanged when a connection is in
 
 During authentication, VOLTTRON checks these pieces against a list of accepted peers defined in a file, called the "auth file" in this document. This JSON-formatted file is located at `$VOLTTRON_HOME/auth.json` and must have a matching entry in the allow list for remote connections to be accepted. The file is initially generated automatically with a sample entry commented out. The file must consist of a dictionary with an "allow" key. The "allow" key should be a list of dictionaries containing auth entries. The only required key in those entries is "credentials" which is the colon-separated (:) concatenation of the auth mechanism (one of *NULL*, *CURVE*, or *PLAIN*) and the credentials. Optional keys in the auth entry are "domain" and "address". Here are some examples:
 
-**Note: ** If using regular expressions in the "address" portion, denote this with "/". Backslashes must be escaped "\\". 
+** Note: ** 
+If using regular expressions in the "address" portion, denote this with "/". Backslashes must be escaped "\\". 
 
 This is a valid regular expression: "/192\\.168\\.1\\..*/"
 These are invalid: "/192\.168\.1\..*/", "/192\.168\.1\..*", "192\\.168\\.1\\..*"
