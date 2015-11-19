@@ -5,8 +5,10 @@ Communicating with BACnet devices requires that the [[BACnet-Proxy-Agent|BACnet 
 The configuration is broken into two parts. The general driver configuration and the registry config. Information about the general driver config can be found [[Master-Driver-Agent#configuration|here]]. 
 
 === driver_config ===
-There are two valid arguments for the "driver_config" section of the general driver configuration.
+There are four valid arguments for the "driver_config" section of the general driver configuration.
 * '''device_address''' - Address of the device. If the target device is behind an IP to MS/TP router then [[RouterAddressing|Remote Station addressing]] will probably be needed for the driver to find the device.
+* '''min_priority''' - (Optional) Minimum priority value allowed for this device whether specifying the prioity manually or via the registry config. Violating this parameter either in the configuration or when writing to the point will result in an error. Defaults to 8.
+* '''max_per_request''' - (Optional) Configure driver to manually segment read requests.  The driver will only grab up to the number of objects specified in this setting at most per request. This setting is primarily for scraping many points off of low power devices. Defaults to 10000.
 * '''proxy_address''' - (Optional) VIP address of the BACnet proxy. Defaults to "platform.bacnet_proxy". See [[BACnet-Proxy-Agent|BACnet Proxy Agent]] for details. Unless your BACnet network has special needs you should not change this value.
 
 If the device address is unknown then the [[BacnetScan|bacnet_scan]] utility can be used to discover devices on a network.
