@@ -5,6 +5,7 @@
 - Determine the effects of socket throttling in the master driver on the performance of Modbus device scraping.
 - Measure total memory consumption of the Master Driver Agent at scale.
 - Measure how well the base history agent and one or more of the concrete agents handle a large amount of data.
+- Determine the volume of messages that can be achieved on the pubsub before the platform starts rejecting them.
 
 ## Test framework
 ###Test Devices
