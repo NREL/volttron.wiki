@@ -34,3 +34,41 @@ This agent will track the publishes by the different drivers and generate data i
 
 ### Additional Benefits
 Most parts of a test bed run should be configurable. If a user wanted to verify that the Master Driver worked, for instance, they could run the test bed with only a few virtual device to confirm that the platform is working correctly. 
+
+### Running a simple test
+You will need 2 open terminals to run this test. (3 if you want to run the platform in it's own terminal)
+Checkout the feature/scalability branch.
+
+Start the platform.
+
+Go to the volttron/scripts/scalability-testing directory in two different terminals. (Both with the environment activated)
+
+In one terminal run:
+
+    python config_builder.py --count=1500 --scalability-test --scalability-test-iterations=6 fake /home/volttron/volttron/services/core/MasterDriverAgent/master_driver/fake.csv localhost
+
+Change the path to fake.csv as needed.
+
+(Optional) After it finishes run:
+
+    ./launch_fake_historian.sh 
+
+to start the null historian.
+
+In a separate terminal run:
+    
+    ./launch_scalability_drivers.sh
+
+to start the scalability test. 
+
+This will emulate the scraping of 1500 devices 6 times, log the timing, and quit.
+
+Redirecting the driver log output to a file can help improve performance. Testing should be done with and without the null historian.
+
+Currently only the depth first all is published by drivers in this branch. Uncomment the other publishes in driver.py to test out full publishing. fake.csv has 18 points.
+
+Optionally you can run two listener agents from the volttron/scripts directory in two more terminals with the command:
+
+    ./launch_listener.sh
+
+and rerun the test to see the how it changes the performance.
