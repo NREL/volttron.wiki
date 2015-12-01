@@ -22,3 +22,24 @@ If you have an agent which requires the pyodbc package, install the following:
 ```
 sudo apt-get install freetds-bin  unixodbc-dev
 ```
+
+In addition the /tmp directory must allow exec.
+
+```
+# Executing mount should have an entry like the following
+mount
+
+tmpfs on /tmp type tmpfs (rw,nosuid,nodev)
+```
+
+To change the mount you can use the following code
+
+```
+# remount /tmp to allow exec
+sudo mount -o remount,exec /tmp
+```
+
+```
+# remount /tmp to disallow exec
+sudo mount -o remount,noexec /tmp
+```
