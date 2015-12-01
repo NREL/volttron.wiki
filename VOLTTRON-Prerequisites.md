@@ -23,7 +23,9 @@ If you have an agent which requires the pyodbc package, install the following:
 sudo apt-get install freetds-bin  unixodbc-dev
 ```
 
-In addition the /tmp directory must allow exec.
+### Possible issues
+
+The /tmp directory must allow exec.  This error could manifest itself during the building of gevent.
 
 ```
 # Executing mount should have an entry like the following
