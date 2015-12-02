@@ -1,7 +1,25 @@
 # Historian Topic Syntax
 Each historian will subscribe to the following message bus topics (actuator/*, anaylsis/*, record/* and devices/*).  For each of these topics there is a different message syntax that must be adhered to in order for the correct interpretation of the data being specified.
 
-## devices/*
+## record/*
+The record topic is the most flexible of all of the topics.  This topic allows any serializable message to be published to any topic under the root topic '/record'.
+
+**Note: this topic is not recommended to plot as the structure of the messages are not necessarily numeric.**
+
+```
+# Example messages that can be published
+
+# Dictionary data
+{'foo': 'wolrd'}
+
+# Numerical data
+52
+
+# Time data (note not a datatime object)
+'2015-12-02T11:06:32.252626'
+```
+
+## devices/* 
 The devices topic is meant to be data structured from a scraping of a ModBus or BacNet device.  Currently there are drivers for both of these protocols write data to the message bus in the proper format.  VOLTTRON drivers also publish an aggregation of points in an "all" topic.  The all topic is what is read and published to a historian.  Both the all topic have the same header information, but the message body for each is slightly different.  For a complete working example of these messages please see https://github.com/VOLTTRON/volttron/blob/develop/examples/ExampleSubscriber/subscriber/subscriber_agent.py
 
 ```
