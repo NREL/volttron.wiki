@@ -45,6 +45,7 @@
  * [[RPC by example]]
  * [VIP - Known Identities](VIP-Known-Identities)
  * [VIP - Authentication](VIP-Authentication)
+ * [VIP - Authorization](VIP-Authorization)
 
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
