@@ -15,7 +15,7 @@ The configuration consists a list of device configuration files to load at start
         "staggered_start": 30.0
     }
 
-- **staggered_start** - Spread the scraping and publishing of device data over approximately N seconds. Useful for working with many devices and the platform scrapes too many too quickly resulting in failed scrapes.
+- **staggered_start** - Spread the scraping and publishing of device data over approximately N seconds. Useful for working with many devices and the platform scrapes too many devices too quickly resulting in failed scrapes.
 
 Each device configuration has the following form:
 
