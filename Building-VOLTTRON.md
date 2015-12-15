@@ -15,7 +15,7 @@ To test that installation worked, start up the platform in verbose mode and set 
 - Activate the paltform: `. env/bin/activate` or `source env/bin/activate`
 - Start the platform `volttron -vv -l volttron.log&`
 - If it starts with no errors, then your setup is correct
-- If you are developing in Eclipse, you should update the Python path at this point. See: [EclipseDevEnvironment](EclipseDevEnvironment "wikilink")
+- If you are developing in Eclipse, you should update the Python path at this point. See: [Eclipse-Dev-Environment](EclipseDevEnvironment "wikilink")
 
 Note: The default working directory is ~/.volttron. The default directory for creation of agent packages is ~/.volttron/packaged
 
