@@ -12,6 +12,7 @@
 * [SQL Historian](SQL-Historian)
 * [OpenEIS Historian](Analyitics-Historian)
 * [Platform Historian](Platform-Historain)
+* [Forward Historian](Forward-Historian)
 
 [Drivers](VOLTTRON-Drivers)
 * [Master Driver](Master-Driver-Agent)
