@@ -21,7 +21,7 @@ Note: The default working directory is ~/.volttron. The default directory for cr
 
 To test agent deployment and messaging, build and deploy ListenerAgent. From the volttron directory:
 
-- Activate the paltform (if not already activated): `. env/bin/activate` or `source env/bin/activate`
+- Activate the platform (if not already activated): `. env/bin/activate` or `source env/bin/activate`
 - Package the agent: `volttron-pkg package examples/ListenerAgent`
 - Set the config file: `volttron-pkg configure ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl examples/ListenerAgent/config`
 - Install agent into platform (with platform running): `volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl`
