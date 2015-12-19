@@ -51,6 +51,7 @@
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
 * [Deployment Walkthrough](Deployment-Walkthrough)
+* [Forward Historian Walkthrough](Forward-Historian-Walkthrough)
 * [Create New Historian Agent] (Developing-Historian-Agents)
 * [Create New Driver Agent] (Develop-Driver-Agent)
 * [Developing With Eclipse] (Eclipse) 
