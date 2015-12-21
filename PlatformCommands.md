@@ -41,6 +41,7 @@ volttron-ctl commands:
     disable             prevent agent from start automatically
     start               start installed agent
     stop                stop agent
+    restart             restart agent
     run                 start any agent by path
     shutdown            stop all agents
           with Volttron Restricted package installed and enabled
