@@ -18,7 +18,7 @@ Note: Some packages (especially numpy) can be very verbose when they install. Pl
 To test that installation worked, start up the platform in verbose mode and set a log file:
 
 ```
-# Activate the platform
+# Activate the terminal
 source env/bin/activate
 
 # Start the platform in the background
@@ -35,14 +35,35 @@ Note: The default working directory is ~/.volttron. The default directory for cr
 
 To test agent deployment and messaging, build and deploy ListenerAgent. From the volttron directory:
 
-- Activate the platform (if not already activated): `. env/bin/activate` or `source env/bin/activate`
-- Package the agent: `volttron-pkg package examples/ListenerAgent`
-- Set the config file: `volttron-pkg configure ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl examples/ListenerAgent/config`
-- Install agent into platform (with platform running): `volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl`
-- Start the agent: `volttron-ctl start --name listeneragent-3.0`
-- Check status: `volttron-ctl status`
-- Note the uuid
-- Check that Listener is publishing heartbeat message: `cat volttron.log`
-- Stop the agent with: `volttron-ctl stop --name listeneragent-3.0` or with `volttron-ctl stop <uuid>`
+```
+# Activate the terminal
+source env/bin/activate
+
+# Package the agent
+volttron-pkg package examples/ListenerAgent
+
+# Set the agent's configuration file
+volttron-pkg configure ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl examples/ListenerAgent/config
+
+# Install the agent (volttron must be running):
+volttron-ctl install ~/.volttron/packaged/listeneragent-3.0-py2-none-any.whl
+
+# Start the agent:
+volttron-ctl start --name listeneragent-3.0
+
+# Verify the agent has started
+volttron-ctl status
+
+# Note the uuid
+# Check that Listener is publishing heartbeat message: 
+cat volttron.log
+
+# Stop the agent
+volttron-ctl stop --name listeneragent-3.0
+
+
+# -- or --
+volttron-ctl stop <uuid>
+```
 
 See [Speeding Up VOLTTRON Builds](Speeding-Builds "wikilink") for information on improving VOLTTRON build times.
