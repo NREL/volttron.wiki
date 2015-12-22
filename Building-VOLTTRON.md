@@ -2,9 +2,11 @@ The VOLTTRON project includes a bootstrap script which automatically downloads d
 
 Before bootstrapping, ensure the [required packages](VOLTTRON-Prerequisites) are installed. If you intend to develop in Eclipse, we recommend creating the work directory: \~/git or \~/workspace. Then run the following commands in the work directory to work with the master branch of the repository:
 
-- git clone <https://github.com/VOLTTRON/volttron>
-- cd volttron
-- python2.7 bootstrap.py
+```
+git clone <https://github.com/VOLTTRON/volttron>
+cd volttron
+python2.7 bootstrap.py
+```
 
 For other options see: [Getting VOLTTRON](VOLTTRON Source Options)
 
