@@ -17,10 +17,19 @@ Note: Some packages (especially numpy) can be very verbose when they install. Pl
 
 To test that installation worked, start up the platform in verbose mode and set a log file:
 
-- Activate the paltform: `. env/bin/activate` or `source env/bin/activate`
-- Start the platform `volttron -vv -l volttron.log&`
-- If it starts with no errors, then your setup is correct
-- If you are developing in Eclipse, you should update the Python path at this point. See: [Eclipse-Dev-Environment](Eclipse-Dev-Environment "wikilink")
+```
+# Activate the platform
+source env/bin/activate
+
+# Start the platform in the background
+volttron -vv -l volttron.log
+
+# If no errors are present then your setup is correct.  You can
+# also tail the log file to see if the platform started correctly
+tail -f volttron.log
+```
+
+If you are developing in Eclipse, you should update the Python path at this point. See: [Eclipse-Dev-Environment](Eclipse-Dev-Environment "wikilink")
 
 Note: The default working directory is ~/.volttron. The default directory for creation of agent packages is ~/.volttron/packaged
 
