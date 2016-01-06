@@ -1,4 +1,4 @@
-The Weather Agent provides weather data retrieved from Weather Underground to agents. It provides an example of accessing an external resource and publishing it to the VOLTTRON Message Bus. It also provides an example of dividing data up into topics and for implementing the "all" topic at each level. The Weather The agent retrieves data in two ways.
+The Weather Agent provides weather data retrieved from Weather Underground to agents. It provides an example of accessing an external resource and publishing it to the VOLTTRON Message Bus. It also provides an example of dividing data up into topics and for implementing the "all" topic at each level. The Weather agent retrieves data in two ways.
 
 ## Usage
 
