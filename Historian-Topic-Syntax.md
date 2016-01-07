@@ -29,7 +29,7 @@ The devices topic is meant to be data structured from a scraping of a ModBus or 
     # from datetime import datetime
     # from volttron.platform.messaging import headers as header_mod
     # {
-    #     headers_mod.DATE: datetime.utcnow().isoformat(' ') + 'Z'
+    #     headers_mod.DATE: datetime.utcnow().isoformat() + 'Z'
     # }
     "Date": "2015-11-17T21:24:10.189393Z"
 }
