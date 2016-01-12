@@ -58,6 +58,7 @@
 * _Migrations_
  * [2.x to 3.x Migration](2.x-to 3.x-Migration)
  * [1.2 to 2.0 Migration](Transitioning-from-VOLTTRON-1.x-to-2.x)
+* [Deployment Recommendations] Recommendations for Deployments
 
 
 [VOLTTRON Versions and Features](VOLTTRON_Versions)
