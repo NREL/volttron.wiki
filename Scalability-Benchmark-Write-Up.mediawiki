@@ -1,5 +1,9 @@
 == Device Performance Ranking ==
-Tests were done with 1500 fake devices, each with 18 points. Only the "depth first all" for each device was published. Time is measured from the start of the first device publish to the completion of the last device publish. Data was published once per minute. DNF means that the device could not complete the task before the next publish started.
+Tests were done with 1500 fake devices, each with 18 points. Only the "depth first all" for each device was published. 
+
+This test is meant to be way beyond what is normally expected of the platform. Poor performance on this test does not necessarily mean that the device is unsuited for use with the platform. For instance, all listed devices are adequate for retrieving data from 20 real devices with 20 data point and forwarding the results to another platform.
+
+Time is measured from the start of the first device publish to the completion of the last device publish. Data was published once per minute. DNF means that the device could not complete the task before the next publish started.
 
 All values are in seconds.
 
