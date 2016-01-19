@@ -1,7 +1,7 @@
 == Device Performance Ranking ==
 Tests were done with 1500 fake devices, each with 18 points. Only the "depth first all" for each device was published. Instructions for how to setup and run this benchmark are in scripts/scalability-testing/README.md.
 
-This test is meant to push devices way beyond what is normally expected of the platform. Poor performance on this test does not necessarily mean that the device is unsuited for use with the platform. For instance, all listed devices are more than adequate for retrieving data from 20 real devices with 20 data point and forwarding the results to another platform.
+This test is meant to push devices way beyond what is normally expected of the platform to measure how well each device can be expected to scale. Poor performance on this test does not mean that the device is unsuited for use with the platform. For instance, all listed devices are more than adequate for retrieving data from 20 real devices with 20 data point and forwarding the results to another platform.
 
 Time is measured from the start of the first device publish to the completion of the last device publish. Data was published once per minute. DNF means that the device could not complete the task before the next publish started.
 
@@ -14,7 +14,7 @@ All values are in seconds.
 !Publish One listener
 !Historian V2 Catch Up
 |-
-|Xeon CPU W3503 (2.4GHz 2 cores)
+|Xeon CPU W3503 (2.4GHz 2 cores) aka "Franklin"
 |Hard Drive
 |1.76
 |3.5
@@ -69,9 +69,21 @@ All values are in seconds.
 |DNF 
 |-
 |BeagleBoneBlack
-|SD 
+|SD UHS-3
 |49.87
 |DNF 
 |DNF 
 |}
+
+== Takeaways ==
+Drive speed has a definite affect on the base historian's ability to keep up with load. Even though Franklin dominated performance tests the historian was slightly slower than the Odroid and VM which both use a form of high speed flash storage instead of mechanical storage.
+
+Overhead from running in a VM is significant. 
+
+== Other Observations ==
+All tests were run at the DEBUG logging level. On some of the higher speed devices redirecting this output to a file can improve performance. For instance, the completion time on Franklin for "Publish One Listener" drops from 3.5 seconds to 2.9 when console output is redirected to a file. On slower devices it did not appear to make much difference.
+
+
+
+
 
