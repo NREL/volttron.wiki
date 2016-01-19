@@ -33,7 +33,7 @@ All values are in seconds.
 |36.16
 |~25
 |-
-|RaspberryPi
+|RaspberryPi 2 Model B
 |18.03
 |22.29
 |~25
