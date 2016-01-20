@@ -83,6 +83,8 @@ Overhead from running in a VM is significant.
 == Other Observations ==
 All tests were run at the DEBUG logging level. On some of the higher speed devices redirecting this output to a file can improve performance. For instance, the completion time on Franklin for "Publish One Listener" drops from 3.5 seconds to 2.9 when console output is redirected to a file. On slower devices it did not appear to make much difference.
 
+The length of the publish time hinges on the number of publishes and not on the size of each message. Reducing the number of points on each device has little effect on the total publish time.
+
 When the number of fake devices is reduced to 500 with 6 points each, all devices are able to keep up. 
 
 {| border=1 class="simple"
@@ -96,13 +98,13 @@ When the number of fake devices is reduced to 500 with 6 points each, all device
 |SD UHS-3
 |5.24
 |11.83
-|<1
+| <nowiki><1</nowiki>
 |-
 |Banana Pi
 |SD UHS-3
 |5.82
 |13.02
-|<1
+| <nowiki><1</nowiki>
 |-
 |RaspberryPi 2 Model B
 |SD UHS-3
@@ -112,21 +114,21 @@ When the number of fake devices is reduced to 500 with 6 points each, all device
 |-
 |SMC TWT controller
 |SD 
-|NA
-|NA 
-|NA 
+|11.61
+|22.96 
+|~1 
 |-
 |BeagleBone2
 |SD 
 |15.7
 |26.42 
-|NA 
+|~10 
 |-
 |BeagleBoneBlack
 |SD UHS-3
 |16.94
 |26.41 
-|NA 
+|~11 
 |}
 
 
