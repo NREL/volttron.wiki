@@ -41,6 +41,7 @@
 * [Shortcut Scripts] (Scripts)
 * [VOLTTRON Conventions] (Conventions)
 * [sMAP Test Server] (sMAP-Test-Instance)
+* [Design Discussions] (Design Discussions)
 * __VIP__
  * [VIP - VOLTTRON Interconnect Protocol](VIP)
  * [[RPC by example]]
