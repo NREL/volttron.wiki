@@ -16,6 +16,7 @@
 
 [Drivers](VOLTTRON-Drivers)
 * [Master Driver](Master-Driver-Agent)
+ * [Failover](failover)
 * [BACnet Proxy](BACnet-Proxy-Agent)
 * [BACnet Driver](BACnet-Driver)
 * [Modbus Drivers](Modbus-Driver)
