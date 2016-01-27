@@ -1,7 +1,7 @@
 ActuatorAgent Response
 ----------------------
 
-In response to a [ Task schedule request](ActuatorScheduleRequest "wikilink") the ActuatorAgent will respond on the topic "devices/actuators/schedule/response" with the header:
+In response to a [ Task schedule request](ActuatorScheduleRequest "wikilink") the ActuatorAgent will respond on the topic "devices/actuators/schedule/result" with the header:
 
     #python
     {
