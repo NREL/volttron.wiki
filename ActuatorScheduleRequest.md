@@ -3,7 +3,9 @@ Requesting Schedule Changes
 
 For information on responses see [ AcutatorAgent responses to a schedule or cancel requests.](ActuatorScheduleResponse "wikilink")
 
-**The actuator agent expects all messages to be JSON and will parse them accordingly. Use publish\_json to send messages where possible.**
+**For 2.0 Agents using the pubsub interface: The actuator agent expects all messages to be JSON and will parse them accordingly. Use publish\_json to send messages where possible.**
+
+3.0 agents using pubsub for scheduling and setting point values should publish python objects like normal.
 
 ### Scheduling a Task
 
@@ -17,7 +19,7 @@ An agent can request a task schedule by publishing to the "devices/actuators/sch
         'priority': <task priority>, #The desired task priority, must be 'HIGH', 'LOW', or 'LOW_PREEMPT'
     }
 
-with the following message (before converting to json):
+with the following message:
 
     #python
     [
