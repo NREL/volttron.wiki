@@ -41,7 +41,7 @@ with the following message:
 -   A Task schedule must have at least one time slot.
 -   The start and end times are parsed with [dateutil's date/time parser](http://labix.org/python-dateutil#head-c0e81a473b647dfa787dc11e8c69557ec2c3ecd2). **The default string representation of a python datetime object will parse without issue.**
 -   Two Tasks are considered conflicted if at least one time slot on a device from one task overlaps the time slot of the other on the same device.
--   The start or end (or both) of a requested time slot on a device may touch other time slots without overlapping and not be conflicted.
+-   The end time of one time slot can be the same as the start time of another time slot for the same device. This will not be considered a conflict. For example, time_slot1(device0, time1, **time2**) and time_slot2(device0,**time2**, time3) are not considered a conflict
 -   A request must not conflict with itself. 
 -   If something goes wrong see [ this failure string list](ActuatorScheduleResponse#failure-reasons "wikilink") for an explanation of the error.
 
