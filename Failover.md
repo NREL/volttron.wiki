@@ -6,7 +6,7 @@ The failover system is an optional feature that extends the [master driver](mast
                 |             |
  ________       | Collector 0 |             ________
 |        |----->|_____________|----------->|        |
-| DRIVER |       _____________             | Target |
+| DEVICE |       _____________             | Target |
 |________|----->|             |----------->|________|
                 | Collector 1 |
                 |_____________|
