@@ -14,13 +14,6 @@ To request a value publish a message to the following topic:
     #python
     'devices/actuators/get/<full device path>/<actuation point>'
 
-With this header:
-
-    #python
-    {
-        'requesterID': <Agent ID>
-    }
-
 ### Setting Values
 
 Value are set in a similar manner:
