@@ -1,4 +1,4 @@
-_Note: authorization is a work in progress, and its implementation is in [a feature branch](https://github.com/VOLTTRON/volttron/tree/feature/agent_authorization)._
+_Note: authorization is a work in progress, and its implementation is in [the develop branch](https://github.com/VOLTTRON/volttron/tree/develop)._
 
 VIP [authentication](VIP-Authentication) and authorization go hand in hand. When a peer authenticates to a VOLTTRON platform that peer is authorized to issue commands and run agents on that platform. VIP authorization is about giving a platform owner the ability to limit the capabilities of authenticated peers.
 
@@ -29,7 +29,7 @@ def temperature():
 
 Alice's agents (i.e., agents that have been authenticated using Alice's credentials) can call `temperature` via [RPC](RPC-by-example), but if one of Bobby's agents tries to call `temperature` they will get an exception:
 
-`error: method "status_agents" requires capabilities set(['can_read_temp']), but capability list [] was provided`
+`error: method "temperature" requires capabilities set(['can_read_temp']), but capability list [] was provided`
 
 ## Multiple Capabilities
 
@@ -54,7 +54,7 @@ def temperature():
 
 ## Full Example
 
-See the [StandAloneWithAuth](https://github.com/VOLTTRON/volttron/tree/feature/agent_authorization/examples/StandAloneWithAuth) agent for a full example.
+See the [StandAloneWithAuth](https://github.com/VOLTTRON/volttron/tree/develop/examples/StandAloneWithAuth) agent for a full example.
 
 # Ideas for Improvement
 
