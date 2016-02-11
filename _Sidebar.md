@@ -49,6 +49,7 @@
  * [VIP - Known Identities](VIP-Known-Identities)
  * [VIP - Authentication](VIP-Authentication)
  * [VIP - Authorization](VIP-Authorization)
+ * [Protecting Pub/Sub Topics](Protecting-Pub-Sub-Topics)
 
 ##### HOWTOS
 * [Setup Eclipse for VOLTTRON](Eclipse-Dev-Environment)
