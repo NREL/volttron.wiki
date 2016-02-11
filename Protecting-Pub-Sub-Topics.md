@@ -37,7 +37,7 @@ self.vip.pubsub.publish('pubsub', 'foo', message='Here is a message')
 
 Because Bobby's agents do not have the necessary capabilities, if those agents try to publish to topic `foo` they will get an exception:
 
-`to publish to topic "foo" requires capabilities ['can_publish_to_foo'], but capability list [] was provide`
+`to publish to topic "foo" requires capabilities ['can_publish_to_foo'], but capability list [] was provided`
 
 ## Regular Expressions
 
