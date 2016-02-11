@@ -57,3 +57,6 @@ This protects topics such as `foo/bar` and `foo/anything`.
 
 ## Read Protection
 Currently, pub/sub protection can only write-protect topics. This is useful when protecting the integrity of topic's messages. To protect message confidentiality, we need a read-protection mechanism for pub/sub.
+
+## Usability
+Currently, JSON files have to be manually edited to protect a pub/sub topic. It would be nice to have an interface in `volttron-ctl` and/or VOLTTRON Central for managing protected topics.
