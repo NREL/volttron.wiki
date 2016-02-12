@@ -89,11 +89,11 @@ With the VOLTTRON environment activated install fabric.
 
 Edit the file scripts/scalability-testing/test_settings.py as needed.
 
-    virtual_device_host (string) - Login name and IP address of the target machine. This is used to remotely start and stop virtual devices via ssh. "volttron@10.0.0.1"
+- virtual_device_host (string) - Login name and IP address of the target machine. This is used to remotely start and stop virtual devices via ssh. "volttron@10.0.0.1"
 
-    device_types - map of driver types to tuple of the device count and registry config to use for the virtual devices.
+- device_types - map of driver types to tuple of the device count and registry config to use for the virtual devices.
 
-    volttron_install - location of volttron code on the target.
+- volttron_install - location of volttron code on the target.
 
 
 To configure the driver on the platform and launch the virtual devices on the target run
