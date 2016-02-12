@@ -102,6 +102,7 @@ To configure the driver on the platform and launch the virtual devices on the ta
 
 When prompted enter the password for the target machine. Upon completion virtual devices will be running on the target and configuration files written for the master driver.
 
+#### Launch Test
 If your test includes virtual BACnet devices be sure to configure and launch the BACnet Proxy before launching the scalability driver test.
 
 (Optional)
