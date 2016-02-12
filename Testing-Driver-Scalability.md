@@ -45,7 +45,7 @@ Go to the volttron/scripts/scalability-testing directory in two different termin
 
 In one terminal run:
 
-    python config_builder.py --count=1500 --scalability-test --scalability-test-iterations=6 fake /home/volttron/volttron/services/core/MasterDriverAgent/master_driver/fake.csv localhost
+    python config_builder.py --count=1500 --scalability-test --scalability-test-iterations=6 fake fake18.csv localhost
 
 Change the path to fake.csv as needed.
 
@@ -61,7 +61,7 @@ In a separate terminal run:
 
 to start the scalability test. 
 
-This will emulate the scraping of 1500 devices 6 times, log the timing, and quit.
+This will emulate the scraping of 1500 devices with 18 points each 6 times, log the timing, and quit.
 
 Redirecting the driver log output to a file can help improve performance. Testing should be done with and without the null historian.
 
@@ -72,3 +72,53 @@ Optionally you can run two listener agents from the volttron/scripts directory i
     ./launch_listener.sh
 
 and rerun the test to see the how it changes the performance.
+
+## Real Driver Benchmarking
+Scalability testing using actual MODBUS or BACnet drivers can be done using the virtual device applications in the scripts/scalability-testing/virtual-drivers/ directory. The configuration of the master driver and launching of these virtual devices on a target machine can be done automatically with fabric.
+
+### Setup
+This requires two computers to run: One for the VOLTTRON platform to run the tests on ("the platform") and a target machine to host the virtual devices ("the target").
+
+#### Target setup
+The target machine must have the VOLTTRON source with the feature/scalability branch checked out and bootstrapped. Make a note of the directory of the VOLTTRON code.
+
+#### Platform setup
+With the VOLTTRON environment activated install fabric.
+
+    pip install fabric
+
+Edit the file scripts/scalability-testing/test_settings.py as needed.
+
+    virtual_device_host (string) - Login name and IP address of the target machine. This is used to remotely start and stop virtual devices via ssh. "volttron@10.0.0.1"
+
+    device_types - map of driver types to tuple of the device count and registry config to use for the virtual devices.
+
+    volttron_install - location of volttron code on the target.
+
+
+To configure the driver on the platform and launch the virtual devices on the target run
+
+    fab deploy_virtual_devices
+
+When prompted enter the password for the target machine. Upon completion virtual devices will be running on the target and configuration files written for the master driver.
+
+If your test includes virtual BACnet devices be sure to configure and launch the BACnet Proxy before launching the scalability driver test.
+
+(Optional)
+
+    ./launch_fake_historian.sh 
+
+to start the null historian.
+
+In a separate terminal run:
+    
+    ./launch_scalability_drivers.sh
+
+to start the scalability test. 
+
+To stop the virtual devices run
+
+    fab stop_virtual_devices
+
+and enter the user password when prompted.
+    
