@@ -47,9 +47,9 @@ Applications can be built upon VOLTTRON by extended its capabilities. An example
 
 ## Reference Material
 
-[Initial paper. Presented at ASME 2011](http://itme000.louisiana.edu/assign/Solar%20Thermal%20Project/Literature/ASME%20ES%202011/ES2011-54619.pdf)
+[Initial paper. Presented at ASME 2011](http://proceedings.asmedigitalcollection.asme.org/proceeding.aspx?articleid=1636788)
 
-[ATES 2012 Paper](http://www.ates2012.org/papers/paper6.pdf)
+[ATES 2012 Paper](https://www.researchgate.net/profile/Bora_Akyol/publication/266459391_VOLTTRON_An_Agent_Execution_Platform_for_the_Electric_Power_System/links/5579952008ae75215871732c.pdf)
 
 [AAMAS 2013 Demo](http://www.aamas-conference.org/Proceedings/aamas2013/docs/p1367.pdf)
 
