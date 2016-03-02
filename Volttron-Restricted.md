@@ -19,7 +19,7 @@ The following pages describe the functionality exposed by the Volttron Restricte
 Note: VOLTTRON-Restricted supports VOLTTRON 2.x. It will be updated when VOLTTRON 3 is released. 
 
 ## Installation
-VOLTTRON-Restricted requires a software development tool called SWIG. To install VOLTTRON-Restricted, follow the steps below. Enter all terminal commands from the VOLTTRON directory.
+VOLTTRON-Restricted requires a software development tool called SWIG (>=2.0.4). To install VOLTTRON-Restricted, follow the steps below. Enter all terminal commands from the VOLTTRON directory.
 
 * Extract the VOLTTRON-Restricted code to a new directory. These steps assume the location is `~/volttron-restricted`
 
