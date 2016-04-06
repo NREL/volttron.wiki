@@ -8,6 +8,27 @@ The purpose of this page is to share issues other developers have run into eithe
 
 ----------------------
 
+What hardware and OS versions have you deployed VOLTTRON on?
+-----------------------------------------------
+
+This is a list of some of the hardware/OS combinations VOLTTRON has been deployed on. Using one of these combinations is not a requirement.
+
+Banana Pi Pro – Debian, Ubuntu, Arch Linux
+Banana Pi M2 – Debian, Ubuntu, Arch Linux
+Banana Pi M3 – Debian, Ubuntu, Arch Linux
+Raspberry Pi 2 – Debian, Ubuntu, Arch Linux, Fedora
+Raspberry Pi 3 – Debian, Ubuntu, Arch Linux, Fedora
+Intel MinnowBoard (Max, Turbot) - Debian, Ubuntu, Arch Linux, Fedora
+BeagleBone Black – Debian, Ubuntu, Arch Linux, Angstrom
+BeagleBone – Debian, Ubuntu
+BeagleBoard XM – Ubuntu, Debian
+Intel Comput Stick – Ubuntu, Arch Linux
+Odroid XU4 – Debian, Ubuntu, Arch Linux
+Odroid C1+ – Debian, Ubuntu, Arch Linux
+Panda Board – Debian, Ubuntu, Arch Linux
+Radxa Rock – Ubuntu
+
+
 I am seeing errors in the log for my historians (invalid literal)
 -----------------------------------------------
 
