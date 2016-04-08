@@ -50,7 +50,7 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
     # The function 'list_agents' is being called on the remote agent 
     # with the identity 'control' with sequential arguments.
     asyncresult = agent.vip.rpc.call(
-        'control', 'agent_status', ['01234567-89ab-cdef-0123-456789abcdef'])
+        'control', 'agent_status', *['01234567-89ab-cdef-0123-456789abcdef'])
     print('Agent status:', asyncresult.get(timeout=10))
 
     try:
@@ -59,7 +59,7 @@ What easier way to demonstrate RPC but by an example which can be copied and pas
         # word arguments for that function.
         asyncresult = agent.vip.rpc.call(
             'control', 'tag_agent',
-            ['01234567-89ab-cdef-0123-456789abcdef'], {'tag': 'one'})
+            *['01234567-89ab-cdef-0123-456789abcdef'], **{'tag': 'one'})
         asyncresult.get(timeout=10)
     except RemoteError as exc:
         # Print remote traceback
